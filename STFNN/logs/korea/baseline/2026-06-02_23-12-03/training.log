@@ -1,0 +1,4 @@
+2026-06-02 23:12:03 - training_logger - INFO - Device num: 1
+2026-06-02 23:12:03 - training_logger - INFO - Device: cuda
+2026-06-02 23:12:08 - training_logger - INFO - Starting the training process...
+2026-06-02 23:12:08 - training_logger - INFO - Epoch 0.

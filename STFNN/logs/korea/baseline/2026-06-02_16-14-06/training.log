@@ -1,0 +1,93 @@
+2026-06-02 16:14:06 - training_logger - INFO - Device num: 2
+2026-06-02 16:14:06 - training_logger - INFO - Device: cuda
+2026-06-02 16:14:19 - training_logger - INFO - Starting the training process...
+2026-06-02 16:14:19 - training_logger - INFO - Epoch 0.
+2026-06-02 16:20:40 - training_logger - INFO - Save Model Parameters...
+2026-06-02 16:20:40 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.366413 0.366766   0.36606 2215.165525
+Val loss
+     mae       mape     rmse
+3.650641 234.433407 7.384645
+2026-06-02 16:20:40 - training_logger - INFO - Epoch 1.
+2026-06-02 16:27:06 - training_logger - INFO - Save Model Parameters...
+2026-06-02 16:27:06 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.199983 0.199967       0.2 1163.95536
+Val loss
+    mae       mape     rmse
+3.56116 183.269825 7.275508
+2026-06-02 16:27:06 - training_logger - INFO - Epoch 2.
+2026-06-02 16:33:32 - training_logger - INFO - Save Model Parameters...
+2026-06-02 16:33:32 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.192432 0.192586  0.192278 839.838216
+Val loss
+     mae       mape     rmse
+3.553822 174.909763 7.271252
+2026-06-02 16:33:32 - training_logger - INFO - Epoch 3.
+2026-06-02 16:39:58 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask     curl
+0.191115 0.190872  0.191357 695.5363
+Val loss
+    mae      mape     rmse
+3.55394 179.01935 7.266362
+2026-06-02 16:39:58 - training_logger - INFO - Epoch 4.
+2026-06-02 16:46:25 - training_logger - INFO - Save Model Parameters...
+2026-06-02 16:46:25 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.190266 0.190863   0.18967 612.568077
+Val loss
+     mae       mape     rmse
+3.548974 178.391805 7.257233
+2026-06-02 16:46:25 - training_logger - INFO - Epoch 5.
+2026-06-02 16:52:50 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.189657 0.189284  0.190031 559.771817
+Val loss
+     mae       mape    rmse
+3.555238 171.490959 7.26155
+2026-06-02 16:52:50 - training_logger - INFO - Epoch 6.
+2026-06-02 16:59:15 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.189569 0.189491  0.189647 511.901459
+Val loss
+     mae      mape     rmse
+3.550363 180.68934 7.251778
+2026-06-02 16:59:15 - training_logger - INFO - Epoch 7.
+2026-06-02 17:05:41 - training_logger - INFO - Save Model Parameters...
+2026-06-02 17:05:41 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.189331 0.190427  0.188234 483.520038
+Val loss
+     mae       mape     rmse
+3.546922 186.536216 7.247639
+2026-06-02 17:05:41 - training_logger - INFO - Epoch 8.
+2026-06-02 17:12:06 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.189251 0.189122   0.18938 457.045922
+Val loss
+     mae       mape     rmse
+3.548601 180.859727 7.241317
+2026-06-02 17:12:06 - training_logger - INFO - Epoch 9.
+2026-06-02 17:18:32 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask       curl
+0.188703 0.189187  0.188218 441.460488
+Val loss
+     mae       mape     rmse
+3.548332 183.321757 7.239804
+2026-06-02 17:18:32 - training_logger - INFO - Training process completed.
+2026-06-02 17:19:19 - training_logger - INFO - 
+Test loss
+     mae      mape     rmse
+3.825822 56.236723 5.425793

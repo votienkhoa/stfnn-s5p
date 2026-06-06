@@ -1,0 +1,2 @@
+variant,variant_name,epoch,lr,train_main,train_mask,train_non_mask,train_curl,val_mae,val_mape,val_rmse
+R1,residual_no_external_features,0,0.001,1.7532060146331787,1.8060634136199951,1.7003484964370728,1498.929443359375,11.387578964233398,0.38121983664376397,13.333173751831055

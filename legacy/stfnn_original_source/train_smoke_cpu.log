@@ -1,0 +1,59 @@
+2026-05-18 21:52:29 - training_logger - INFO - 
+       arg_name            value       source  state
+      acc_steps                1 default.json   USED
+     batch_size               32     terminal   USED
+    config_file            model default.json   USED
+    data_folder ..\data\stfnn_th     terminal   USED
+       dim_feed               64   model.json   USED
+     drop_limit              0.5 default.json   USED
+      dym_graph             True   model.json   USED
+         epochs                1     terminal   USED
+        hid_dim               64   model.json   USED
+     hid_layers                2   model.json   USED
+          k_top                6   model.json   USED
+          label             pm25   model.json   USED
+             lr            0.001 default.json   USED
+     mask_ratio             0.25 default.json   USED
+       max_step                4   model.json   USED
+        mm_size                0   model.json   USED
+          nhead                1   model.json   USED
+     non_linear             gelu   model.json   USED
+    num_workers                1     terminal   USED
+prefetch_factor                2   model.json   USED
+    ring_layers                3   model.json   USED
+    s_embed_dim                2   model.json FORCED
+      skip_step                4 default.json   USED
+       st_embed           simple   model.json   USED
+ step_embed_dim                6   model.json   USED
+    t_embed_dim                8   model.json   USED
+ time_embed_dim                8   model.json   USED
+        w_decay          0.00001 default.json   USED
+  weight_layers                3   model.json   USED
+     which_data            large   model.json   USED
+         window                6 default.json   USED
+  wth_embed_dim               16   model.json   USED
+2026-05-18 21:52:29 - training_logger - INFO - Device num: 0
+2026-05-18 21:52:29 - training_logger - INFO - Device: cpu
+Parameters:
+
+Normalizing Features...:   0%|          | 0/16 [00:00<?, ?it/s]
+Normalizing Features...:  25%|██▌       | 4/16 [00:00<00:00, 37.37it/s]
+Normalizing Features...:  50%|█████     | 8/16 [00:00<00:00, 25.73it/s]
+Normalizing Features...:  69%|██████▉   | 11/16 [00:00<00:00, 25.19it/s]
+Normalizing Features...: 100%|██████████| 16/16 [00:00<00:00, 34.56it/s]
+2026-05-18 21:52:40 - training_logger - INFO - Starting the training process...
+2026-05-18 21:52:40 - training_logger - INFO - Epoch 0.
+Finish Loaders Preparing!
+
+Train:   0%|          | 0/119 [00:00<?, ?it/s]D:\Code\lastArc\STFNN\train.py:60: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler()
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\cuda\amp\grad_scaler.py:31: UserWarning: torch.cuda.amp.GradScaler is enabled, but CUDA is not available.  Disabling.
+  super().__init__(
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\data\dataloader.py:668: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+D:\Code\lastArc\STFNN\model.py:266: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\amp\autocast_mode.py:270: UserWarning: User provided device_type of 'cuda', but CUDA is not available. Disabling
+  warnings.warn(
+D:\Code\lastArc\STFNN\train.py:47: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():

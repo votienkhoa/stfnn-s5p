@@ -1,0 +1,3 @@
+model,family,split,n_estimators,max_depth,max_train_rows,MAE,RMSE,MAPE_pct,n_queries,notes
+RandomForestRegressor,statistical,test,160,24,200000,4.122496543451138,5.718791297884528,44.471849513367204,412074,"RF over neighbor PM2.5, distance, station prior, coordinates, and target covariates."
+RandomForestRegressor,statistical,val,160,24,200000,3.9574833461919012,7.73355808697503,54.16355283111452,406178,"RF over neighbor PM2.5, distance, station prior, coordinates, and target covariates."

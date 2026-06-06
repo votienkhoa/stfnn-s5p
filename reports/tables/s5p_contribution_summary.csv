@@ -1,0 +1,5 @@
+dataset,analysis,comparison,val_delta_mae,test_delta_mae,source,interpretation
+Korea,paired residual checkpoint,with S5P - without S5P,0.0006,0.0009,korea_stfnn_variants_comparison.csv,Positive delta means S5P run is worse; contribution is effectively zero/noise.
+Korea,eval-time feature masking,mask S5P vs full meaningful features,0.0009,0.0023,korea_residual_feature_mask_eval.csv,"Removing S5P changes MAE only marginally; this is sensitivity, not train-from-scratch marginal gain."
+Korea,eval-time feature masking,S5P only vs full meaningful features,0.0507,0.0372,korea_residual_feature_mask_eval.csv,S5P alone performs worse; checkpoint cannot rely on S5P as a standalone correction signal.
+Thailand,paired residual checkpoint,with S5P - without S5P,0.0016,-0.0130,RESULTS.md / experiment_registry,"Differences are tiny and inconsistent across splits; no robust evidence that S5P drives the gain."

@@ -1,0 +1,30 @@
+{
+  "variant_id": "R1",
+  "variant_name": "residual_no_external_features",
+  "description": "Spatial IDW anchor + learned correction from ST embeddings only; pm10_unused zeroed.",
+  "use_pm10_unused": false,
+  "use_meteo": false,
+  "use_discrete": false,
+  "use_s5p": false,
+  "window": 6,
+  "skip_step": 4,
+  "k_top": 6,
+  "mask_ratio": 0.5,
+  "epochs": 1,
+  "lr": 0.001,
+  "lr_min": 1e-05,
+  "batch_size": 8,
+  "split_mode": "monthly_round_robin",
+  "rr_cycle": [
+    "train",
+    "train",
+    "val",
+    "train",
+    "train",
+    "test"
+  ],
+  "rr_tail": [
+    "val",
+    "test"
+  ]
+}

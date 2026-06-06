@@ -1,0 +1,6 @@
+model,role,val_mae,test_mae,source,notes
+Spatial IDW (k=6),Thailand spatial baseline,7.9700,,RESULTS.md,Secondary cross-dataset reference; exact CSV not consolidated yet.
+STFNN baseline,Thailand STFNN baseline,7.9625,,experiment_registry TH-B01,Feature path contributes weakly; STFNN approximately equals Spatial IDW.
+Residual STFNN + S5P,Thailand residual variant,7.8545,6.1900,RESULTS.md / TH-R01,"Residual target improves over baseline, but S5P is not identified as the source of gain."
+Residual STFNN (no S5P),Thailand paired no-S5P variant,7.8529,6.2030,RESULTS.md / TH-R02,Val slightly better without S5P; test difference small and should be treated cautiously.
+Quantize-Embed / exploratory,Thailand exploratory,,6.2239,experiment_registry TH-QE01,"Kept as exploratory/appendix, not a core claim."

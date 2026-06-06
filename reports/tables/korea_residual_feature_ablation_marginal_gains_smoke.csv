@@ -1,0 +1,13 @@
+comparison,meaning,metric,base_mae,variant_mae,gain
+R1 - R0,residual_architecture_or_ST_geometry,best_val_mae,5.657242774963379,11.387578964233398,-5.7303361892700195
+R1 - R0,residual_architecture_or_ST_geometry,test_mae,4.855426788330078,12.76254940032959,-7.907122611999512
+R2 - R1,meteo_only_marginal,best_val_mae,11.387578964233398,,
+R2 - R1,meteo_only_marginal,test_mae,12.76254940032959,,
+R3 - R1,discrete_only_marginal,best_val_mae,11.387578964233398,,
+R3 - R1,discrete_only_marginal,test_mae,12.76254940032959,,
+R4 - R1,meteo_discrete_combined_marginal,best_val_mae,11.387578964233398,,
+R4 - R1,meteo_discrete_combined_marginal,test_mae,12.76254940032959,,
+R5 - R4,s5p_marginal_after_meteo_discrete,best_val_mae,,,
+R5 - R4,s5p_marginal_after_meteo_discrete,test_mae,,,
+R6 - R1,s5p_only_marginal,best_val_mae,11.387578964233398,,
+R6 - R1,s5p_only_marginal,test_mae,12.76254940032959,,

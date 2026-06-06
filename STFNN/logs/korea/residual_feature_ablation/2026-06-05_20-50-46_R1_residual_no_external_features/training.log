@@ -1,0 +1,5 @@
+2026-06-05 20:50:46 - training_logger_R1_residual_no_external_features - INFO - Device num: 0
+2026-06-05 20:50:46 - training_logger_R1_residual_no_external_features - INFO - Device: cpu
+2026-06-05 20:50:46 - training_logger_R1_residual_no_external_features - INFO - Variant description: Spatial IDW anchor + learned correction from ST embeddings only; pm10_unused zeroed.
+2026-06-05 20:51:26 - training_logger_R1_residual_no_external_features - INFO - Starting variant=R1 residual_no_external_features: epochs=1, lr=0.001, lr_min=1e-05
+2026-06-05 20:51:26 - training_logger_R1_residual_no_external_features - INFO - Epoch 0. lr=1.00e-03

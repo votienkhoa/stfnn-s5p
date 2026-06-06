@@ -1,0 +1,90 @@
+2026-05-22 23:50:37 - training_logger - INFO - Device num: 1
+2026-05-22 23:50:37 - training_logger - INFO - Device: cuda
+2026-05-22 23:50:38 - training_logger - INFO - Rebuilding model after loader mapping to enable S5P gradient prior...
+2026-05-22 23:50:39 - training_logger - INFO - Starting the training process...
+2026-05-22 23:50:39 - training_logger - INFO - Epoch 0.
+2026-05-22 23:53:57 - training_logger - INFO - Save Model Parameters...
+2026-05-22 23:53:57 - training_logger - INFO - 
+Train loss
+    main   recon     mask  non_mask         curl  sat_prior
+5.083772 5.04241 5.043222  5.041598 31412.846656   4.136191
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-22 23:53:57 - training_logger - INFO - Epoch 1.
+2026-05-22 23:57:20 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.126936 5.044412 5.038206  5.050617 31428.288038   4.126184
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-22 23:57:20 - training_logger - INFO - Epoch 2.
+2026-05-23 00:00:47 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.170559 5.046779 5.046738  5.046821 31378.676143   4.125974
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:00:47 - training_logger - INFO - Epoch 3.
+2026-05-23 00:04:06 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.210206 5.044986 5.047467  5.042505 31474.898474   4.130488
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:04:06 - training_logger - INFO - Epoch 4.
+2026-05-23 00:07:27 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.256541 5.049526 5.048235  5.050816 31410.893892   4.140302
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:07:27 - training_logger - INFO - Epoch 5.
+2026-05-23 00:10:53 - training_logger - INFO - 
+Train loss
+    main    recon    mask  non_mask         curl  sat_prior
+5.252681 5.046926 5.04775  5.046102 31421.346848   4.115085
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:10:53 - training_logger - INFO - Epoch 6.
+2026-05-23 00:13:52 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.250948 5.045297 5.052559  5.038036 31298.304555   4.113018
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:13:52 - training_logger - INFO - Epoch 7.
+2026-05-23 00:16:41 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.250553 5.043253 5.037655  5.048851 31397.296284   4.145999
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:16:41 - training_logger - INFO - Epoch 8.
+2026-05-23 00:19:39 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.247701 5.040804 5.043351  5.038257 31412.632788    4.13793
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:19:39 - training_logger - INFO - Epoch 9.
+2026-05-23 00:22:39 - training_logger - INFO - 
+Train loss
+    main    recon     mask  non_mask         curl  sat_prior
+5.256537 5.049695 5.050043  5.049347 31395.247167   4.136832
+Val loss
+      mae        mape      rmse
+36.653984 1418.389973 57.534756
+2026-05-23 00:22:39 - training_logger - INFO - Training process completed.
+2026-05-23 00:23:29 - training_logger - INFO - 
+Test loss
+      mae       mape      rmse
+32.048763 270.128304 48.217447

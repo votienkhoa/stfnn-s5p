@@ -1,0 +1,1324 @@
+sensor_id,location_id,location_name,latitude,longitude,parameter_name,parameter_display,units,is_pm25
+5079219,135,Prabadang Rehabiltation Center,13.664087,100.543436,no2,NO₂,ppm,False
+5079221,135,Prabadang Rehabiltation Center,13.664087,100.543436,o3,O₃,ppm,False
+5079218,135,Prabadang Rehabiltation Center,13.664087,100.543436,pm10,PM10,µg/m³,False
+5077838,135,Prabadang Rehabiltation Center,13.664087,100.543436,pm25,PM2.5,µg/m³,True
+5079220,135,Prabadang Rehabiltation Center,13.664087,100.543436,so2,SO₂,ppm,False
+1307,701,Sukhothai Thammathirat Open University,13.907861,100.535641,co,CO,ppm,False
+1305,701,Sukhothai Thammathirat Open University,13.907861,100.535641,no2,NO₂,ppm,False
+1263,701,Sukhothai Thammathirat Open University,13.907861,100.535641,o3,O₃,ppm,False
+1218,701,Sukhothai Thammathirat Open University,13.907861,100.535641,pm10,PM10,µg/m³,False
+1304255,701,Sukhothai Thammathirat Open University,13.907861,100.535641,pm25,PM2.5,µg/m³,True
+1306,701,Sukhothai Thammathirat Open University,13.907861,100.535641,so2,SO₂,ppm,False
+1268,717,Pluakdaeng District Health Office,12.97378333,101.21285,no2,NO₂,ppm,False
+1267,717,Pluakdaeng District Health Office,12.97378333,101.21285,o3,O₃,ppm,False
+1266,717,Pluakdaeng District Health Office,12.97378333,101.21285,pm10,PM10,µg/m³,False
+1304268,717,Pluakdaeng District Health Office,12.97378333,101.21285,pm25,PM2.5,µg/m³,True
+1243,717,Pluakdaeng District Health Office,12.97378333,101.21285,so2,SO₂,ppm,False
+1657,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,co,CO,ppm,False
+3841,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,no2,NO₂,ppm,False
+3839,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,o3,O₃,ppm,False
+3837,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,pm10,PM10,µg/m³,False
+1304207,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,pm25,PM2.5,µg/m³,True
+3838,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,so2,SO₂,ppm,False
+3894,2167,Highway District,13.7054879,100.315622,co,CO,ppm,False
+3896,2167,Highway District,13.7054879,100.315622,no2,NO₂,ppm,False
+3899,2167,Highway District,13.7054879,100.315622,o3,O₃,ppm,False
+3906,2167,Highway District,13.7054879,100.315622,pm10,PM10,µg/m³,False
+1304205,2167,Highway District,13.7054879,100.315622,pm25,PM2.5,µg/m³,True
+3904,2167,Highway District,13.7054879,100.315622,so2,SO₂,ppm,False
+4243,2326,Thai Meteorological Department,13.666183,100.605742,co,CO,ppm,False
+4252,2326,Thai Meteorological Department,13.666183,100.605742,no2,NO₂,ppm,False
+4259,2326,Thai Meteorological Department,13.666183,100.605742,o3,O₃,ppm,False
+4271,2326,Thai Meteorological Department,13.666183,100.605742,pm10,PM10,µg/m³,False
+1304072,2326,Thai Meteorological Department,13.666183,100.605742,pm25,PM2.5,µg/m³,True
+4282,2326,Thai Meteorological Department,13.666183,100.605742,so2,SO₂,ppm,False
+4257,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,co,CO,ppm,False
+22796,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,no2,NO₂,ppm,False
+4656,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,o3,O₃,ppm,False
+4246,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,pm10,PM10,µg/m³,False
+1304242,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,pm25,PM2.5,µg/m³,True
+20308,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,so2,SO₂,ppm,False
+15438872,2352,Thonburi Power Sub-Station,13.727622,100.486568,no2,NO₂,ppm,False
+5079273,2352,Thonburi Power Sub-Station,13.727622,100.486568,o3,O₃,ppm,False
+5077578,2352,Thonburi Power Sub-Station,13.727622,100.486568,pm10,PM10,µg/m³,False
+5077771,2352,Thonburi Power Sub-Station,13.727622,100.486568,pm25,PM2.5,µg/m³,True
+4451,2375,Bodindecha Sing Singhaseni School,13.769634,100.614567,no2,NO₂,ppm,False
+4450,2375,Bodindecha Sing Singhaseni School,13.769634,100.614567,o3,O₃,ppm,False
+4398,2375,Bodindecha Sing Singhaseni School,13.769634,100.614567,pm10,PM10,µg/m³,False
+1304120,2375,Bodindecha Sing Singhaseni School,13.769634,100.614567,pm25,PM2.5,µg/m³,True
+4399,2375,Bodindecha Sing Singhaseni School,13.769634,100.614567,so2,SO₂,ppm,False
+4407,2376,Samut Sakhon Wittayalai School,13.5502631,100.2647676,no2,NO₂,ppm,False
+4403,2376,Samut Sakhon Wittayalai School,13.5502631,100.2647676,o3,O₃,ppm,False
+4400,2376,Samut Sakhon Wittayalai School,13.5502631,100.2647676,pm10,PM10,µg/m³,False
+1304154,2376,Samut Sakhon Wittayalai School,13.5502631,100.2647676,pm25,PM2.5,µg/m³,True
+4401,2376,Samut Sakhon Wittayalai School,13.5502631,100.2647676,so2,SO₂,ppm,False
+4554,2407,Municipality Office Tungsadao,13.588500000000002,101.28633329999998,no2,NO₂,ppm,False
+4701,2407,Municipality Office Tungsadao,13.588500000000002,101.28633329999998,o3,O₃,ppm,False
+4513,2407,Municipality Office Tungsadao,13.588500000000002,101.28633329999998,pm10,PM10,µg/m³,False
+1304052,2407,Municipality Office Tungsadao,13.588500000000002,101.28633329999998,pm25,PM2.5,µg/m³,True
+4525,2407,Municipality Office Tungsadao,13.588500000000002,101.28633329999998,so2,SO₂,ppm,False
+4518,2411,Health Promotion Hospital Banthasri,18.4267833,99.7576333,no2,NO₂,ppm,False
+4546,2411,Health Promotion Hospital Banthasri,18.4267833,99.7576333,o3,O₃,ppm,False
+4574,2411,Health Promotion Hospital Banthasri,18.4267833,99.7576333,pm10,PM10,µg/m³,False
+1304059,2411,Health Promotion Hospital Banthasri,18.4267833,99.7576333,pm25,PM2.5,µg/m³,True
+4563,2411,Health Promotion Hospital Banthasri,18.4267833,99.7576333,so2,SO₂,ppm,False
+4615,2433,Nonsi Witthaya School,13.70806667,100.5473333,co,CO,ppm,False
+4616,2433,Nonsi Witthaya School,13.70806667,100.5473333,no2,NO₂,ppm,False
+4617,2433,Nonsi Witthaya School,13.70806667,100.5473333,o3,O₃,ppm,False
+4619,2433,Nonsi Witthaya School,13.70806667,100.5473333,pm10,PM10,µg/m³,False
+1304284,2433,Nonsi Witthaya School,13.70806667,100.5473333,pm25,PM2.5,µg/m³,True
+4618,2433,Nonsi Witthaya School,13.70806667,100.5473333,so2,SO₂,ppm,False
+22727,5545,Chulalongkorn Hospital,13.729852,100.536501,co,CO,ppm,False
+22728,5545,Chulalongkorn Hospital,13.729852,100.536501,no2,NO₂,ppm,False
+14630,5545,Chulalongkorn Hospital,13.729852,100.536501,o3,O₃,ppm,False
+22726,5545,Chulalongkorn Hospital,13.729852,100.536501,pm10,PM10,µg/m³,False
+1304222,5545,Chulalongkorn Hospital,13.729852,100.536501,pm25,PM2.5,µg/m³,True
+20306,5545,Chulalongkorn Hospital,13.729852,100.536501,so2,SO₂,ppm,False
+22745,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,co,CO,ppm,False
+22747,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,no2,NO₂,ppm,False
+22564,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,o3,O₃,ppm,False
+22751,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,pm10,PM10,µg/m³,False
+1304249,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,pm25,PM2.5,µg/m³,True
+22565,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,so2,SO₂,ppm,False
+22734,7840,Laem Chabang Municipal Stadium,13.11923333,100.91855,no2,NO₂,ppm,False
+22770,7840,Laem Chabang Municipal Stadium,13.11923333,100.91855,o3,O₃,ppm,False
+22768,7840,Laem Chabang Municipal Stadium,13.11923333,100.91855,pm10,PM10,µg/m³,False
+1304350,7840,Laem Chabang Municipal Stadium,13.11923333,100.91855,pm25,PM2.5,µg/m³,True
+22769,7840,Laem Chabang Municipal Stadium,13.11923333,100.91855,so2,SO₂,ppm,False
+22763,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,co,CO,ppm,False
+22764,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,no2,NO₂,ppm,False
+22765,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,o3,O₃,ppm,False
+22767,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,pm10,PM10,µg/m³,False
+1611423,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,pm25,PM2.5,µg/m³,True
+22766,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,so2,SO₂,ppm,False
+1317542,225567,Maesai Health Office,20.427325,99.883842,co,CO,ppm,False
+1317640,225567,Maesai Health Office,20.427325,99.883842,no2,NO₂,ppm,False
+1317541,225567,Maesai Health Office,20.427325,99.883842,o3,O₃,ppm,False
+1304317,225567,Maesai Health Office,20.427325,99.883842,pm10,PM10,µg/m³,False
+1304055,225567,Maesai Health Office,20.427325,99.883842,pm25,PM2.5,µg/m³,True
+1317583,225567,Maesai Health Office,20.427325,99.883842,so2,SO₂,ppm,False
+1304254,225568,"Bang Khen District Office, Bangkok",13.873603,100.595839,pm25,PM2.5,µg/m³,True
+1304115,225569,Health Promotion Hospital Bankhaohin,13.054551,101.098128,no2,NO₂,ppm,False
+1304295,225569,Health Promotion Hospital Bankhaohin,13.054551,101.098128,o3,O₃,ppm,False
+1304061,225569,Health Promotion Hospital Bankhaohin,13.054551,101.098128,pm10,PM10,µg/m³,False
+1304408,225569,Health Promotion Hospital Bankhaohin,13.054551,101.098128,pm25,PM2.5,µg/m³,True
+1304219,225570,"Meteorological stations, Lampang",18.2783333,99.5064666,o3,O₃,ppm,False
+1304253,225570,"Meteorological stations, Lampang",18.2783333,99.5064666,pm10,PM10,µg/m³,False
+1304365,225570,"Meteorological stations, Lampang",18.2783333,99.5064666,pm25,PM2.5,µg/m³,True
+1304053,225570,"Meteorological stations, Lampang",18.2783333,99.5064666,so2,SO₂,ppm,False
+1304176,225571,"Bang Khun Thian District Office, Bangkok",13.659908,100.435902,pm25,PM2.5,µg/m³,True
+1304409,225572,Kasertsart University,13.839923,100.575632,pm25,PM2.5,µg/m³,True
+1304147,225573,Hat Yai Municipality,7.020434,100.484088,co,CO,ppm,False
+1304334,225573,Hat Yai Municipality,7.020434,100.484088,no2,NO₂,ppm,False
+1304118,225573,Hat Yai Municipality,7.020434,100.484088,o3,O₃,ppm,False
+1304388,225573,Hat Yai Municipality,7.020434,100.484088,pm10,PM10,µg/m³,False
+1304393,225573,Hat Yai Municipality,7.020434,100.484088,pm25,PM2.5,µg/m³,True
+1304238,225573,Hat Yai Municipality,7.020434,100.484088,so2,SO₂,ppm,False
+1304313,225574,"Phra Kanong District Office,  Bangkok",13.691511,100.61457,pm10,PM10,µg/m³,False
+1304286,225574,"Phra Kanong District Office,  Bangkok",13.691511,100.61457,pm25,PM2.5,µg/m³,True
+1304403,225575,Bangkok Noi Train Police Station,13.759619,100.481137,pm25,PM2.5,µg/m³,True
+1304301,225576,Khai Surasinghanat,12.648576,101.32245,co,CO,ppm,False
+1558579,225576,Khai Surasinghanat,12.648576,101.32245,no2,NO₂,ppm,False
+1304125,225576,Khai Surasinghanat,12.648576,101.32245,o3,O₃,ppm,False
+1304127,225576,Khai Surasinghanat,12.648576,101.32245,pm10,PM10,µg/m³,False
+1304250,225576,Khai Surasinghanat,12.648576,101.32245,pm25,PM2.5,µg/m³,True
+1304137,225576,Khai Surasinghanat,12.648576,101.32245,so2,SO₂,ppm,False
+1304381,225577,"Bank of Ayuthaya Head Office Yan Nawa, Bangkok",13.679226,100.54687,pm25,PM2.5,µg/m³,True
+10099909,225578,White Elephant Park,6.546205,101.283137,no2,NO₂,ppm,False
+1304074,225578,White Elephant Park,6.546205,101.283137,o3,O₃,ppm,False
+1304105,225578,White Elephant Park,6.546205,101.283137,pm10,PM10,µg/m³,False
+1304427,225578,White Elephant Park,6.546205,101.283137,pm25,PM2.5,µg/m³,True
+1358521,225579,Yupparaj Wittayalai School,18.7909333,98.99,co,CO,ppm,False
+1562094,225579,Yupparaj Wittayalai School,18.7909333,98.99,no2,NO₂,ppm,False
+1304101,225579,Yupparaj Wittayalai School,18.7909333,98.99,pm10,PM10,µg/m³,False
+1304368,225579,Yupparaj Wittayalai School,18.7909333,98.99,pm25,PM2.5,µg/m³,True
+1304177,225579,Yupparaj Wittayalai School,18.7909333,98.99,so2,SO₂,ppm,False
+1304104,225580,National Housing Authority Klongchan,13.779873,100.646009,o3,O₃,ppm,False
+1304395,225580,National Housing Authority Klongchan,13.779873,100.646009,pm10,PM10,µg/m³,False
+1304524,225580,National Housing Authority Klongchan,13.779873,100.646009,pm25,PM2.5,µg/m³,True
+1304071,225582,"Khlong Toei District Office, Bangkok",13.708488,100.583747,pm25,PM2.5,µg/m³,True
+1304398,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,co,CO,ppm,False
+1304210,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,no2,NO₂,ppm,False
+1304157,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,o3,O₃,ppm,False
+1304383,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,pm10,PM10,µg/m³,False
+1304161,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,pm25,PM2.5,µg/m³,True
+1304136,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,so2,SO₂,ppm,False
+1304753,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,co,CO,ppm,False
+1304344,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,no2,NO₂,ppm,False
+1304321,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,o3,O₃,ppm,False
+1304312,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,pm10,PM10,µg/m³,False
+1304133,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,pm25,PM2.5,µg/m³,True
+1304433,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,so2,SO₂,ppm,False
+1304291,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,co,CO,ppm,False
+1304490,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,no2,NO₂,ppm,False
+1304411,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,o3,O₃,ppm,False
+1304436,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,pm10,PM10,µg/m³,False
+1304337,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,pm25,PM2.5,µg/m³,True
+1304407,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,so2,SO₂,ppm,False
+1304437,225587,Water reservoir,13.832076,100.057961,co,CO,ppm,False
+1304251,225587,Water reservoir,13.832076,100.057961,no2,NO₂,ppm,False
+1304084,225587,Water reservoir,13.832076,100.057961,o3,O₃,ppm,False
+1304364,225587,Water reservoir,13.832076,100.057961,pm10,PM10,µg/m³,False
+1304143,225587,Water reservoir,13.832076,100.057961,pm25,PM2.5,µg/m³,True
+1304145,225587,Water reservoir,13.832076,100.057961,so2,SO₂,ppm,False
+1304189,225589,Kanjanapisek Park,13.691047,102.510442,co,CO,ppm,False
+1304387,225589,Kanjanapisek Park,13.691047,102.510442,no2,NO₂,ppm,False
+1304299,225589,Kanjanapisek Park,13.691047,102.510442,o3,O₃,ppm,False
+1304056,225589,Kanjanapisek Park,13.691047,102.510442,pm10,PM10,µg/m³,False
+1304352,225589,Kanjanapisek Park,13.691047,102.510442,pm25,PM2.5,µg/m³,True
+1304307,225589,Kanjanapisek Park,13.691047,102.510442,so2,SO₂,ppm,False
+1304197,225590,"Sai Mai District Office, Bangkok",13.896035,100.660628,pm10,PM10,µg/m³,False
+1304153,225590,"Sai Mai District Office, Bangkok",13.896035,100.660628,pm25,PM2.5,µg/m³,True
+1304098,225591,"Ladphrao District Office, Bangkok",13.803587,100.607535,pm10,PM10,µg/m³,False
+1304377,225591,"Ladphrao District Office, Bangkok",13.803587,100.607535,pm25,PM2.5,µg/m³,True
+1304110,225593,Big C Supercenter Bang Na,13.667987,100.635313,pm10,PM10,µg/m³,False
+1304057,225593,Big C Supercenter Bang Na,13.667987,100.635313,pm25,PM2.5,µg/m³,True
+1304109,225595,Bang Bon 5 Market,13.639165,100.372958,pm10,PM10,µg/m³,False
+1304064,225595,Bang Bon 5 Market,13.639165,100.372958,pm25,PM2.5,µg/m³,True
+1304091,225596,"Sathon District Office, Bangkok",13.707763,100.526787,pm25,PM2.5,µg/m³,True
+1304260,225598,Bu Yai Bai Hall Station,13.917563,101.590529,o3,O₃,ppm,False
+1304397,225598,Bu Yai Bai Hall Station,13.917563,101.590529,pm10,PM10,µg/m³,False
+1304370,225598,Bu Yai Bai Hall Station,13.917563,101.590529,pm25,PM2.5,µg/m³,True
+1304184,225598,Bu Yai Bai Hall Station,13.917563,101.590529,so2,SO₂,ppm,False
+1304306,225599,Bangrak Lovely Plaza,13.726136,100.528055,pm25,PM2.5,µg/m³,True
+1304066,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,co,CO,ppm,False
+1304376,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,no2,NO₂,ppm,False
+1304432,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,o3,O₃,ppm,False
+1304182,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,pm10,PM10,µg/m³,False
+1304282,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,pm25,PM2.5,µg/m³,True
+1304200,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,so2,SO₂,ppm,False
+1304266,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,co,CO,ppm,False
+1304330,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,no2,NO₂,ppm,False
+1304374,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,o3,O₃,ppm,False
+1304267,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,pm10,PM10,µg/m³,False
+1304112,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,pm25,PM2.5,µg/m³,True
+1304187,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,so2,SO₂,ppm,False
+1304107,225604,Seacon Square,13.695561,100.647615,pm10,PM10,µg/m³,False
+1304378,225604,Seacon Square,13.695561,100.647615,pm25,PM2.5,µg/m³,True
+1304081,225605,Municipal Health Center,7.884488,98.391283,co,CO,ppm,False
+1304228,225605,Municipal Health Center,7.884488,98.391283,no2,NO₂,ppm,False
+1304239,225605,Municipal Health Center,7.884488,98.391283,o3,O₃,ppm,False
+1304062,225605,Municipal Health Center,7.884488,98.391283,pm10,PM10,µg/m³,False
+1304302,225605,Municipal Health Center,7.884488,98.391283,pm25,PM2.5,µg/m³,True
+1304196,225605,Municipal Health Center,7.884488,98.391283,so2,SO₂,ppm,False
+1562195,225606,Kanchanaburi Meteorological Station,14.022376,99.536195,no2,NO₂,ppm,False
+1304258,225606,Kanchanaburi Meteorological Station,14.022376,99.536195,o3,O₃,ppm,False
+1304099,225606,Kanchanaburi Meteorological Station,14.022376,99.536195,pm10,PM10,µg/m³,False
+1304310,225606,Kanchanaburi Meteorological Station,14.022376,99.536195,pm25,PM2.5,µg/m³,True
+1351531,225606,Kanchanaburi Meteorological Station,14.022376,99.536195,so2,SO₂,ppm,False
+1304261,225607,"Environment Agency Section 14, Surat Thani",9.126017,99.325145,co,CO,ppm,False
+1304106,225607,"Environment Agency Section 14, Surat Thani",9.126017,99.325145,o3,O₃,ppm,False
+1304431,225607,"Environment Agency Section 14, Surat Thani",9.126017,99.325145,pm10,PM10,µg/m³,False
+1304355,225607,"Environment Agency Section 14, Surat Thani",9.126017,99.325145,pm25,PM2.5,µg/m³,True
+1304359,225607,"Environment Agency Section 14, Surat Thani",9.126017,99.325145,so2,SO₂,ppm,False
+1304094,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,co,CO,ppm,False
+1561897,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,no2,NO₂,ppm,False
+1304422,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,o3,O₃,ppm,False
+1304134,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,pm10,PM10,µg/m³,False
+1304122,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,pm25,PM2.5,µg/m³,True
+1304227,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,so2,SO₂,ppm,False
+1304211,225610,"Bueng Kum District Office, Bangkok",13.785212,100.669183,pm25,PM2.5,µg/m³,True
+1304170,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,co,CO,ppm,False
+1304096,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,no2,NO₂,ppm,False
+1304419,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,o3,O₃,ppm,False
+1304102,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,pm10,PM10,µg/m³,False
+1305053,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,pm25,PM2.5,µg/m³,True
+1304138,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,so2,SO₂,ppm,False
+1304379,225612,Bansomdejchaopraya Rajabhat University,13.732846,100.487662,no2,NO₂,ppm,False
+1304151,225612,Bansomdejchaopraya Rajabhat University,13.732846,100.487662,o3,O₃,ppm,False
+1304208,225612,Bansomdejchaopraya Rajabhat University,13.732846,100.487662,pm10,PM10,µg/m³,False
+1304328,225612,Bansomdejchaopraya Rajabhat University,13.732846,100.487662,pm25,PM2.5,µg/m³,True
+1304303,225612,Bansomdejchaopraya Rajabhat University,13.732846,100.487662,so2,SO₂,ppm,False
+1304281,225613,Lat Krabang Hospital,13.72205,100.784069,pm25,PM2.5,µg/m³,True
+1304371,225614,Tha phra Intersection,13.729431,100.474373,pm10,PM10,µg/m³,False
+1305020,225614,Tha phra Intersection,13.729431,100.474373,pm25,PM2.5,µg/m³,True
+1304400,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,co,CO,ppm,False
+1304351,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,no2,NO₂,ppm,False
+1304213,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,o3,O₃,ppm,False
+1304346,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,pm10,PM10,µg/m³,False
+1304331,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,pm25,PM2.5,µg/m³,True
+1304394,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,so2,SO₂,ppm,False
+1304113,225617,"Suan Luang District Office, Bangkok",13.731051,100.651705,pm10,PM10,µg/m³,False
+1304343,225617,"Suan Luang District Office, Bangkok",13.731051,100.651705,pm25,PM2.5,µg/m³,True
+1304277,225619,"Don Mueng District Office, Bangkok",13.910986,100.594877,pm10,PM10,µg/m³,False
+1304237,225619,"Don Mueng District Office, Bangkok",13.910986,100.594877,pm25,PM2.5,µg/m³,True
+1304288,225620,Na Phralan Police Station,14.685833,100.87199599999998,co,CO,ppm,False
+1304347,225620,Na Phralan Police Station,14.685833,100.87199599999998,no2,NO₂,ppm,False
+1304396,225620,Na Phralan Police Station,14.685833,100.87199599999998,o3,O₃,ppm,False
+1304292,225620,Na Phralan Police Station,14.685833,100.87199599999998,pm10,PM10,µg/m³,False
+1304135,225620,Na Phralan Police Station,14.685833,100.87199599999998,pm25,PM2.5,µg/m³,True
+1304089,225620,Na Phralan Police Station,14.685833,100.87199599999998,so2,SO₂,ppm,False
+1304069,225621,Thon Buri Market Sanam Luang 2,13.746257,100.355099,pm10,PM10,µg/m³,False
+1304323,225621,Thon Buri Market Sanam Luang 2,13.746257,100.355099,pm25,PM2.5,µg/m³,True
+1304298,225622,"Huai Khwang District Office, Bangkok",13.77682,100.579543,pm10,PM10,µg/m³,False
+1304203,225622,"Huai Khwang District Office, Bangkok",13.77682,100.579543,pm25,PM2.5,µg/m³,True
+1304423,225623,Environmental Office 8 ratchaburi,13.52344,99.814082,co,CO,ppm,False
+1304206,225623,Environmental Office 8 ratchaburi,13.52344,99.814082,o3,O₃,ppm,False
+1304126,225623,Environmental Office 8 ratchaburi,13.52344,99.814082,pm10,PM10,µg/m³,False
+1304360,225623,Environmental Office 8 ratchaburi,13.52344,99.814082,pm25,PM2.5,µg/m³,True
+1304435,225624,Odeon Circus,13.737136,100.512734,pm25,PM2.5,µg/m³,True
+1304067,225625,"City Hall, Satun",6.624747,100.06615900000001,co,CO,ppm,False
+1304272,225625,"City Hall, Satun",6.624747,100.06615900000001,no2,NO₂,ppm,False
+1304202,225625,"City Hall, Satun",6.624747,100.06615900000001,o3,O₃,ppm,False
+1304382,225625,"City Hall, Satun",6.624747,100.06615900000001,pm10,PM10,µg/m³,False
+1304232,225625,"City Hall, Satun",6.624747,100.06615900000001,pm25,PM2.5,µg/m³,True
+1304279,225625,"City Hall, Satun",6.624747,100.06615900000001,so2,SO₂,ppm,False
+1304163,225626,"Non-Formal Education Centre, Mea Sot",16.734413,98.566961,co,CO,ppm,False
+1304418,225626,"Non-Formal Education Centre, Mea Sot",16.734413,98.566961,no2,NO₂,ppm,False
+1304265,225626,"Non-Formal Education Centre, Mea Sot",16.734413,98.566961,o3,O₃,ppm,False
+1304201,225626,"Non-Formal Education Centre, Mea Sot",16.734413,98.566961,pm10,PM10,µg/m³,False
+1304278,225626,"Non-Formal Education Centre, Mea Sot",16.734413,98.566961,pm25,PM2.5,µg/m³,True
+1304891,225628,"Government Complex, Rayong",12.7066,101.18055,co,CO,ppm,False
+1304428,225628,"Government Complex, Rayong",12.7066,101.18055,no2,NO₂,ppm,False
+1304890,225628,"Government Complex, Rayong",12.7066,101.18055,o3,O₃,ppm,False
+1304273,225628,"Government Complex, Rayong",12.7066,101.18055,pm10,PM10,µg/m³,False
+1305269,225628,"Government Complex, Rayong",12.7066,101.18055,pm25,PM2.5,µg/m³,True
+1304549,225628,"Government Complex, Rayong",12.7066,101.18055,so2,SO₂,ppm,False
+1304335,225629,Department of Disease Control,13.852778,100.529444,co,CO,ppm,False
+1304289,225629,Department of Disease Control,13.852778,100.529444,no2,NO₂,ppm,False
+1304048,225629,Department of Disease Control,13.852778,100.529444,o3,O₃,ppm,False
+1304406,225629,Department of Disease Control,13.852778,100.529444,pm10,PM10,µg/m³,False
+1304077,225629,Department of Disease Control,13.852778,100.529444,pm25,PM2.5,µg/m³,True
+1304198,225629,Department of Disease Control,13.852778,100.529444,so2,SO₂,ppm,False
+1304183,225630,"Meteorology Center, Phrae",18.1283666,100.16243330000002,co,CO,ppm,False
+1304141,225630,"Meteorology Center, Phrae",18.1283666,100.16243330000002,no2,NO₂,ppm,False
+1304212,225630,"Meteorology Center, Phrae",18.1283666,100.16243330000002,o3,O₃,ppm,False
+1304339,225630,"Meteorology Center, Phrae",18.1283666,100.16243330000002,pm10,PM10,µg/m³,False
+1304063,225630,"Meteorology Center, Phrae",18.1283666,100.16243330000002,pm25,PM2.5,µg/m³,True
+1304336,225631,National Economic and Social Development Council Office,13.756281,100.514267,pm10,PM10,µg/m³,False
+1304293,225631,National Economic and Social Development Council Office,13.756281,100.514267,pm25,PM2.5,µg/m³,True
+1306316,225632,"Chomthong District Office, Bangkok",13.677757,100.483861,pm10,PM10,µg/m³,False
+1304130,225632,"Chomthong District Office, Bangkok",13.677757,100.483861,pm25,PM2.5,µg/m³,True
+1304192,225633,Siam University,13.718689,100.45391,pm25,PM2.5,µg/m³,True
+1304414,225634,"Rat Burana District Office,  Bangkok",13.6821364,100.5060513,pm10,PM10,µg/m³,False
+1304054,225634,"Rat Burana District Office,  Bangkok",13.6821364,100.5060513,pm25,PM2.5,µg/m³,True
+1304123,225635,"Wang Thonglang District Office, Bangkok",13.778981,100.622294,pm25,PM2.5,µg/m³,True
+1304274,225636,Khao Noi Fire Station,14.526343,100.926047,no2,NO₂,ppm,False
+1304402,225636,Khao Noi Fire Station,14.526343,100.926047,o3,O₃,ppm,False
+1304195,225636,Khao Noi Fire Station,14.526343,100.926047,pm10,PM10,µg/m³,False
+1304300,225636,Khao Noi Fire Station,14.526343,100.926047,pm25,PM2.5,µg/m³,True
+1304270,225637,South Bangkok Power Plant,13.618,100.5562,co,CO,ppm,False
+1304174,225637,South Bangkok Power Plant,13.618,100.5562,no2,NO₂,ppm,False
+1304180,225637,South Bangkok Power Plant,13.618,100.5562,o3,O₃,ppm,False
+1304308,225637,South Bangkok Power Plant,13.618,100.5562,pm10,PM10,µg/m³,False
+1304404,225637,South Bangkok Power Plant,13.618,100.5562,pm25,PM2.5,µg/m³,True
+1304234,225637,South Bangkok Power Plant,13.618,100.5562,so2,SO₂,ppm,False
+1304216,225638,Samyan Mitrtown,13.733136,100.52829,pm25,PM2.5,µg/m³,True
+1304269,225639,"City Hall, Narathiwat",6.426853,101.823388,no2,NO₂,ppm,False
+1304304,225639,"City Hall, Narathiwat",6.426853,101.823388,o3,O₃,ppm,False
+1304148,225639,"City Hall, Narathiwat",6.426853,101.823388,pm10,PM10,µg/m³,False
+1304162,225639,"City Hall, Narathiwat",6.426853,101.823388,pm25,PM2.5,µg/m³,True
+1304353,225640,Library under King Taksin Bridge,13.719705,100.508782,pm25,PM2.5,µg/m³,True
+1304283,225641,"Din Dang, Bangkok",13.7619223,100.558606,pm10,PM10,µg/m³,False
+1304357,225641,"Din Dang, Bangkok",13.7619223,100.558606,pm25,PM2.5,µg/m³,True
+1304146,225642,"Bang Phlat District Office, Bangkok",13.793965,100.504956,pm25,PM2.5,µg/m³,True
+1317534,225643,Bangkok University Rangsit Campus,14.03742,100.605216,co,CO,ppm,False
+1317533,225643,Bangkok University Rangsit Campus,14.03742,100.605216,no2,NO₂,ppm,False
+1317531,225643,Bangkok University Rangsit Campus,14.03742,100.605216,o3,O₃,ppm,False
+1304405,225643,Bangkok University Rangsit Campus,14.03742,100.605216,pm10,PM10,µg/m³,False
+1304380,225643,Bangkok University Rangsit Campus,14.03742,100.605216,pm25,PM2.5,µg/m³,True
+1317532,225643,Bangkok University Rangsit Campus,14.03742,100.605216,so2,SO₂,ppm,False
+1304345,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,co,CO,ppm,False
+1304356,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,no2,NO₂,ppm,False
+1304160,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,o3,O₃,ppm,False
+1304372,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,pm10,PM10,µg/m³,False
+1304240,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,pm25,PM2.5,µg/m³,True
+1304417,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,so2,SO₂,ppm,False
+1304244,225645,National Housing Authority Bangplee,13.5705,100.7862867,co,CO,ppm,False
+1304224,225645,National Housing Authority Bangplee,13.5705,100.7862867,o3,O₃,ppm,False
+1304171,225645,National Housing Authority Bangplee,13.5705,100.7862867,pm10,PM10,µg/m³,False
+1304420,225645,National Housing Authority Bangplee,13.5705,100.7862867,pm25,PM2.5,µg/m³,True
+1304050,225645,National Housing Authority Bangplee,13.5705,100.7862867,so2,SO₂,ppm,False
+1304046,225646,Provincial Waterworks Authority Mae Moh,18.2826333,99.6598166,o3,O₃,ppm,False
+1304233,225646,Provincial Waterworks Authority Mae Moh,18.2826333,99.6598166,pm10,PM10,µg/m³,False
+1304316,225646,Provincial Waterworks Authority Mae Moh,18.2826333,99.6598166,pm25,PM2.5,µg/m³,True
+1304117,225646,Provincial Waterworks Authority Mae Moh,18.2826333,99.6598166,so2,SO₂,ppm,False
+1304340,225647,"Phra Nakhon District Office, Bangkok",13.76415,100.499077,pm25,PM2.5,µg/m³,True
+1304264,225648,"Natural Resources and Environment Office, Mae Hongson",19.30455,97.97165,co,CO,ppm,False
+1304231,225648,"Natural Resources and Environment Office, Mae Hongson",19.30455,97.97165,no2,NO₂,ppm,False
+1304079,225648,"Natural Resources and Environment Office, Mae Hongson",19.30455,97.97165,o3,O₃,ppm,False
+1304259,225648,"Natural Resources and Environment Office, Mae Hongson",19.30455,97.97165,pm10,PM10,µg/m³,False
+1304178,225648,"Natural Resources and Environment Office, Mae Hongson",19.30455,97.97165,pm25,PM2.5,µg/m³,True
+1304425,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,co,CO,ppm,False
+1304341,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,no2,NO₂,ppm,False
+1304119,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,o3,O₃,ppm,False
+1304280,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,pm10,PM10,µg/m³,False
+1304375,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,pm25,PM2.5,µg/m³,True
+1304194,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,so2,SO₂,ppm,False
+1304218,225650,The Government Public Relations Department,13.783185,100.540489,co,CO,ppm,False
+1304290,225650,The Government Public Relations Department,13.783185,100.540489,no2,NO₂,ppm,False
+1304358,225650,The Government Public Relations Department,13.783185,100.540489,o3,O₃,ppm,False
+1304271,225650,The Government Public Relations Department,13.783185,100.540489,pm10,PM10,µg/m³,False
+1304152,225650,The Government Public Relations Department,13.783185,100.540489,pm25,PM2.5,µg/m³,True
+1304287,225651,"Saphan Sung District Office, Bangkok",13.768892,100.685743,pm10,PM10,µg/m³,False
+1304179,225651,"Saphan Sung District Office, Bangkok",13.768892,100.685743,pm25,PM2.5,µg/m³,True
+1304058,225653,Chokchai Police Station,13.7954248,100.5930298,co,CO,ppm,False
+1304149,225653,Chokchai Police Station,13.7954248,100.5930298,no2,NO₂,ppm,False
+1304311,225653,Chokchai Police Station,13.7954248,100.5930298,pm10,PM10,µg/m³,False
+1304128,225653,Chokchai Police Station,13.7954248,100.5930298,pm25,PM2.5,µg/m³,True
+10055484,225654,"Environment Agency Section 13, Chonburi",13.35461667,100.9792167,co,CO,ppm,False
+1304188,225654,"Environment Agency Section 13, Chonburi",13.35461667,100.9792167,no2,NO₂,ppm,False
+1304090,225654,"Environment Agency Section 13, Chonburi",13.35461667,100.9792167,o3,O₃,ppm,False
+1304132,225654,"Environment Agency Section 13, Chonburi",13.35461667,100.9792167,pm10,PM10,µg/m³,False
+1304209,225654,"Environment Agency Section 13, Chonburi",13.35461667,100.9792167,pm25,PM2.5,µg/m³,True
+1304263,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,co,CO,ppm,False
+1304172,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,no2,NO₂,ppm,False
+1304297,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,o3,O₃,ppm,False
+1304412,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,pm10,PM10,µg/m³,False
+1304245,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,pm25,PM2.5,µg/m³,True
+1304723,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,so2,SO₂,ppm,False
+1304256,225656,"Bang Sue District Office, Bangkok",13.809596,100.537883,pm25,PM2.5,µg/m³,True
+1304241,225657,"child development centers, Betong",5.763873,101.067903,pm10,PM10,µg/m³,False
+1304088,225657,"child development centers, Betong",5.763873,101.067903,pm25,PM2.5,µg/m³,True
+1304322,225660,"Chaloem Phrakiat Rama 9 Park Min buri, Bangkok",13.813578,100.73208,pm10,PM10,µg/m³,False
+1304438,225660,"Chaloem Phrakiat Rama 9 Park Min buri, Bangkok",13.813578,100.73208,pm25,PM2.5,µg/m³,True
+1304390,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,co,CO,ppm,False
+1304075,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,no2,NO₂,ppm,False
+1304164,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,o3,O₃,ppm,False
+1304424,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,pm10,PM10,µg/m³,False
+1304186,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,pm25,PM2.5,µg/m³,True
+1304333,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,so2,SO₂,ppm,False
+2008280,225663,Buriram City Hall,14.945452000000001,103.10589600000002,co,CO,ppm,False
+2007821,225663,Buriram City Hall,14.945452000000001,103.10589600000002,no2,NO₂,ppm,False
+2008281,225663,Buriram City Hall,14.945452000000001,103.10589600000002,o3,O₃,ppm,False
+2007828,225663,Buriram City Hall,14.945452000000001,103.10589600000002,pm10,PM10,µg/m³,False
+1304140,225663,Buriram City Hall,14.945452000000001,103.10589600000002,pm25,PM2.5,µg/m³,True
+2007827,225663,Buriram City Hall,14.945452000000001,103.10589600000002,so2,SO₂,ppm,False
+1304389,225666,"Phayao Provincial, Phayao",19.200226,99.893048,co,CO,ppm,False
+1304342,225666,"Phayao Provincial, Phayao",19.200226,99.893048,no2,NO₂,ppm,False
+1304168,225666,"Phayao Provincial, Phayao",19.200226,99.893048,o3,O₃,ppm,False
+1304159,225666,"Phayao Provincial, Phayao",19.200226,99.893048,pm10,PM10,µg/m³,False
+1304315,225666,"Phayao Provincial, Phayao",19.200226,99.893048,pm25,PM2.5,µg/m³,True
+1304114,225667,Mahaisawan Intersection,13.70515,100.48465,pm25,PM2.5,µg/m³,True
+1304426,225668,"Bang Kapi District Office, Bangkok",13.766478,100.647785,pm25,PM2.5,µg/m³,True
+1304318,225669,"City Hall, Chiangmai",18.840732,98.96978,no2,NO₂,ppm,False
+1304319,225669,"City Hall, Chiangmai",18.840732,98.96978,o3,O₃,ppm,False
+1304235,225669,"City Hall, Chiangmai",18.840732,98.96978,pm10,PM10,µg/m³,False
+1304220,225669,"City Hall, Chiangmai",18.840732,98.96978,pm25,PM2.5,µg/m³,True
+1304095,225669,"City Hall, Chiangmai",18.840732,98.96978,so2,SO₂,ppm,False
+1304158,225671,"Khlong Sam Wa District Office, Bangkok",13.859911,100.704002,pm10,PM10,µg/m³,False
+1304229,225671,"Khlong Sam Wa District Office, Bangkok",13.859911,100.704002,pm25,PM2.5,µg/m³,True
+1304214,225672,Suan Sayam-Ram Intra Intersection,13.813844,100.686594,pm10,PM10,µg/m³,False
+1304078,225672,Suan Sayam-Ram Intra Intersection,13.813844,100.686594,pm25,PM2.5,µg/m³,True
+1304047,225673,National Housing Authority Dindaeng,13.762516670000002,100.5502,co,CO,ppm,False
+1304252,225673,National Housing Authority Dindaeng,13.762516670000002,100.5502,no2,NO₂,ppm,False
+1304314,225673,National Housing Authority Dindaeng,13.762516670000002,100.5502,o3,O₃,ppm,False
+1304434,225673,National Housing Authority Dindaeng,13.762516670000002,100.5502,pm10,PM10,µg/m³,False
+1304204,225673,National Housing Authority Dindaeng,13.762516670000002,100.5502,pm25,PM2.5,µg/m³,True
+1304366,225674,"Municipality Office, Nan",18.7888833,100.7763166,co,CO,ppm,False
+1304173,225674,"Municipality Office, Nan",18.7888833,100.7763166,no2,NO₂,ppm,False
+1304362,225674,"Municipality Office, Nan",18.7888833,100.7763166,o3,O₃,ppm,False
+1304155,225674,"Municipality Office, Nan",18.7888833,100.7763166,pm10,PM10,µg/m³,False
+1304191,225674,"Municipality Office, Nan",18.7888833,100.7763166,pm25,PM2.5,µg/m³,True
+1304385,225674,"Municipality Office, Nan",18.7888833,100.7763166,so2,SO₂,ppm,False
+2009803,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,co,CO,ppm,False
+2009802,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,no2,NO₂,ppm,False
+2009804,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,o3,O₃,ppm,False
+2009807,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,pm10,PM10,µg/m³,False
+1304332,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,pm25,PM2.5,µg/m³,True
+2009813,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,so2,SO₂,ppm,False
+1304221,225676,Ayutthaya Witthayalai School,14.35222,100.565325,no2,NO₂,ppm,False
+1304142,225676,Ayutthaya Witthayalai School,14.35222,100.565325,o3,O₃,ppm,False
+1304223,225676,Ayutthaya Witthayalai School,14.35222,100.565325,pm10,PM10,µg/m³,False
+1304217,225676,Ayutthaya Witthayalai School,14.35222,100.565325,pm25,PM2.5,µg/m³,True
+1304175,225676,Ayutthaya Witthayalai School,14.35222,100.565325,so2,SO₂,ppm,False
+1304185,225677,"Lak Si District Office, Bangkok",13.887395,100.579247,pm25,PM2.5,µg/m³,True
+1304199,225678,"Bang Khae District Office, Bangkok",13.696314,100.409049,pm10,PM10,µg/m³,False
+1304073,225678,"Bang Khae District Office, Bangkok",13.696314,100.409049,pm25,PM2.5,µg/m³,True
+1304243,225679,"Dusit District Office, Bangkok",13.776664,100.520982,pm10,PM10,µg/m³,False
+1304309,225679,"Dusit District Office, Bangkok",13.776664,100.520982,pm25,PM2.5,µg/m³,True
+1304230,225681,"Soi Sukhumwit 63 Roadside Wattana, Bangkok",13.722096,100.584559,pm10,PM10,µg/m³,False
+1304248,225681,"Soi Sukhumwit 63 Roadside Wattana, Bangkok",13.722096,100.584559,pm25,PM2.5,µg/m³,True
+1304060,225682,King Mongkut's University of Technology Thonburi,13.651004,100.496673,pm10,PM10,µg/m³,False
+1304111,225682,King Mongkut's University of Technology Thonburi,13.651004,100.496673,pm25,PM2.5,µg/m³,True
+1304262,225683,"Nong Chok District Office, Bangkok",13.855362,100.86267,pm10,PM10,µg/m³,False
+1304139,225683,"Nong Chok District Office, Bangkok",13.855362,100.86267,pm25,PM2.5,µg/m³,True
+1304399,225684,Army Apartment Sam Sen,13.783554,100.5344645,pm25,PM2.5,µg/m³,True
+1561962,225686,Highway NO.3902 km.13 +600,13.636514,100.414262,co,CO,ppm,False
+1562219,225686,Highway NO.3902 km.13 +600,13.636514,100.414262,no2,NO₂,ppm,False
+1304367,225686,Highway NO.3902 km.13 +600,13.636514,100.414262,o3,O₃,ppm,False
+1304257,225686,Highway NO.3902 km.13 +600,13.636514,100.414262,pm10,PM10,µg/m³,False
+1304349,225686,Highway NO.3902 km.13 +600,13.636514,100.414262,pm25,PM2.5,µg/m³,True
+1304324,225688,"Ratchathewi District Office, Bangkok",13.7590851,100.5345788,pm10,PM10,µg/m³,False
+1304305,225688,"Ratchathewi District Office, Bangkok",13.7590851,100.5345788,pm25,PM2.5,µg/m³,True
+1304373,225689,Phutthamonthon 1 - Borommaratchachonnani Intersection,13.780778,100.426727,pm10,PM10,µg/m³,False
+1304065,225689,Phutthamonthon 1 - Borommaratchachonnani Intersection,13.780778,100.426727,pm25,PM2.5,µg/m³,True
+1306026,225691,"Ma Charean Roadside, Petcha Kasem 8, Nong Khaem",13.705582,100.343164,pm10,PM10,µg/m³,False
+1304326,225691,"Ma Charean Roadside, Petcha Kasem 8, Nong Khaem",13.705582,100.343164,pm25,PM2.5,µg/m³,True
+1304294,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,co,CO,ppm,False
+1551439,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,no2,NO₂,ppm,False
+1304100,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,o3,O₃,ppm,False
+1304129,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,pm10,PM10,µg/m³,False
+1304247,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,pm25,PM2.5,µg/m³,True
+1304093,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,so2,SO₂,ppm,False
+1304421,225693,"Debaratana Vejjanukul Hospital, Mae Chaem",18.498333,98.379444,pm10,PM10,µg/m³,False
+1304386,225693,"Debaratana Vejjanukul Hospital, Mae Chaem",18.498333,98.379444,pm25,PM2.5,µg/m³,True
+1317101,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,co,CO,ppm,False
+1317092,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,no2,NO₂,ppm,False
+1317102,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,o3,O₃,ppm,False
+1317088,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,pm10,PM10,µg/m³,False
+1317087,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,pm25,PM2.5,µg/m³,True
+1317100,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,so2,SO₂,ppm,False
+1317096,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,co,CO,ppm,False
+1317089,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,no2,NO₂,ppm,False
+1317095,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,o3,O₃,ppm,False
+1317090,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,pm10,PM10,µg/m³,False
+1317103,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,pm25,PM2.5,µg/m³,True
+1317105,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,so2,SO₂,ppm,False
+1317172,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,co,CO,ppm,False
+1317091,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,no2,NO₂,ppm,False
+1317099,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,o3,O₃,ppm,False
+1317106,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,pm10,PM10,µg/m³,False
+1317108,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,pm25,PM2.5,µg/m³,True
+1317098,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,so2,SO₂,ppm,False
+1317109,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,co,CO,ppm,False
+1317097,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,no2,NO₂,ppm,False
+1317107,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,o3,O₃,ppm,False
+1317104,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,pm10,PM10,µg/m³,False
+1317093,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,pm25,PM2.5,µg/m³,True
+1317094,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,so2,SO₂,ppm,False
+1317585,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,co,CO,ppm,False
+1317581,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,no2,NO₂,ppm,False
+1317580,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,o3,O₃,ppm,False
+1317582,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,pm10,PM10,µg/m³,False
+1317584,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,pm25,PM2.5,µg/m³,True
+1317579,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,so2,SO₂,ppm,False
+2009806,270250,Phetbura garden,16.418417,101.15655600000001,co,CO,ppm,False
+2009818,270250,Phetbura garden,16.418417,101.15655600000001,no2,NO₂,ppm,False
+2009820,270250,Phetbura garden,16.418417,101.15655600000001,o3,O₃,ppm,False
+2009821,270250,Phetbura garden,16.418417,101.15655600000001,pm10,PM10,µg/m³,False
+1559904,270250,Phetbura garden,16.418417,101.15655600000001,pm25,PM2.5,µg/m³,True
+2009819,270250,Phetbura garden,16.418417,101.15655600000001,so2,SO₂,ppm,False
+11862940,270702,Bueng Planchai,16.057448,103.651056,co,CO,ppm,False
+11862941,270702,Bueng Planchai,16.057448,103.651056,no2,NO₂,ppm,False
+11862937,270702,Bueng Planchai,16.057448,103.651056,o3,O₃,ppm,False
+11867131,270702,Bueng Planchai,16.057448,103.651056,pm10,PM10,µg/m³,False
+1561932,270702,Bueng Planchai,16.057448,103.651056,pm25,PM2.5,µg/m³,True
+11862946,270702,Bueng Planchai,16.057448,103.651056,so2,SO₂,ppm,False
+2000294,351927,Le Thai Community Park,17.006058999999997,99.81927,co,CO,ppm,False
+2000293,351927,Le Thai Community Park,17.006058999999997,99.81927,no2,NO₂,ppm,False
+2000289,351927,Le Thai Community Park,17.006058999999997,99.81927,o3,O₃,ppm,False
+2000290,351927,Le Thai Community Park,17.006058999999997,99.81927,pm10,PM10,µg/m³,False
+2000291,351927,Le Thai Community Park,17.006058999999997,99.81927,pm25,PM2.5,µg/m³,True
+2000292,351927,Le Thai Community Park,17.006058999999997,99.81927,so2,SO₂,ppm,False
+2007823,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,co,CO,ppm,False
+2007832,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,no2,NO₂,ppm,False
+2007824,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,o3,O₃,ppm,False
+2007830,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,pm10,PM10,µg/m³,False
+2007834,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,pm25,PM2.5,µg/m³,True
+2008278,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,so2,SO₂,ppm,False
+2007831,353741,"Phichit Provincial , Phichit",16.442554,100.322756,co,CO,ppm,False
+2008277,353741,"Phichit Provincial , Phichit",16.442554,100.322756,no2,NO₂,ppm,False
+2007833,353741,"Phichit Provincial , Phichit",16.442554,100.322756,o3,O₃,ppm,False
+2007826,353741,"Phichit Provincial , Phichit",16.442554,100.322756,pm10,PM10,µg/m³,False
+2007819,353741,"Phichit Provincial , Phichit",16.442554,100.322756,pm25,PM2.5,µg/m³,True
+2008273,353741,"Phichit Provincial , Phichit",16.442554,100.322756,so2,SO₂,ppm,False
+2007818,353742,Mukdahan Provincial Stadium,16.54257,104.7192,co,CO,ppm,False
+2007835,353742,Mukdahan Provincial Stadium,16.54257,104.7192,no2,NO₂,ppm,False
+2007825,353742,Mukdahan Provincial Stadium,16.54257,104.7192,o3,O₃,ppm,False
+2007822,353742,Mukdahan Provincial Stadium,16.54257,104.7192,pm10,PM10,µg/m³,False
+2007836,353742,Mukdahan Provincial Stadium,16.54257,104.7192,pm25,PM2.5,µg/m³,True
+2007837,353742,Mukdahan Provincial Stadium,16.54257,104.7192,so2,SO₂,ppm,False
+2007839,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,co,CO,ppm,False
+2007820,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,no2,NO₂,ppm,False
+2007817,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,o3,O₃,ppm,False
+2007816,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,pm10,PM10,µg/m³,False
+2007829,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,pm25,PM2.5,µg/m³,True
+2007838,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,so2,SO₂,ppm,False
+2009811,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,co,CO,ppm,False
+2009810,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,no2,NO₂,ppm,False
+2009814,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,o3,O₃,ppm,False
+2009805,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,pm10,PM10,µg/m³,False
+2009817,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,pm25,PM2.5,µg/m³,True
+2009812,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,so2,SO₂,ppm,False
+2076218,368390,Thawee Wanarom Park,13.7435329,100.3526893,pm25,PM2.5,µg/m³,True
+2076229,368391,Suan Luang Rama IX,13.6881393,100.6579657,pm25,PM2.5,µg/m³,True
+2076223,368392,Ramintra Sports Park,13.8778763,100.6207085,pm25,PM2.5,µg/m³,True
+2076221,368393,Rommani Thungsikan Park,13.9288678,100.5684666,pm25,PM2.5,µg/m³,True
+2076227,368394,Lumpini park,13.732225,100.5448381,pm25,PM2.5,µg/m³,True
+2076215,368395,Thonburirom Park,13.6502295,100.4909771,pm25,PM2.5,µg/m³,True
+2076225,368396,Queen Sirikit Park,13.8055472,100.5488338,pm25,PM2.5,µg/m³,True
+2076216,368397,Rama VIII Park,13.7693437,100.4945337,pm25,PM2.5,µg/m³,True
+2076232,368399,Benjakitti Park,13.7328791,100.5600172,pm25,PM2.5,µg/m³,True
+2076217,368401,Nong Chok Park,13.855656,100.8585539,pm25,PM2.5,µg/m³,True
+2076231,368402,Serithai Park,13.7855673,100.6733359,pm25,PM2.5,µg/m³,True
+2076226,368403,Chatuchak Park,13.802546,100.5509191,pm25,PM2.5,µg/m³,True
+2076214,368404,"60th Anniversary of Queen Sirikit Park ,Kheha Romklao Road, Lat Krabang, Bangkok",13.7631141,100.7302101,pm25,PM2.5,µg/m³,True
+2076222,368405,Bang Khae Phirom Park,13.6863478,100.3844036,pm25,PM2.5,µg/m³,True
+2076224,368406,80th Anniversary Commemoration Park,13.7716446,100.4681128,pm25,PM2.5,µg/m³,True
+2076220,368407,Wacchirabenchatat Park,13.8118516,100.5535825,pm25,PM2.5,µg/m³,True
+2076228,368408,Phra Nakhon Park,13.7201042,100.7807077,pm25,PM2.5,µg/m³,True
+2076618,368485,Benchasiri Park,13.7304916,100.5684634,pm25,PM2.5,µg/m³,True
+11862949,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,co,CO,ppm,False
+11862943,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,no2,NO₂,ppm,False
+11862952,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,o3,O₃,ppm,False
+2158913,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,pm10,PM10,µg/m³,False
+2158912,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,pm25,PM2.5,µg/m³,True
+11862944,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,so2,SO₂,ppm,False
+2166411,387511,Wiang Subdistrict Disaster Prevention and Mitigation Center,20.2575,100.4025,pm10,PM10,µg/m³,False
+2166412,387511,Wiang Subdistrict Disaster Prevention and Mitigation Center,20.2575,100.4025,pm25,PM2.5,µg/m³,True
+2167057,387660,Mueang Na Subdistrict Municipality Office,19.593889,98.961667,pm10,PM10,µg/m³,False
+2167058,387660,Mueang Na Subdistrict Municipality Office,19.593889,98.961667,pm25,PM2.5,µg/m³,True
+2172926,388962,Li District Office,17.802222,98.949722,pm10,PM10,µg/m³,False
+2172925,388962,Li District Office,17.802222,98.949722,pm25,PM2.5,µg/m³,True
+7970840,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,pm1,PM1,µg/m³,False
+7978581,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,pm1,PM1,µg/m³,False
+7970903,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,pm10,PM10,µg/m³,False
+7978591,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,pm10,PM10,µg/m³,False
+6530181,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,pm25,PM2.5,µg/m³,True
+7972252,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,relativehumidity,RH,%,False
+6530169,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,temperature,Temperature (C),c,False
+7972274,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,um003,PM0.3 count,particles/cm³,False
+7978555,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,pm1,PM1,µg/m³,False
+7971068,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,pm1,PM1,µg/m³,False
+7970869,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,pm10,PM10,µg/m³,False
+7978508,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,pm10,PM10,µg/m³,False
+6530178,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,pm25,PM2.5,µg/m³,True
+7972287,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,relativehumidity,RH,%,False
+6530177,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,temperature,Temperature (C),c,False
+7972256,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,um003,PM0.3 count,particles/cm³,False
+7979026,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,pm1,PM1,µg/m³,False
+7970876,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,pm1,PM1,µg/m³,False
+7979029,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,pm10,PM10,µg/m³,False
+7971236,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,pm10,PM10,µg/m³,False
+6530173,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,pm25,PM2.5,µg/m³,True
+7972194,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,relativehumidity,RH,%,False
+6530183,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,temperature,Temperature (C),c,False
+7972189,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,um003,PM0.3 count,particles/cm³,False
+7971072,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,pm1,PM1,µg/m³,False
+7979108,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,pm1,PM1,µg/m³,False
+7979113,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,pm10,PM10,µg/m³,False
+7970772,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,pm10,PM10,µg/m³,False
+6530208,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,pm25,PM2.5,µg/m³,True
+7973285,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,relativehumidity,RH,%,False
+6530217,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,temperature,Temperature (C),c,False
+7973317,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,um003,PM0.3 count,particles/cm³,False
+7971160,1236022,แม่กวง,18.8266136,99.0523185,pm1,PM1,µg/m³,False
+7978459,1236022,แม่กวง,18.8266136,99.0523185,pm1,PM1,µg/m³,False
+7978505,1236022,แม่กวง,18.8266136,99.0523185,pm10,PM10,µg/m³,False
+7971049,1236022,แม่กวง,18.8266136,99.0523185,pm10,PM10,µg/m³,False
+6530236,1236022,แม่กวง,18.8266136,99.0523185,pm25,PM2.5,µg/m³,True
+7972448,1236022,แม่กวง,18.8266136,99.0523185,relativehumidity,RH,%,False
+6530230,1236022,แม่กวง,18.8266136,99.0523185,temperature,Temperature (C),c,False
+7972438,1236022,แม่กวง,18.8266136,99.0523185,um003,PM0.3 count,particles/cm³,False
+7970587,1236024,สันโป่ง,18.9375111,98.9566944,pm1,PM1,µg/m³,False
+7970601,1236024,สันโป่ง,18.9375111,98.9566944,pm10,PM10,µg/m³,False
+6530233,1236024,สันโป่ง,18.9375111,98.9566944,pm25,PM2.5,µg/m³,True
+7970590,1236024,สันโป่ง,18.9375111,98.9566944,relativehumidity,RH,%,False
+6530234,1236024,สันโป่ง,18.9375111,98.9566944,temperature,Temperature (C),c,False
+7970629,1236024,สันโป่ง,18.9375111,98.9566944,um003,PM0.3 count,particles/cm³,False
+7979120,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,pm1,PM1,µg/m³,False
+7971226,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,pm1,PM1,µg/m³,False
+7979125,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,pm10,PM10,µg/m³,False
+7971204,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,pm10,PM10,µg/m³,False
+6530253,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,pm25,PM2.5,µg/m³,True
+7973319,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,relativehumidity,RH,%,False
+6530263,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,temperature,Temperature (C),c,False
+7973293,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,um003,PM0.3 count,particles/cm³,False
+7979103,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,pm1,PM1,µg/m³,False
+7971001,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,pm1,PM1,µg/m³,False
+7979088,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,pm10,PM10,µg/m³,False
+7971232,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,pm10,PM10,µg/m³,False
+6530251,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,pm25,PM2.5,µg/m³,True
+7972531,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,relativehumidity,RH,%,False
+6530265,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,temperature,Temperature (C),c,False
+7972504,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,um003,PM0.3 count,particles/cm³,False
+9576781,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,pm1,PM1,µg/m³,False
+9576804,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,pm10,PM10,µg/m³,False
+6530276,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,pm25,PM2.5,µg/m³,True
+9576774,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,relativehumidity,RH,%,False
+6530287,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,temperature,Temperature (C),c,False
+9576769,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,um003,PM0.3 count,particles/cm³,False
+7970986,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,pm1,PM1,µg/m³,False
+7979051,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,pm1,PM1,µg/m³,False
+7979066,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,pm10,PM10,µg/m³,False
+7971331,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,pm10,PM10,µg/m³,False
+6530303,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,pm25,PM2.5,µg/m³,True
+7973320,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,relativehumidity,RH,%,False
+6530294,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,temperature,Temperature (C),c,False
+7973294,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,um003,PM0.3 count,particles/cm³,False
+7971062,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,pm1,PM1,µg/m³,False
+7979063,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,pm1,PM1,µg/m³,False
+7979060,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,pm10,PM10,µg/m³,False
+7971261,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,pm10,PM10,µg/m³,False
+6530291,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,pm25,PM2.5,µg/m³,True
+7972496,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,relativehumidity,RH,%,False
+6530295,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,temperature,Temperature (C),c,False
+7972526,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,um003,PM0.3 count,particles/cm³,False
+7974066,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,pm1,PM1,µg/m³,False
+7974035,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,pm10,PM10,µg/m³,False
+6530321,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,pm25,PM2.5,µg/m³,True
+7974056,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,relativehumidity,RH,%,False
+6530325,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,temperature,Temperature (C),c,False
+7974036,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,um003,PM0.3 count,particles/cm³,False
+6574440,1290682,Ranong Municipal office,9.961849,98.639341,pm10,PM10,µg/m³,False
+6574439,1290682,Ranong Municipal office,9.961849,98.639341,pm25,PM2.5,µg/m³,True
+6589542,1299596,Phangnga Provincial Government Center,8.424964,98.528719,pm10,PM10,µg/m³,False
+6589543,1299596,Phangnga Provincial Government Center,8.424964,98.528719,pm25,PM2.5,µg/m³,True
+7970692,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,pm1,PM1,µg/m³,False
+7970673,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,pm10,PM10,µg/m³,False
+6716468,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,pm25,PM2.5,µg/m³,True
+7979046,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,pm25,PM2.5,µg/m³,True
+7970680,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,relativehumidity,RH,%,False
+6716469,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,temperature,Temperature (C),c,False
+7979098,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,temperature,Temperature (C),c,False
+7970651,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,um003,PM0.3 count,particles/cm³,False
+7978080,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,pm1,PM1,µg/m³,False
+7971026,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,pm1,PM1,µg/m³,False
+7978084,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,pm10,PM10,µg/m³,False
+7971205,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,pm10,PM10,µg/m³,False
+7076722,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,pm25,PM2.5,µg/m³,True
+7973048,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,relativehumidity,RH,%,False
+7076728,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,temperature,Temperature (C),c,False
+7973046,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,um003,PM0.3 count,particles/cm³,False
+7970824,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,pm1,PM1,µg/m³,False
+7978559,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,pm1,PM1,µg/m³,False
+7970900,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,pm10,PM10,µg/m³,False
+7978561,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,pm10,PM10,µg/m³,False
+7086282,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,pm25,PM2.5,µg/m³,True
+7973171,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,relativehumidity,RH,%,False
+7086283,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,temperature,Temperature (C),c,False
+7973141,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,um003,PM0.3 count,particles/cm³,False
+7093747,1650686,Mueang Chaiyaphum Municipality Stadium,15.81148,102.02281,co,CO,ppm,False
+7093748,1650686,Mueang Chaiyaphum Municipality Stadium,15.81148,102.02281,no2,NO₂,ppm,False
+7093740,1650686,Mueang Chaiyaphum Municipality Stadium,15.81148,102.02281,o3,O₃,ppm,False
+7093737,1650686,Mueang Chaiyaphum Municipality Stadium,15.81148,102.02281,pm25,PM2.5,µg/m³,True
+7093744,1650686,Mueang Chaiyaphum Municipality Stadium,15.81148,102.02281,so2,SO₂,ppm,False
+7093735,1650687,Phaya Thaen Public Park,15.783860999999998,104.154639,co,CO,ppm,False
+7093745,1650687,Phaya Thaen Public Park,15.783860999999998,104.154639,no2,NO₂,ppm,False
+7093742,1650687,Phaya Thaen Public Park,15.783860999999998,104.154639,o3,O₃,ppm,False
+7093739,1650687,Phaya Thaen Public Park,15.783860999999998,104.154639,pm25,PM2.5,µg/m³,True
+7093746,1650687,Phaya Thaen Public Park,15.783860999999998,104.154639,so2,SO₂,ppm,False
+7093741,1650688,SINGBURI SCHOOL,14.8933874,100.4130773,co,CO,ppm,False
+7093736,1650688,SINGBURI SCHOOL,14.8933874,100.4130773,no2,NO₂,ppm,False
+7093738,1650688,SINGBURI SCHOOL,14.8933874,100.4130773,o3,O₃,ppm,False
+7093743,1650688,SINGBURI SCHOOL,14.8933874,100.4130773,pm25,PM2.5,µg/m³,True
+7093749,1650688,SINGBURI SCHOOL,14.8933874,100.4130773,so2,SO₂,ppm,False
+7338549,1785688,Amnat Charoen Municipality,15.875800000000002,104.6223,co,CO,ppm,False
+7338538,1785688,Amnat Charoen Municipality,15.875800000000002,104.6223,no2,NO₂,ppm,False
+7338552,1785688,Amnat Charoen Municipality,15.875800000000002,104.6223,o3,O₃,ppm,False
+7338554,1785688,Amnat Charoen Municipality,15.875800000000002,104.6223,pm25,PM2.5,µg/m³,True
+7338547,1785688,Amnat Charoen Municipality,15.875800000000002,104.6223,so2,SO₂,ppm,False
+7338550,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,co,CO,ppm,False
+7340491,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,no2,NO₂,ppm,False
+7338561,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,o3,O₃,ppm,False
+7479665,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,pm10,PM10,µg/m³,False
+7338537,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,pm25,PM2.5,µg/m³,True
+7340492,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,so2,SO₂,ppm,False
+7338544,1785691,Nakhon Nayok Municipality Public Health Service Center,14.204219999999998,101.21509,co,CO,ppm,False
+7338548,1785691,Nakhon Nayok Municipality Public Health Service Center,14.204219999999998,101.21509,no2,NO₂,ppm,False
+7338536,1785691,Nakhon Nayok Municipality Public Health Service Center,14.204219999999998,101.21509,o3,O₃,ppm,False
+7338558,1785691,Nakhon Nayok Municipality Public Health Service Center,14.204219999999998,101.21509,pm25,PM2.5,µg/m³,True
+7338546,1785691,Nakhon Nayok Municipality Public Health Service Center,14.204219999999998,101.21509,so2,SO₂,ppm,False
+7338531,1785692,Nong Bueng Kan Park,18.362008,103.65977000000001,co,CO,ppm,False
+7338553,1785692,Nong Bueng Kan Park,18.362008,103.65977000000001,no2,NO₂,ppm,False
+7338543,1785692,Nong Bueng Kan Park,18.362008,103.65977000000001,o3,O₃,ppm,False
+7338540,1785692,Nong Bueng Kan Park,18.362008,103.65977000000001,pm25,PM2.5,µg/m³,True
+7338545,1785692,Nong Bueng Kan Park,18.362008,103.65977000000001,so2,SO₂,ppm,False
+7338542,1785694,Surin Meteorological Center,14.8762222,103.4965833,co,CO,ppm,False
+7338555,1785694,Surin Meteorological Center,14.8762222,103.4965833,no2,NO₂,ppm,False
+7338530,1785694,Surin Meteorological Center,14.8762222,103.4965833,o3,O₃,ppm,False
+7338551,1785694,Surin Meteorological Center,14.8762222,103.4965833,pm25,PM2.5,µg/m³,True
+7338557,1785694,Surin Meteorological Center,14.8762222,103.4965833,so2,SO₂,ppm,False
+7431257,1861095,Wiang Subdistrict Disaster Prevention and Mitigation Center,18.804894,98.900698,pm25,PM2.5,µg/m³,True
+8692080,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,pm1,PM1,µg/m³,False
+8692069,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,pm10,PM10,µg/m³,False
+8692076,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,pm25,PM2.5,µg/m³,True
+7431742,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,pm25,PM2.5,µg/m³,True
+8692079,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,relativehumidity,RH,%,False
+8692070,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,temperature,Temperature (C),c,False
+7431743,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,temperature,Temperature (C),c,False
+8692077,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,um003,PM0.3 count,particles/cm³,False
+7434913,1864570,"Provincial Electricity Authority, Hot District Branch",18.172495,98.61069,pm25,PM2.5,µg/m³,True
+7443667,1873401,Sisaket Meteorological Center,15.087087,104.326787,co,CO,ppm,False
+7443666,1873401,Sisaket Meteorological Center,15.087087,104.326787,no2,NO₂,ppm,False
+7443670,1873401,Sisaket Meteorological Center,15.087087,104.326787,o3,O₃,ppm,False
+7443668,1873401,Sisaket Meteorological Center,15.087087,104.326787,pm25,PM2.5,µg/m³,True
+7443669,1873401,Sisaket Meteorological Center,15.087087,104.326787,so2,SO₂,ppm,False
+7466393,1894642,Savvi Condominium Phahol-Ari,13.77865,100.54655,pm1,PM1,µg/m³,False
+7466394,1894642,Savvi Condominium Phahol-Ari,13.77865,100.54655,pm10,PM10,µg/m³,False
+7466395,1894642,Savvi Condominium Phahol-Ari,13.77865,100.54655,pm25,PM2.5,µg/m³,True
+7466397,1894642,Savvi Condominium Phahol-Ari,13.77865,100.54655,temperature,Temperature (F),f,False
+7466396,1894642,Savvi Condominium Phahol-Ari,13.77865,100.54655,temperature,Temperature (C),c,False
+15404145,1896763,Pai Airport,19.369637,98.43596,pm10,PM10,µg/m³,False
+7468522,1896763,Pai Airport,19.369637,98.43596,pm25,PM2.5,µg/m³,True
+11862947,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,co,CO,ppm,False
+11862939,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,no2,NO₂,ppm,False
+11862951,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,o3,O₃,ppm,False
+11862945,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,pm10,PM10,µg/m³,False
+7576283,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,pm25,PM2.5,µg/m³,True
+11862950,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,so2,SO₂,ppm,False
+7973834,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,pm1,PM1,µg/m³,False
+7973803,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,pm10,PM10,µg/m³,False
+7725494,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,pm25,PM2.5,µg/m³,True
+7973800,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,relativehumidity,RH,%,False
+7725504,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,temperature,Temperature (C),c,False
+7973802,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,um003,PM0.3 count,particles/cm³,False
+7736413,2132593,Phetchaburi Municipality,13.11249031,99.9461325,pm25,PM2.5,µg/m³,True
+7971061,2136949,Pai: Wednesday Market,19.351845,98.4411552,pm1,PM1,µg/m³,False
+7978241,2136949,Pai: Wednesday Market,19.351845,98.4411552,pm1,PM1,µg/m³,False
+7978255,2136949,Pai: Wednesday Market,19.351845,98.4411552,pm10,PM10,µg/m³,False
+7971367,2136949,Pai: Wednesday Market,19.351845,98.4411552,pm10,PM10,µg/m³,False
+7741884,2136949,Pai: Wednesday Market,19.351845,98.4411552,pm25,PM2.5,µg/m³,True
+7971758,2136949,Pai: Wednesday Market,19.351845,98.4411552,relativehumidity,RH,%,False
+7741883,2136949,Pai: Wednesday Market,19.351845,98.4411552,temperature,Temperature (C),c,False
+7971774,2136949,Pai: Wednesday Market,19.351845,98.4411552,um003,PM0.3 count,particles/cm³,False
+7977919,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,pm1,PM1,µg/m³,False
+7971294,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,pm1,PM1,µg/m³,False
+7977909,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,pm10,PM10,µg/m³,False
+7971191,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,pm10,PM10,µg/m³,False
+7749647,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,pm25,PM2.5,µg/m³,True
+7971460,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,relativehumidity,RH,%,False
+7749638,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,temperature,Temperature (C),c,False
+7971459,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,um003,PM0.3 count,particles/cm³,False
+7970938,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm1,PM1,µg/m³,False
+7978016,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm1,PM1,µg/m³,False
+7971287,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm10,PM10,µg/m³,False
+7977975,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm10,PM10,µg/m³,False
+7749859,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm25,PM2.5,µg/m³,True
+7978021,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm25,PM2.5,µg/m³,True
+7971447,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,relativehumidity,RH,%,False
+7749860,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,temperature,Temperature (C),c,False
+7978007,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,temperature,Temperature (C),c,False
+7971465,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,um003,PM0.3 count,particles/cm³,False
+7978238,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,pm1,PM1,µg/m³,False
+7970842,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,pm1,PM1,µg/m³,False
+7970801,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,pm10,PM10,µg/m³,False
+7978240,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,pm10,PM10,µg/m³,False
+7754671,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,pm25,PM2.5,µg/m³,True
+7971542,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,relativehumidity,RH,%,False
+7754666,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,temperature,Temperature (C),c,False
+7971531,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,um003,PM0.3 count,particles/cm³,False
+7978209,2147304,Tin That,19.3172193,98.439397,pm1,PM1,µg/m³,False
+7971251,2147304,Tin That,19.3172193,98.439397,pm1,PM1,µg/m³,False
+7978233,2147304,Tin That,19.3172193,98.439397,pm10,PM10,µg/m³,False
+7970996,2147304,Tin That,19.3172193,98.439397,pm10,PM10,µg/m³,False
+7978228,2147304,Tin That,19.3172193,98.439397,pm25,PM2.5,µg/m³,True
+7756030,2147304,Tin That,19.3172193,98.439397,pm25,PM2.5,µg/m³,True
+7971577,2147304,Tin That,19.3172193,98.439397,relativehumidity,RH,%,False
+7756028,2147304,Tin That,19.3172193,98.439397,temperature,Temperature (C),c,False
+7978225,2147304,Tin That,19.3172193,98.439397,temperature,Temperature (C),c,False
+7971612,2147304,Tin That,19.3172193,98.439397,um003,PM0.3 count,particles/cm³,False
+7970935,2151718,Wiang Nuea Moat,19.3747778,98.4453889,pm1,PM1,µg/m³,False
+7978383,2151718,Wiang Nuea Moat,19.3747778,98.4453889,pm1,PM1,µg/m³,False
+7978330,2151718,Wiang Nuea Moat,19.3747778,98.4453889,pm10,PM10,µg/m³,False
+7970989,2151718,Wiang Nuea Moat,19.3747778,98.4453889,pm10,PM10,µg/m³,False
+7761087,2151718,Wiang Nuea Moat,19.3747778,98.4453889,pm25,PM2.5,µg/m³,True
+7971903,2151718,Wiang Nuea Moat,19.3747778,98.4453889,relativehumidity,RH,%,False
+7761088,2151718,Wiang Nuea Moat,19.3747778,98.4453889,temperature,Temperature (C),c,False
+7971864,2151718,Wiang Nuea Moat,19.3747778,98.4453889,um003,PM0.3 count,particles/cm³,False
+7970931,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,pm1,PM1,µg/m³,False
+7978203,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,pm1,PM1,µg/m³,False
+7978150,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,pm10,PM10,µg/m³,False
+7971339,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,pm10,PM10,µg/m³,False
+7763352,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,pm25,PM2.5,µg/m³,True
+7972065,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,relativehumidity,RH,%,False
+7763351,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,temperature,Temperature (C),c,False
+7972078,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,um003,PM0.3 count,particles/cm³,False
+7979649,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,pm1,PM1,µg/m³,False
+7970785,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,pm1,PM1,µg/m³,False
+7979662,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,pm10,PM10,µg/m³,False
+7971310,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,pm10,PM10,µg/m³,False
+7765489,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,pm25,PM2.5,µg/m³,True
+7971690,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,relativehumidity,RH,%,False
+7765473,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,temperature,Temperature (C),c,False
+7971722,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,um003,PM0.3 count,particles/cm³,False
+7970960,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,pm1,PM1,µg/m³,False
+7979761,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,pm1,PM1,µg/m³,False
+7971272,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,pm10,PM10,µg/m³,False
+7979792,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,pm10,PM10,µg/m³,False
+7768319,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,pm25,PM2.5,µg/m³,True
+7971701,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,relativehumidity,RH,%,False
+7768327,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,temperature,Temperature (C),c,False
+7971682,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,um003,PM0.3 count,particles/cm³,False
+7979688,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,pm1,PM1,µg/m³,False
+7971300,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,pm1,PM1,µg/m³,False
+7971098,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,pm10,PM10,µg/m³,False
+7979678,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,pm10,PM10,µg/m³,False
+7779239,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,pm25,PM2.5,µg/m³,True
+7971778,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,relativehumidity,RH,%,False
+7779241,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,temperature,Temperature (C),c,False
+7971800,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,um003,PM0.3 count,particles/cm³,False
+7979660,2174592,Chiang moi,18.78987,98.99583,pm1,PM1,µg/m³,False
+7970933,2174592,Chiang moi,18.78987,98.99583,pm1,PM1,µg/m³,False
+7979641,2174592,Chiang moi,18.78987,98.99583,pm10,PM10,µg/m³,False
+7971057,2174592,Chiang moi,18.78987,98.99583,pm10,PM10,µg/m³,False
+7788909,2174592,Chiang moi,18.78987,98.99583,pm25,PM2.5,µg/m³,True
+7971843,2174592,Chiang moi,18.78987,98.99583,relativehumidity,RH,%,False
+7788916,2174592,Chiang moi,18.78987,98.99583,temperature,Temperature (C),c,False
+7971819,2174592,Chiang moi,18.78987,98.99583,um003,PM0.3 count,particles/cm³,False
+7979755,2181641,ทองหล่อ 8,13.7316,100.5834,pm1,PM1,µg/m³,False
+7970992,2181641,ทองหล่อ 8,13.7316,100.5834,pm1,PM1,µg/m³,False
+7979754,2181641,ทองหล่อ 8,13.7316,100.5834,pm10,PM10,µg/m³,False
+7970991,2181641,ทองหล่อ 8,13.7316,100.5834,pm10,PM10,µg/m³,False
+7790011,2181641,ทองหล่อ 8,13.7316,100.5834,pm25,PM2.5,µg/m³,True
+7971881,2181641,ทองหล่อ 8,13.7316,100.5834,relativehumidity,RH,%,False
+7790006,2181641,ทองหล่อ 8,13.7316,100.5834,temperature,Temperature (C),c,False
+7971892,2181641,ทองหล่อ 8,13.7316,100.5834,um003,PM0.3 count,particles/cm³,False
+7971091,2297552,Tha Pai Hot Springs,19.307811,98.473538,pm1,PM1,µg/m³,False
+7979698,2297552,Tha Pai Hot Springs,19.307811,98.473538,pm1,PM1,µg/m³,False
+7970851,2297552,Tha Pai Hot Springs,19.307811,98.473538,pm10,PM10,µg/m³,False
+7979694,2297552,Tha Pai Hot Springs,19.307811,98.473538,pm10,PM10,µg/m³,False
+7796486,2297552,Tha Pai Hot Springs,19.307811,98.473538,pm25,PM2.5,µg/m³,True
+7971889,2297552,Tha Pai Hot Springs,19.307811,98.473538,relativehumidity,RH,%,False
+7796487,2297552,Tha Pai Hot Springs,19.307811,98.473538,temperature,Temperature (C),c,False
+7971907,2297552,Tha Pai Hot Springs,19.307811,98.473538,um003,PM0.3 count,particles/cm³,False
+7971158,2315448,Muang Soi Health Center,19.395894,98.404624,pm1,PM1,µg/m³,False
+7979280,2315448,Muang Soi Health Center,19.395894,98.404624,pm1,PM1,µg/m³,False
+7971127,2315448,Muang Soi Health Center,19.395894,98.404624,pm10,PM10,µg/m³,False
+7979299,2315448,Muang Soi Health Center,19.395894,98.404624,pm10,PM10,µg/m³,False
+7796897,2315448,Muang Soi Health Center,19.395894,98.404624,pm25,PM2.5,µg/m³,True
+7971825,2315448,Muang Soi Health Center,19.395894,98.404624,relativehumidity,RH,%,False
+7796905,2315448,Muang Soi Health Center,19.395894,98.404624,temperature,Temperature (C),c,False
+7971808,2315448,Muang Soi Health Center,19.395894,98.404624,um003,PM0.3 count,particles/cm³,False
+7971266,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,pm1,PM1,µg/m³,False
+7979680,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,pm1,PM1,µg/m³,False
+7971185,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,pm10,PM10,µg/m³,False
+7979700,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,pm10,PM10,µg/m³,False
+7797649,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,pm25,PM2.5,µg/m³,True
+7971871,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,relativehumidity,RH,%,False
+7797652,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,temperature,Temperature (C),c,False
+7971866,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,um003,PM0.3 count,particles/cm³,False
+7979227,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,pm1,PM1,µg/m³,False
+7970891,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,pm1,PM1,µg/m³,False
+7970963,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,pm10,PM10,µg/m³,False
+7979228,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,pm10,PM10,µg/m³,False
+7798219,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,pm25,PM2.5,µg/m³,True
+7971630,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,relativehumidity,RH,%,False
+7798220,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,temperature,Temperature (C),c,False
+7971644,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,um003,PM0.3 count,particles/cm³,False
+7970793,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm1,PM1,µg/m³,False
+7979350,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm1,PM1,µg/m³,False
+7970974,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm10,PM10,µg/m³,False
+7979341,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm10,PM10,µg/m³,False
+7802105,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm25,PM2.5,µg/m³,True
+7979345,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm25,PM2.5,µg/m³,True
+7971649,2375197,Mae Khong Border Patrol,19.385612,98.437128,relativehumidity,RH,%,False
+7979359,2375197,Mae Khong Border Patrol,19.385612,98.437128,temperature,Temperature (C),c,False
+7802106,2375197,Mae Khong Border Patrol,19.385612,98.437128,temperature,Temperature (C),c,False
+7971641,2375197,Mae Khong Border Patrol,19.385612,98.437128,um003,PM0.3 count,particles/cm³,False
+7971233,2384279,Mae Na Toeng School,19.393767,98.42108,pm1,PM1,µg/m³,False
+7979343,2384279,Mae Na Toeng School,19.393767,98.42108,pm1,PM1,µg/m³,False
+7970771,2384279,Mae Na Toeng School,19.393767,98.42108,pm10,PM10,µg/m³,False
+7979370,2384279,Mae Na Toeng School,19.393767,98.42108,pm10,PM10,µg/m³,False
+7812174,2384279,Mae Na Toeng School,19.393767,98.42108,pm25,PM2.5,µg/m³,True
+7971982,2384279,Mae Na Toeng School,19.393767,98.42108,relativehumidity,RH,%,False
+7812172,2384279,Mae Na Toeng School,19.393767,98.42108,temperature,Temperature (C),c,False
+7972029,2384279,Mae Na Toeng School,19.393767,98.42108,um003,PM0.3 count,particles/cm³,False
+7971199,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,pm1,PM1,µg/m³,False
+7979627,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,pm1,PM1,µg/m³,False
+7979643,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,pm10,PM10,µg/m³,False
+7970814,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,pm10,PM10,µg/m³,False
+7812177,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,pm25,PM2.5,µg/m³,True
+7971662,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,relativehumidity,RH,%,False
+7812171,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,temperature,Temperature (C),c,False
+7971676,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,um003,PM0.3 count,particles/cm³,False
+7970871,2384585,Mae Khong Health Center,19.385735,98.439518,pm1,PM1,µg/m³,False
+7979550,2384585,Mae Khong Health Center,19.385735,98.439518,pm1,PM1,µg/m³,False
+7970807,2384585,Mae Khong Health Center,19.385735,98.439518,pm10,PM10,µg/m³,False
+7979513,2384585,Mae Khong Health Center,19.385735,98.439518,pm10,PM10,µg/m³,False
+7979506,2384585,Mae Khong Health Center,19.385735,98.439518,pm25,PM2.5,µg/m³,True
+7812301,2384585,Mae Khong Health Center,19.385735,98.439518,pm25,PM2.5,µg/m³,True
+7971869,2384585,Mae Khong Health Center,19.385735,98.439518,relativehumidity,RH,%,False
+7812302,2384585,Mae Khong Health Center,19.385735,98.439518,temperature,Temperature (C),c,False
+7979515,2384585,Mae Khong Health Center,19.385735,98.439518,temperature,Temperature (C),c,False
+7971914,2384585,Mae Khong Health Center,19.385735,98.439518,um003,PM0.3 count,particles/cm³,False
+7971195,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,pm1,PM1,µg/m³,False
+7977925,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,pm1,PM1,µg/m³,False
+7970837,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,pm10,PM10,µg/m³,False
+7977959,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,pm10,PM10,µg/m³,False
+7824196,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,pm25,PM2.5,µg/m³,True
+7971925,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,relativehumidity,RH,%,False
+7824195,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,temperature,Temperature (C),c,False
+7971952,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,um003,PM0.3 count,particles/cm³,False
+7834586,2402491," Wat Khlong Toey Nai School, Bangkok",13.71037,100.56115,pm1,PM1,µg/m³,False
+7834587,2402491," Wat Khlong Toey Nai School, Bangkok",13.71037,100.56115,pm10,PM10,µg/m³,False
+7834588,2402491," Wat Khlong Toey Nai School, Bangkok",13.71037,100.56115,pm25,PM2.5,µg/m³,True
+7834590,2402491," Wat Khlong Toey Nai School, Bangkok",13.71037,100.56115,temperature,Temperature (F),f,False
+7834589,2402491," Wat Khlong Toey Nai School, Bangkok",13.71037,100.56115,temperature,Temperature (C),c,False
+7971361,2429963,Mae Ping Health Center,19.28607,98.468214,pm1,PM1,µg/m³,False
+7979351,2429963,Mae Ping Health Center,19.28607,98.468214,pm1,PM1,µg/m³,False
+7979313,2429963,Mae Ping Health Center,19.28607,98.468214,pm10,PM10,µg/m³,False
+7971375,2429963,Mae Ping Health Center,19.28607,98.468214,pm10,PM10,µg/m³,False
+7868945,2429963,Mae Ping Health Center,19.28607,98.468214,pm25,PM2.5,µg/m³,True
+7972186,2429963,Mae Ping Health Center,19.28607,98.468214,relativehumidity,RH,%,False
+7868944,2429963,Mae Ping Health Center,19.28607,98.468214,temperature,Temperature (C),c,False
+7972212,2429963,Mae Ping Health Center,19.28607,98.468214,um003,PM0.3 count,particles/cm³,False
+7971299,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,pm1,PM1,µg/m³,False
+7979507,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,pm1,PM1,µg/m³,False
+7971134,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,pm10,PM10,µg/m³,False
+7979526,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,pm10,PM10,µg/m³,False
+7880296,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,pm25,PM2.5,µg/m³,True
+7972220,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,relativehumidity,RH,%,False
+7880297,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,temperature,Temperature (C),c,False
+7972235,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,um003,PM0.3 count,particles/cm³,False
+7971147,2439859,Wat Mo Paeng,19.379659,98.396488,pm1,PM1,µg/m³,False
+7979298,2439859,Wat Mo Paeng,19.379659,98.396488,pm1,PM1,µg/m³,False
+7971056,2439859,Wat Mo Paeng,19.379659,98.396488,pm10,PM10,µg/m³,False
+7979267,2439859,Wat Mo Paeng,19.379659,98.396488,pm10,PM10,µg/m³,False
+7881259,2439859,Wat Mo Paeng,19.379659,98.396488,pm25,PM2.5,µg/m³,True
+7972137,2439859,Wat Mo Paeng,19.379659,98.396488,relativehumidity,RH,%,False
+7881244,2439859,Wat Mo Paeng,19.379659,98.396488,temperature,Temperature (C),c,False
+7972144,2439859,Wat Mo Paeng,19.379659,98.396488,um003,PM0.3 count,particles/cm³,False
+7979334,2457250,Muang Rae Police Box,19.241398,98.44963,pm1,PM1,µg/m³,False
+7971255,2457250,Muang Rae Police Box,19.241398,98.44963,pm1,PM1,µg/m³,False
+7979329,2457250,Muang Rae Police Box,19.241398,98.44963,pm10,PM10,µg/m³,False
+7971122,2457250,Muang Rae Police Box,19.241398,98.44963,pm10,PM10,µg/m³,False
+7901662,2457250,Muang Rae Police Box,19.241398,98.44963,pm25,PM2.5,µg/m³,True
+7971748,2457250,Muang Rae Police Box,19.241398,98.44963,relativehumidity,RH,%,False
+7901661,2457250,Muang Rae Police Box,19.241398,98.44963,temperature,Temperature (C),c,False
+7971783,2457250,Muang Rae Police Box,19.241398,98.44963,um003,PM0.3 count,particles/cm³,False
+7979387,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,pm1,PM1,µg/m³,False
+7971338,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,pm1,PM1,µg/m³,False
+7971290,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,pm10,PM10,µg/m³,False
+7979398,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,pm10,PM10,µg/m³,False
+7905641,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,pm25,PM2.5,µg/m³,True
+7971832,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,relativehumidity,RH,%,False
+7905642,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,temperature,Temperature (C),c,False
+7971807,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,um003,PM0.3 count,particles/cm³,False
+7970782,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,pm1,PM1,µg/m³,False
+7979319,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,pm1,PM1,µg/m³,False
+7971366,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,pm10,PM10,µg/m³,False
+7979362,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,pm10,PM10,µg/m³,False
+7920113,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,pm25,PM2.5,µg/m³,True
+7972012,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,relativehumidity,RH,%,False
+7920119,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,temperature,Temperature (C),c,False
+7972025,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,um003,PM0.3 count,particles/cm³,False
+7979266,2510432,Pa Yang School,19.395591,98.387011,pm1,PM1,µg/m³,False
+7971312,2510432,Pa Yang School,19.395591,98.387011,pm1,PM1,µg/m³,False
+7979287,2510432,Pa Yang School,19.395591,98.387011,pm10,PM10,µg/m³,False
+7970770,2510432,Pa Yang School,19.395591,98.387011,pm10,PM10,µg/m³,False
+7963855,2510432,Pa Yang School,19.395591,98.387011,pm25,PM2.5,µg/m³,True
+7972024,2510432,Pa Yang School,19.395591,98.387011,relativehumidity,RH,%,False
+7963854,2510432,Pa Yang School,19.395591,98.387011,temperature,Temperature (C),c,False
+7972011,2510432,Pa Yang School,19.395591,98.387011,um003,PM0.3 count,particles/cm³,False
+8429612,2575375,สันโป่ง,18.941970789965023,98.94292144786002,pm1,PM1,µg/m³,False
+8429610,2575375,สันโป่ง,18.941970789965023,98.94292144786002,pm10,PM10,µg/m³,False
+8429609,2575375,สันโป่ง,18.941970789965023,98.94292144786002,pm25,PM2.5,µg/m³,True
+8429611,2575375,สันโป่ง,18.941970789965023,98.94292144786002,relativehumidity,RH,%,False
+8429613,2575375,สันโป่ง,18.941970789965023,98.94292144786002,temperature,Temperature (C),c,False
+8429608,2575375,สันโป่ง,18.941970789965023,98.94292144786002,um003,PM0.3 count,particles/cm³,False
+8694786,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,pm1,PM1,µg/m³,False
+8694759,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,pm10,PM10,µg/m³,False
+8694745,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,pm25,PM2.5,µg/m³,True
+8694768,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,relativehumidity,RH,%,False
+8694760,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,temperature,Temperature (C),c,False
+8694771,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,um003,PM0.3 count,particles/cm³,False
+8694778,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,pm1,PM1,µg/m³,False
+8694755,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,pm10,PM10,µg/m³,False
+8694741,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,pm25,PM2.5,µg/m³,True
+8694767,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,relativehumidity,RH,%,False
+8694770,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,temperature,Temperature (C),c,False
+8694744,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,um003,PM0.3 count,particles/cm³,False
+8694753,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,pm1,PM1,µg/m³,False
+8694780,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,pm10,PM10,µg/m³,False
+8694734,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,pm25,PM2.5,µg/m³,True
+8694757,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,relativehumidity,RH,%,False
+8694777,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,temperature,Temperature (C),c,False
+8694752,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,um003,PM0.3 count,particles/cm³,False
+8695082,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,pm1,PM1,µg/m³,False
+8695104,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,pm10,PM10,µg/m³,False
+8695097,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,pm25,PM2.5,µg/m³,True
+8695081,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,relativehumidity,RH,%,False
+8695096,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,temperature,Temperature (C),c,False
+8695084,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,um003,PM0.3 count,particles/cm³,False
+8695087,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,pm1,PM1,µg/m³,False
+8695085,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,pm10,PM10,µg/m³,False
+8695100,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,pm25,PM2.5,µg/m³,True
+8695090,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,relativehumidity,RH,%,False
+8695077,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,temperature,Temperature (C),c,False
+8695092,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,um003,PM0.3 count,particles/cm³,False
+8695105,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,pm1,PM1,µg/m³,False
+8695098,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,pm10,PM10,µg/m³,False
+8695095,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,pm25,PM2.5,µg/m³,True
+8695091,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,relativehumidity,RH,%,False
+8695106,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,temperature,Temperature (C),c,False
+8695079,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,um003,PM0.3 count,particles/cm³,False
+8695086,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,pm1,PM1,µg/m³,False
+8695080,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,pm10,PM10,µg/m³,False
+8695103,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,pm25,PM2.5,µg/m³,True
+8695078,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,relativehumidity,RH,%,False
+8695094,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,temperature,Temperature (C),c,False
+8695088,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,um003,PM0.3 count,particles/cm³,False
+8797298,2739142,MSK Talat,16.1033,103.1733,pm1,PM1,µg/m³,False
+8797312,2739142,MSK Talat,16.1033,103.1733,pm10,PM10,µg/m³,False
+8797306,2739142,MSK Talat,16.1033,103.1733,pm25,PM2.5,µg/m³,True
+8797302,2739142,MSK Talat,16.1033,103.1733,relativehumidity,RH,%,False
+8797309,2739142,MSK Talat,16.1033,103.1733,temperature,Temperature (C),c,False
+8797305,2739142,MSK Talat,16.1033,103.1733,um003,PM0.3 count,particles/cm³,False
+8958985,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,pm1,PM1,µg/m³,False
+8958983,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,pm10,PM10,µg/m³,False
+8958977,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,pm25,PM2.5,µg/m³,True
+8958976,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,relativehumidity,RH,%,False
+8958978,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,temperature,Temperature (C),c,False
+8958997,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,um003,PM0.3 count,particles/cm³,False
+9223345,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,pm1,PM1,µg/m³,False
+9223338,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,pm10,PM10,µg/m³,False
+9223356,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,pm25,PM2.5,µg/m³,True
+9223350,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,relativehumidity,RH,%,False
+9223337,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,temperature,Temperature (C),c,False
+9223374,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,um003,PM0.3 count,particles/cm³,False
+8959854,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,pm1,PM1,µg/m³,False
+8959855,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,pm10,PM10,µg/m³,False
+8959852,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,pm25,PM2.5,µg/m³,True
+8959853,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,relativehumidity,RH,%,False
+8959859,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,temperature,Temperature (C),c,False
+8959857,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,um003,PM0.3 count,particles/cm³,False
+9758247,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,pm1,PM1,µg/m³,False
+9758235,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,pm10,PM10,µg/m³,False
+9758240,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,pm25,PM2.5,µg/m³,True
+9758232,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,relativehumidity,RH,%,False
+9758248,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,temperature,Temperature (C),c,False
+9758239,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,um003,PM0.3 count,particles/cm³,False
+8973917,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,pm1,PM1,µg/m³,False
+8973906,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,pm10,PM10,µg/m³,False
+8973908,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,pm25,PM2.5,µg/m³,True
+8973913,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,relativehumidity,RH,%,False
+8973919,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,temperature,Temperature (C),c,False
+8973912,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,um003,PM0.3 count,particles/cm³,False
+9029939,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,pm1,PM1,µg/m³,False
+9029954,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,pm10,PM10,µg/m³,False
+9029943,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,pm25,PM2.5,µg/m³,True
+9029958,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,relativehumidity,RH,%,False
+9029952,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,temperature,Temperature (C),c,False
+9029938,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,um003,PM0.3 count,particles/cm³,False
+9223386,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,pm1,PM1,µg/m³,False
+9223402,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,pm10,PM10,µg/m³,False
+9223397,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,pm25,PM2.5,µg/m³,True
+9223426,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,relativehumidity,RH,%,False
+9223433,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,temperature,Temperature (C),c,False
+9223391,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,um003,PM0.3 count,particles/cm³,False
+9075452,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,pm1,PM1,µg/m³,False
+9075444,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,pm10,PM10,µg/m³,False
+9075411,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,pm25,PM2.5,µg/m³,True
+9075439,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,relativehumidity,RH,%,False
+9075450,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,temperature,Temperature (C),c,False
+9075449,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,um003,PM0.3 count,particles/cm³,False
+9075425,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,pm1,PM1,µg/m³,False
+9075414,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,pm10,PM10,µg/m³,False
+9075441,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,pm25,PM2.5,µg/m³,True
+9075467,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,relativehumidity,RH,%,False
+9075453,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,temperature,Temperature (C),c,False
+9075468,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,um003,PM0.3 count,particles/cm³,False
+9075463,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,pm1,PM1,µg/m³,False
+9075409,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,pm10,PM10,µg/m³,False
+9075458,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,pm25,PM2.5,µg/m³,True
+9075451,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,relativehumidity,RH,%,False
+9075430,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,temperature,Temperature (C),c,False
+9075433,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,um003,PM0.3 count,particles/cm³,False
+9112196,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,pm1,PM1,µg/m³,False
+9112199,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,pm10,PM10,µg/m³,False
+9112194,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,pm25,PM2.5,µg/m³,True
+9112181,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,relativehumidity,RH,%,False
+9112207,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,temperature,Temperature (C),c,False
+9112183,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,um003,PM0.3 count,particles/cm³,False
+9114722,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,pm1,PM1,µg/m³,False
+9114725,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,pm10,PM10,µg/m³,False
+9114724,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,pm25,PM2.5,µg/m³,True
+9114721,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,relativehumidity,RH,%,False
+9114730,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,temperature,Temperature (C),c,False
+9114735,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,um003,PM0.3 count,particles/cm³,False
+9197011,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,pm1,PM1,µg/m³,False
+9197018,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,pm10,PM10,µg/m³,False
+9197053,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,pm25,PM2.5,µg/m³,True
+9197016,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,relativehumidity,RH,%,False
+9197027,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,temperature,Temperature (C),c,False
+9197021,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,um003,PM0.3 count,particles/cm³,False
+9197046,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,pm1,PM1,µg/m³,False
+9197010,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,pm10,PM10,µg/m³,False
+9197038,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,pm25,PM2.5,µg/m³,True
+9197033,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,relativehumidity,RH,%,False
+9197036,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,temperature,Temperature (C),c,False
+9197008,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,um003,PM0.3 count,particles/cm³,False
+9563749,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,pm1,PM1,µg/m³,False
+9563740,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,pm10,PM10,µg/m³,False
+9563746,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,pm25,PM2.5,µg/m³,True
+9563734,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,relativehumidity,RH,%,False
+9563738,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,temperature,Temperature (C),c,False
+9563741,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,um003,PM0.3 count,particles/cm³,False
+9197436,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,pm1,PM1,µg/m³,False
+9197414,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,pm10,PM10,µg/m³,False
+9197442,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,pm25,PM2.5,µg/m³,True
+9197437,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,relativehumidity,RH,%,False
+9197404,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,temperature,Temperature (C),c,False
+9197430,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,um003,PM0.3 count,particles/cm³,False
+9223394,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,pm1,PM1,µg/m³,False
+9223415,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,pm10,PM10,µg/m³,False
+9223407,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,pm25,PM2.5,µg/m³,True
+9223432,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,relativehumidity,RH,%,False
+9223431,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,temperature,Temperature (C),c,False
+9223421,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,um003,PM0.3 count,particles/cm³,False
+9223408,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,pm1,PM1,µg/m³,False
+9223443,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,pm10,PM10,µg/m³,False
+9223430,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,pm25,PM2.5,µg/m³,True
+9223439,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,relativehumidity,RH,%,False
+9223418,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,temperature,Temperature (C),c,False
+9223425,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,um003,PM0.3 count,particles/cm³,False
+9223494,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,pm1,PM1,µg/m³,False
+9223472,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,pm10,PM10,µg/m³,False
+9223500,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,pm25,PM2.5,µg/m³,True
+9223481,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,relativehumidity,RH,%,False
+9223457,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,temperature,Temperature (C),c,False
+9223454,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,um003,PM0.3 count,particles/cm³,False
+9235366,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,pm1,PM1,µg/m³,False
+9235344,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,pm10,PM10,µg/m³,False
+9235367,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,pm25,PM2.5,µg/m³,True
+9235364,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,relativehumidity,RH,%,False
+9235358,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,temperature,Temperature (C),c,False
+9235340,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,um003,PM0.3 count,particles/cm³,False
+9577441,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,pm1,PM1,µg/m³,False
+9577431,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,pm10,PM10,µg/m³,False
+9577429,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,pm25,PM2.5,µg/m³,True
+9577438,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,relativehumidity,RH,%,False
+9577440,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,temperature,Temperature (C),c,False
+9577421,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,um003,PM0.3 count,particles/cm³,False
+9686550,2909413,Soi Bumrungsin ,13.4054598,100.9875579,pm1,PM1,µg/m³,False
+9686522,2909413,Soi Bumrungsin ,13.4054598,100.9875579,pm10,PM10,µg/m³,False
+9686527,2909413,Soi Bumrungsin ,13.4054598,100.9875579,pm25,PM2.5,µg/m³,True
+9686521,2909413,Soi Bumrungsin ,13.4054598,100.9875579,relativehumidity,RH,%,False
+9686531,2909413,Soi Bumrungsin ,13.4054598,100.9875579,temperature,Temperature (C),c,False
+9686540,2909413,Soi Bumrungsin ,13.4054598,100.9875579,um003,PM0.3 count,particles/cm³,False
+9793720,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,pm1,PM1,µg/m³,False
+9793743,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,pm10,PM10,µg/m³,False
+9793729,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,pm25,PM2.5,µg/m³,True
+9793709,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,relativehumidity,RH,%,False
+9793736,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,temperature,Temperature (C),c,False
+9793739,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,um003,PM0.3 count,particles/cm³,False
+9804566,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,pm1,PM1,µg/m³,False
+9804613,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,pm10,PM10,µg/m³,False
+9804570,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,pm25,PM2.5,µg/m³,True
+9804598,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,relativehumidity,RH,%,False
+9804556,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,temperature,Temperature (C),c,False
+9804577,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,um003,PM0.3 count,particles/cm³,False
+9804612,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,pm1,PM1,µg/m³,False
+9804580,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,pm10,PM10,µg/m³,False
+9804569,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,pm25,PM2.5,µg/m³,True
+9804564,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,relativehumidity,RH,%,False
+9804607,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,temperature,Temperature (C),c,False
+9804604,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,um003,PM0.3 count,particles/cm³,False
+10283296,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,pm1,PM1,µg/m³,False
+10283303,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,pm10,PM10,µg/m³,False
+10283302,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,pm25,PM2.5,µg/m³,True
+10283301,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,relativehumidity,RH,%,False
+10283299,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,temperature,Temperature (C),c,False
+10283305,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,um003,PM0.3 count,particles/cm³,False
+13957391,3047300,"Sports Stadium, Chumphon Province",10.495142389105824,99.18935409512319,co,CO,ppm,False
+13952314,3047300,"Sports Stadium, Chumphon Province",10.495142389105824,99.18935409512319,no2,NO₂,ppm,False
+13952316,3047300,"Sports Stadium, Chumphon Province",10.495142389105824,99.18935409512319,o3,O₃,ppm,False
+10494201,3047300,"Sports Stadium, Chumphon Province",10.495142389105824,99.18935409512319,pm25,PM2.5,µg/m³,True
+13952315,3047300,"Sports Stadium, Chumphon Province",10.495142389105824,99.18935409512319,so2,SO₂,ppm,False
+10494489,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,pm1,PM1,µg/m³,False
+10494493,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,pm10,PM10,µg/m³,False
+10494485,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,pm25,PM2.5,µg/m³,True
+10494480,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,relativehumidity,RH,%,False
+10494495,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,temperature,Temperature (C),c,False
+10494491,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,um003,PM0.3 count,particles/cm³,False
+10820614,3090636,Uno Solutions,13.8498819,100.638635,pm1,PM1,µg/m³,False
+10820617,3090636,Uno Solutions,13.8498819,100.638635,pm10,PM10,µg/m³,False
+10820628,3090636,Uno Solutions,13.8498819,100.638635,pm25,PM2.5,µg/m³,True
+10820622,3090636,Uno Solutions,13.8498819,100.638635,relativehumidity,RH,%,False
+10820638,3090636,Uno Solutions,13.8498819,100.638635,temperature,Temperature (C),c,False
+10820603,3090636,Uno Solutions,13.8498819,100.638635,um003,PM0.3 count,particles/cm³,False
+10865432,3097120,Circle Living Prototype,13.750578,100.556228,pm1,PM1,µg/m³,False
+10865404,3097120,Circle Living Prototype,13.750578,100.556228,pm10,PM10,µg/m³,False
+10865435,3097120,Circle Living Prototype,13.750578,100.556228,pm25,PM2.5,µg/m³,True
+10865436,3097120,Circle Living Prototype,13.750578,100.556228,relativehumidity,RH,%,False
+10865397,3097120,Circle Living Prototype,13.750578,100.556228,temperature,Temperature (C),c,False
+10865411,3097120,Circle Living Prototype,13.750578,100.556228,um003,PM0.3 count,particles/cm³,False
+10958195,3133267,NASA GSFC Rutgers Calib. N17,13.8192,100.041,pm25,PM2.5,µg/m³,True
+11128978,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,pm1,PM1,µg/m³,False
+11128972,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,pm10,PM10,µg/m³,False
+11128971,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,pm25,PM2.5,µg/m³,True
+11128961,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,relativehumidity,RH,%,False
+11128977,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,temperature,Temperature (C),c,False
+11128968,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,um003,PM0.3 count,particles/cm³,False
+11468827,3291325,Mae Sariang District Office,18.158912,97.93271,pm25,PM2.5,µg/m³,True
+11761931,3332045,Soi Ramintra 62,13.8306134,100.6690372,pm1,PM1,µg/m³,False
+11761918,3332045,Soi Ramintra 62,13.8306134,100.6690372,pm10,PM10,µg/m³,False
+11761946,3332045,Soi Ramintra 62,13.8306134,100.6690372,pm25,PM2.5,µg/m³,True
+11761930,3332045,Soi Ramintra 62,13.8306134,100.6690372,relativehumidity,RH,%,False
+11761903,3332045,Soi Ramintra 62,13.8306134,100.6690372,temperature,Temperature (C),c,False
+11761938,3332045,Soi Ramintra 62,13.8306134,100.6690372,um003,PM0.3 count,particles/cm³,False
+11863287,3345345,Rayong Provincial Stadium,12.678917,101.234664,co,CO,ppm,False
+11863290,3345345,Rayong Provincial Stadium,12.678917,101.234664,no2,NO₂,ppm,False
+11863285,3345345,Rayong Provincial Stadium,12.678917,101.234664,o3,O₃,ppm,False
+11863288,3345345,Rayong Provincial Stadium,12.678917,101.234664,pm10,PM10,µg/m³,False
+11863289,3345345,Rayong Provincial Stadium,12.678917,101.234664,pm25,PM2.5,µg/m³,True
+11863286,3345345,Rayong Provincial Stadium,12.678917,101.234664,so2,SO₂,ppm,False
+11880414,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,co,CO,ppm,False
+11880409,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,no2,NO₂,ppm,False
+11880410,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,o3,O₃,ppm,False
+11880412,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,pm10,PM10,µg/m³,False
+11880411,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,pm25,PM2.5,µg/m³,True
+11880413,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,so2,SO₂,ppm,False
+12178211,3400922,Wang Pring Teen Na บ้านวังปริง-ตีนนา ,6.80172419898538,100.49337985674264,pm1,PM1,µg/m³,False
+12178212,3400922,Wang Pring Teen Na บ้านวังปริง-ตีนนา ,6.80172419898538,100.49337985674264,pm25,PM2.5,µg/m³,True
+12178213,3400922,Wang Pring Teen Na บ้านวังปริง-ตีนนา ,6.80172419898538,100.49337985674264,relativehumidity,RH,%,False
+12178214,3400922,Wang Pring Teen Na บ้านวังปริง-ตีนนา ,6.80172419898538,100.49337985674264,temperature,Temperature (C),c,False
+12178500,3400922,Wang Pring Teen Na บ้านวังปริง-ตีนนา ,6.80172419898538,100.49337985674264,um003,PM0.3 count,particles/cm³,False
+12178259,3400935,MI Home,13.698573693307418,100.5959569057577,pm1,PM1,µg/m³,False
+12178260,3400935,MI Home,13.698573693307418,100.5959569057577,pm25,PM2.5,µg/m³,True
+12178261,3400935,MI Home,13.698573693307418,100.5959569057577,relativehumidity,RH,%,False
+12178262,3400935,MI Home,13.698573693307418,100.5959569057577,temperature,Temperature (C),c,False
+12178512,3400935,MI Home,13.698573693307418,100.5959569057577,um003,PM0.3 count,particles/cm³,False
+12178263,3400936,Thung Hua Sinn Group,13.69892706888951,100.5967325993592,pm1,PM1,µg/m³,False
+12178264,3400936,Thung Hua Sinn Group,13.69892706888951,100.5967325993592,pm25,PM2.5,µg/m³,True
+12178265,3400936,Thung Hua Sinn Group,13.69892706888951,100.5967325993592,relativehumidity,RH,%,False
+12178266,3400936,Thung Hua Sinn Group,13.69892706888951,100.5967325993592,temperature,Temperature (C),c,False
+12178513,3400936,Thung Hua Sinn Group,13.69892706888951,100.5967325993592,um003,PM0.3 count,particles/cm³,False
+12178267,3400937,Khlong 3 - Lat Sawai,13.944866,100.6670272,pm1,PM1,µg/m³,False
+12178268,3400937,Khlong 3 - Lat Sawai,13.944866,100.6670272,pm25,PM2.5,µg/m³,True
+12178269,3400937,Khlong 3 - Lat Sawai,13.944866,100.6670272,relativehumidity,RH,%,False
+12178270,3400937,Khlong 3 - Lat Sawai,13.944866,100.6670272,temperature,Temperature (C),c,False
+12178514,3400937,Khlong 3 - Lat Sawai,13.944866,100.6670272,um003,PM0.3 count,particles/cm³,False
+12178283,3400941,Neighbour Home,13.9135033,100.6843258,pm1,PM1,µg/m³,False
+12178284,3400941,Neighbour Home,13.9135033,100.6843258,pm25,PM2.5,µg/m³,True
+12178285,3400941,Neighbour Home,13.9135033,100.6843258,relativehumidity,RH,%,False
+12178286,3400941,Neighbour Home,13.9135033,100.6843258,temperature,Temperature (C),c,False
+12178518,3400941,Neighbour Home,13.9135033,100.6843258,um003,PM0.3 count,particles/cm³,False
+12178331,3400955,Ban Lat Sombun,17.0747487,103.9818061,pm1,PM1,µg/m³,False
+12178332,3400955,Ban Lat Sombun,17.0747487,103.9818061,pm25,PM2.5,µg/m³,True
+12178333,3400955,Ban Lat Sombun,17.0747487,103.9818061,relativehumidity,RH,%,False
+12178334,3400955,Ban Lat Sombun,17.0747487,103.9818061,temperature,Temperature (C),c,False
+12178530,3400955,Ban Lat Sombun,17.0747487,103.9818061,um003,PM0.3 count,particles/cm³,False
+12178335,3400956,The Lofts Asoke - sukhumvit 21,13.74679776025865,100.56215036834317,pm1,PM1,µg/m³,False
+12178336,3400956,The Lofts Asoke - sukhumvit 21,13.74679776025865,100.56215036834317,pm25,PM2.5,µg/m³,True
+12178337,3400956,The Lofts Asoke - sukhumvit 21,13.74679776025865,100.56215036834317,relativehumidity,RH,%,False
+12178338,3400956,The Lofts Asoke - sukhumvit 21,13.74679776025865,100.56215036834317,temperature,Temperature (C),c,False
+12178531,3400956,The Lofts Asoke - sukhumvit 21,13.74679776025865,100.56215036834317,um003,PM0.3 count,particles/cm³,False
+12178407,3400979,"House 45, Arden Rama 3",13.67941,100.54297,pm1,PM1,µg/m³,False
+12178408,3400979,"House 45, Arden Rama 3",13.67941,100.54297,pm25,PM2.5,µg/m³,True
+12178409,3400979,"House 45, Arden Rama 3",13.67941,100.54297,relativehumidity,RH,%,False
+12178410,3400979,"House 45, Arden Rama 3",13.67941,100.54297,temperature,Temperature (C),c,False
+12178549,3400979,"House 45, Arden Rama 3",13.67941,100.54297,um003,PM0.3 count,particles/cm³,False
+12178030,3401031,Royce Private,13.7408785546112,100.56617492969099,pm1,PM1,µg/m³,False
+12178031,3401031,Royce Private,13.7408785546112,100.56617492969099,pm25,PM2.5,µg/m³,True
+12178032,3401031,Royce Private,13.7408785546112,100.56617492969099,relativehumidity,RH,%,False
+12178033,3401031,Royce Private,13.7408785546112,100.56617492969099,temperature,Temperature (C),c,False
+12178455,3401031,Royce Private,13.7408785546112,100.56617492969099,um003,PM0.3 count,particles/cm³,False
+12187659,3402586,TPN FlexPak,13.5865189344302,100.95071089222978,pm1,PM1,µg/m³,False
+12187660,3402586,TPN FlexPak,13.5865189344302,100.95071089222978,pm25,PM2.5,µg/m³,True
+12187661,3402586,TPN FlexPak,13.5865189344302,100.95071089222978,relativehumidity,RH,%,False
+12187662,3402586,TPN FlexPak,13.5865189344302,100.95071089222978,temperature,Temperature (C),c,False
+12187663,3402586,TPN FlexPak,13.5865189344302,100.95071089222978,um003,PM0.3 count,particles/cm³,False
+12187644,3402593,TPN Packaging,13.587370852277184,100.94784483015584,pm1,PM1,µg/m³,False
+12187645,3402593,TPN Packaging,13.587370852277184,100.94784483015584,pm25,PM2.5,µg/m³,True
+12187646,3402593,TPN Packaging,13.587370852277184,100.94784483015584,relativehumidity,RH,%,False
+12187647,3402593,TPN Packaging,13.587370852277184,100.94784483015584,temperature,Temperature (C),c,False
+12187648,3402593,TPN Packaging,13.587370852277184,100.94784483015584,um003,PM0.3 count,particles/cm³,False
+12334304,3527752,"Sanam Sai, Pong Ta Long, Pak Chong",14.559764291719427,101.50069771390922,pm1,PM1,µg/m³,False
+12334305,3527752,"Sanam Sai, Pong Ta Long, Pak Chong",14.559764291719427,101.50069771390922,pm25,PM2.5,µg/m³,True
+12334306,3527752,"Sanam Sai, Pong Ta Long, Pak Chong",14.559764291719427,101.50069771390922,relativehumidity,RH,%,False
+12334307,3527752,"Sanam Sai, Pong Ta Long, Pak Chong",14.559764291719427,101.50069771390922,temperature,Temperature (C),c,False
+12334308,3527752,"Sanam Sai, Pong Ta Long, Pak Chong",14.559764291719427,101.50069771390922,um003,PM0.3 count,particles/cm³,False
+12433594,3652441,"Soi Sukhumvit 31, High floor",13.73411,100.565955,pm1,PM1,µg/m³,False
+12433595,3652441,"Soi Sukhumvit 31, High floor",13.73411,100.565955,pm25,PM2.5,µg/m³,True
+12433596,3652441,"Soi Sukhumvit 31, High floor",13.73411,100.565955,relativehumidity,RH,%,False
+12433597,3652441,"Soi Sukhumvit 31, High floor",13.73411,100.565955,temperature,Temperature (C),c,False
+12433598,3652441,"Soi Sukhumvit 31, High floor",13.73411,100.565955,um003,PM0.3 count,particles/cm³,False
+12757728,4028033,Opposite Thammasat Chiang Rak 1 Gate - ชุมชนคุ้งผ้าพับ ธรรมศาสตร์ เชียงราก 1,14.064706097742768,100.60502410138216,pm1,PM1,µg/m³,False
+12757729,4028033,Opposite Thammasat Chiang Rak 1 Gate - ชุมชนคุ้งผ้าพับ ธรรมศาสตร์ เชียงราก 1,14.064706097742768,100.60502410138216,pm25,PM2.5,µg/m³,True
+12757730,4028033,Opposite Thammasat Chiang Rak 1 Gate - ชุมชนคุ้งผ้าพับ ธรรมศาสตร์ เชียงราก 1,14.064706097742768,100.60502410138216,relativehumidity,RH,%,False
+12757731,4028033,Opposite Thammasat Chiang Rak 1 Gate - ชุมชนคุ้งผ้าพับ ธรรมศาสตร์ เชียงราก 1,14.064706097742768,100.60502410138216,temperature,Temperature (C),c,False
+12757732,4028033,Opposite Thammasat Chiang Rak 1 Gate - ชุมชนคุ้งผ้าพับ ธรรมศาสตร์ เชียงราก 1,14.064706097742768,100.60502410138216,um003,PM0.3 count,particles/cm³,False

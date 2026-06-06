@@ -1,0 +1,18 @@
+2026-06-05 20:57:39 - training_logger_R1_residual_no_external_features - INFO - Device num: 0
+2026-06-05 20:57:39 - training_logger_R1_residual_no_external_features - INFO - Device: cpu
+2026-06-05 20:57:39 - training_logger_R1_residual_no_external_features - INFO - Variant description: Spatial IDW anchor + learned correction from ST embeddings only; pm10_unused zeroed.
+2026-06-05 20:57:44 - training_logger_R1_residual_no_external_features - INFO - Starting variant=R1 residual_no_external_features: epochs=1, lr=0.001, lr_min=1e-05
+2026-06-05 20:57:44 - training_logger_R1_residual_no_external_features - INFO - Epoch 0. lr=1.00e-03
+2026-06-05 20:57:46 - training_logger_R1_residual_no_external_features - INFO - Save Model Parameters... (best val_mae=11.3876)
+2026-06-05 20:57:46 - training_logger_R1_residual_no_external_features - INFO - 
+Train loss
+    main     mask  non_mask        curl
+1.753206 1.806063  1.700348 1498.929443
+Val loss
+      mae    mape      rmse
+11.387579 0.38122 13.333174
+2026-06-05 20:57:46 - training_logger_R1_residual_no_external_features - INFO - Training completed. Best val MAE = 11.3876
+2026-06-05 20:57:46 - training_logger_R1_residual_no_external_features - INFO - 
+Test loss
+      mae     mape    rmse
+12.762549 0.355645 14.2558

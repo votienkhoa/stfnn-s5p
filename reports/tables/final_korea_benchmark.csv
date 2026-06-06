@@ -1,0 +1,12 @@
+model,role,family,val_mae,val_rmse,test_mae,test_rmse,source,notes
+Global mean,Reference,heuristic,10.9927,15.7770,8.6221,11.8404,Baseline notebook,Mean PM2.5 from train split; weak lower-context reference.
+Station mean,Reference,heuristic,10.7698,15.5094,8.4014,11.5822,Baseline notebook,Per-station historical mean; not enough for masked station inference.
+Spatial IDW (k=6),Main spatial baseline,heuristic,3.9145,7.3404,4.1598,5.8469,Baseline notebook,[CHECK] Canonical spatial baseline in korea_baselines_comparison; differs from residual R0 Spatial IDW.
+"ST-IDW (window=6, skip=4)",Main spatial-temporal baseline,heuristic,4.6761,8.2576,5.1498,7.2320,Baseline notebook,Distance-weighted spatial-temporal heuristic using current and historical windows.
+Persistence (last hour),Autoregressive reference,heuristic,2.9164,5.3714,3.1397,4.7247,Baseline notebook,Uses same-station past PM2.5; useful reference but not apples-to-apples for unobserved arbitrary locations.
+KNN(k=6),Classical ML/statistical baseline,statistical,3.9542,7.6317,4.1924,5.8978,KNN notebook,Best tested KNN setting by validation MAE.
+RandomForestRegressor,Classical ML baseline,statistical,3.9575,7.7336,4.1225,5.7188,RF notebook,"RF over neighbor PM2.5, distances, coordinates, station prior and covariates."
+GraphMAE-style,Deep graph baseline,autoencoder,4.0133,7.7213,4.1770,5.8807,GraphMAE notebook,Self-contained masked graph autoencoder; not official paper reproduction.
+STFNN baseline,Main STFNN baseline,STFNN,3.5469,7.2476,3.8258,5.4258,STFNN variants comparison,Original STFNN objective adapted to Korea.
+Residual STFNN + QE (no S5P),Main proposed variant,STFNN,3.5030,6.9804,3.7884,5.3852,STFNN variants comparison,Residual target with quantize-embed path disabled for S5P; best Korea STFNN variant.
+Residual STFNN + QE + S5P,S5P variant,STFNN,3.5037,6.9805,3.7893,5.3857,STFNN variants comparison,Same residual setup with S5P enabled; slightly worse than no-S5P in paired run.

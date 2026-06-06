@@ -1,0 +1,14 @@
+{
+  "dataset": "korea",
+  "experiment": "residual_target_quantize_embed",
+  "use_s5p": false,
+  "run_id": "2026-06-03_14-48-51_without_s5p",
+  "checkpoint": "STFNN/logs/korea/residual/2026-06-03_14-48-51_without_s5p/model_parameter.pth",
+  "training_log": "STFNN/logs/korea/residual/2026-06-03_14-48-51_without_s5p/training.log",
+  "best_epoch": 12,
+  "best_val_mae": 3.503,
+  "test_mae": 3.788413,
+  "test_mape": 49.934581,
+  "test_rmse": 5.38523,
+  "notes": "Kaggle run; label confirmed by user."
+}

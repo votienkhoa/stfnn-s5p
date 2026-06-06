@@ -1,0 +1,130 @@
+2026-05-27 23:26:55 - training_logger - INFO - Device num: 1
+2026-05-27 23:26:55 - training_logger - INFO - Device: cuda
+2026-05-27 23:26:58 - training_logger - INFO - Starting RESIDUAL-TARGET training: epochs=15, lr=0.001 → lr_min=1e-05 (cosine)
+2026-05-27 23:26:58 - training_logger - INFO - Epoch 0. lr=1.00e-03
+2026-05-27 23:30:10 - training_logger - INFO - Save Model Parameters... (best val_mae=7.8704)
+2026-05-27 23:30:10 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.270848 0.275294  0.266403 6062.644022
+Val loss
+     mae       mape      rmse
+7.870386 271.758119 31.711231
+2026-05-27 23:30:10 - training_logger - INFO - Epoch 1. lr=9.89e-04
+2026-05-27 23:33:27 - training_logger - INFO - Save Model Parameters... (best val_mae=7.8529)
+2026-05-27 23:33:27 - training_logger - INFO - 
+Train loss
+    main    mask  non_mask       curl
+0.251105 0.24842  0.253789 4351.23041
+Val loss
+     mae     mape      rmse
+7.852869 263.3122 31.579978
+2026-05-27 23:33:27 - training_logger - INFO - Epoch 2. lr=9.57e-04
+2026-05-27 23:36:37 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.252125 0.249496  0.254754 3866.824467
+Val loss
+     mae       mape      rmse
+7.880133 284.429397 31.712527
+2026-05-27 23:36:37 - training_logger - INFO - Epoch 3. lr=9.05e-04
+2026-05-27 23:40:23 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.250983 0.249728  0.252237 3703.627316
+Val loss
+    mae       mape      rmse
+7.88137 283.241002 31.710503
+2026-05-27 23:40:23 - training_logger - INFO - Epoch 4. lr=8.36e-04
+2026-05-27 23:44:14 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.251225 0.249873  0.252577 3766.171301
+Val loss
+     mae       mape      rmse
+7.861632 270.585759 31.635082
+2026-05-27 23:44:14 - training_logger - INFO - Epoch 5. lr=7.52e-04
+2026-05-27 23:47:46 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.248933 0.253264  0.244601 3780.364323
+Val loss
+     mae       mape      rmse
+7.865809 275.183492 31.651123
+2026-05-27 23:47:46 - training_logger - INFO - Epoch 6. lr=6.58e-04
+2026-05-27 23:51:18 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.247645 0.254598  0.240691 3812.718721
+Val loss
+     mae       mape      rmse
+7.884782 282.517577 31.753483
+2026-05-27 23:51:18 - training_logger - INFO - Epoch 7. lr=5.57e-04
+2026-05-27 23:54:51 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.250183 0.253321  0.247045 3969.346074
+Val loss
+     mae       mape      rmse
+7.873807 285.159046 31.717134
+2026-05-27 23:54:51 - training_logger - INFO - Epoch 8. lr=4.53e-04
+2026-05-27 23:58:34 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.249277 0.245265  0.253288 4147.020981
+Val loss
+     mae       mape      rmse
+7.913209 289.309766 31.781133
+2026-05-27 23:58:34 - training_logger - INFO - Epoch 9. lr=3.52e-04
+2026-05-28 00:03:08 - training_logger - INFO - 
+Train loss
+    main    mask  non_mask       curl
+0.250171 0.25166  0.248682 4169.32635
+Val loss
+     mae       mape      rmse
+7.863998 281.904271 31.725469
+2026-05-28 00:03:08 - training_logger - INFO - Epoch 10. lr=2.58e-04
+2026-05-28 00:07:44 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.249307 0.245049  0.253566 4179.649003
+Val loss
+     mae       mape      rmse
+7.879986 283.397818 31.757739
+2026-05-28 00:07:44 - training_logger - INFO - Epoch 11. lr=1.74e-04
+2026-05-28 00:11:38 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.248296 0.254081  0.242511 4244.362712
+Val loss
+     mae       mape      rmse
+7.874959 282.679868 31.735366
+2026-05-28 00:11:38 - training_logger - INFO - Epoch 12. lr=1.05e-04
+2026-05-28 00:15:54 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.248843 0.250776  0.246911 4270.717361
+Val loss
+     mae       mape     rmse
+7.873779 281.348871 31.77992
+2026-05-28 00:15:54 - training_logger - INFO - Epoch 13. lr=5.28e-05
+2026-05-28 00:19:42 - training_logger - INFO - 
+Train loss
+    main    mask  non_mask        curl
+0.247118 0.24907  0.245167 4302.793505
+Val loss
+     mae       mape      rmse
+7.880821 282.200698 31.776166
+2026-05-28 00:19:42 - training_logger - INFO - Epoch 14. lr=2.08e-05
+2026-05-28 00:23:01 - training_logger - INFO - 
+Train loss
+   main    mask  non_mask        curl
+0.25045 0.24761  0.253289 4300.532386
+Val loss
+     mae       mape      rmse
+7.875788 280.901661 31.773344
+2026-05-28 00:23:01 - training_logger - INFO - Training completed. Best val MAE = 7.8529
+2026-05-28 00:23:51 - training_logger - INFO - 
+Test loss
+     mae      mape      rmse
+6.202772 41.756088 26.714057

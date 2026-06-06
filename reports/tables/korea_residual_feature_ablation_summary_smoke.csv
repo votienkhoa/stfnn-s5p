@@ -1,0 +1,3 @@
+variant,variant_name,checkpoint_dir,checkpoint,use_meteo,use_discrete,use_s5p,best_val_mae,test_mae,test_rmse,test_mape,val_gain_vs_R0,test_gain_vs_R0
+R0,spatial_idw_current_hour_no_train,,,False,False,False,5.657242774963379,4.855426788330078,6.626250743865967,0.14807158953522984,0.0,0.0
+R1,residual_no_external_features,D:\Code\lastArc\STFNN\logs\korea\residual_feature_ablation_smoke\2026-06-05_20-57-39_R1_residual_no_external_features,D:\Code\lastArc\STFNN\logs\korea\residual_feature_ablation_smoke\2026-06-05_20-57-39_R1_residual_no_external_features\model_parameter.pth,False,False,False,11.387578964233398,12.76254940032959,14.255800247192383,0.35564459186710723,-5.7303361892700195,-7.907122611999512

@@ -1,0 +1,5 @@
+model,family,split,k,MAE,RMSE,MAPE_pct,n_queries,notes
+KNN(k=6),statistical,test,6,5.5067308434361175,7.29847649326094,23.79393855230523,4623,Unweighted mean of k nearest observed stations at the same timestamp.
+KNN(k=3),statistical,test,3,5.611673521113659,7.433341815555676,23.4244939708492,4623,Unweighted mean of k nearest observed stations at the same timestamp.
+KNN(k=3),statistical,val,3,4.815061619614238,6.75428556705568,46.29487177153073,4274,Unweighted mean of k nearest observed stations at the same timestamp.
+KNN(k=6),statistical,val,6,4.817136945100968,6.722828074184823,48.00100577356654,4274,Unweighted mean of k nearest observed stations at the same timestamp.

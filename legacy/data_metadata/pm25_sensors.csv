@@ -1,0 +1,285 @@
+sensor_id,location_id,location_name,latitude,longitude,parameter_name,parameter_display,units,is_pm25
+5077838,135,Prabadang Rehabiltation Center,13.664087,100.543436,pm25,PM2.5,µg/m³,True
+1304255,701,Sukhothai Thammathirat Open University,13.907861,100.535641,pm25,PM2.5,µg/m³,True
+1304268,717,Pluakdaeng District Health Office,12.97378333,101.21285,pm25,PM2.5,µg/m³,True
+1304207,906,Residence for Dept. of Mineral Resources,13.652141,100.531805,pm25,PM2.5,µg/m³,True
+1304205,2167,Highway District,13.7054879,100.315622,pm25,PM2.5,µg/m³,True
+1304072,2326,Thai Meteorological Department,13.666183,100.605742,pm25,PM2.5,µg/m³,True
+1304242,2328,"Natural Resources and Environment Office, Chiangrai",19.909217,99.823467,pm25,PM2.5,µg/m³,True
+5077771,2352,Thonburi Power Sub-Station,13.727622,100.486568,pm25,PM2.5,µg/m³,True
+1304120,2375,Bodindecha Sing Singhaseni School,13.769634,100.614567,pm25,PM2.5,µg/m³,True
+1304154,2376,Samut Sakhon Wittayalai School,13.5502631,100.2647676,pm25,PM2.5,µg/m³,True
+1304052,2407,Municipality Office Tungsadao,13.588500000000002,101.28633329999998,pm25,PM2.5,µg/m³,True
+1304059,2411,Health Promotion Hospital Banthasri,18.4267833,99.7576333,pm25,PM2.5,µg/m³,True
+1304284,2433,Nonsi Witthaya School,13.70806667,100.5473333,pm25,PM2.5,µg/m³,True
+1304222,5545,Chulalongkorn Hospital,13.729852,100.536501,pm25,PM2.5,µg/m³,True
+1304249,7747,Hydrogeological Group Water Resources Regional Office4 khonkaen,16.44538333,102.83525,pm25,PM2.5,µg/m³,True
+1304350,7840,Laem Chabang Municipal Stadium,13.11923333,100.91855,pm25,PM2.5,µg/m³,True
+1611423,7846,"Field Crop Research Center, Rayong",12.73518333,101.13565,pm25,PM2.5,µg/m³,True
+1304055,225567,Maesai Health Office,20.427325,99.883842,pm25,PM2.5,µg/m³,True
+1304254,225568,"Bang Khen District Office, Bangkok",13.873603,100.595839,pm25,PM2.5,µg/m³,True
+1304408,225569,Health Promotion Hospital Bankhaohin,13.054551,101.098128,pm25,PM2.5,µg/m³,True
+1304365,225570,"Meteorological stations, Lampang",18.2783333,99.5064666,pm25,PM2.5,µg/m³,True
+1304176,225571,"Bang Khun Thian District Office, Bangkok",13.659908,100.435902,pm25,PM2.5,µg/m³,True
+1304409,225572,Kasertsart University,13.839923,100.575632,pm25,PM2.5,µg/m³,True
+1304393,225573,Hat Yai Municipality,7.020434,100.484088,pm25,PM2.5,µg/m³,True
+1304286,225574,"Phra Kanong District Office,  Bangkok",13.691511,100.61457,pm25,PM2.5,µg/m³,True
+1304403,225575,Bangkok Noi Train Police Station,13.759619,100.481137,pm25,PM2.5,µg/m³,True
+1304250,225576,Khai Surasinghanat,12.648576,101.32245,pm25,PM2.5,µg/m³,True
+1304381,225577,"Bank of Ayuthaya Head Office Yan Nawa, Bangkok",13.679226,100.54687,pm25,PM2.5,µg/m³,True
+1304427,225578,White Elephant Park,6.546205,101.283137,pm25,PM2.5,µg/m³,True
+1304368,225579,Yupparaj Wittayalai School,18.7909333,98.99,pm25,PM2.5,µg/m³,True
+1304524,225580,National Housing Authority Klongchan,13.779873,100.646009,pm25,PM2.5,µg/m³,True
+1304071,225582,"Khlong Toei District Office, Bangkok",13.708488,100.583747,pm25,PM2.5,µg/m³,True
+1304161,225584,Samut Songkhram Health Office,13.428581,100.02466400000002,pm25,PM2.5,µg/m³,True
+1304133,225585,Chom Nan Chaloem Phrakiat Public Park,16.820832999999997,100.258056,pm25,PM2.5,µg/m³,True
+1304337,225586,Elderly Health Rehabilitation Center,8.426923,99.96146899999998,pm25,PM2.5,µg/m³,True
+1304143,225587,Water reservoir,13.832076,100.057961,pm25,PM2.5,µg/m³,True
+1304352,225589,Kanjanapisek Park,13.691047,102.510442,pm25,PM2.5,µg/m³,True
+1304153,225590,"Sai Mai District Office, Bangkok",13.896035,100.660628,pm25,PM2.5,µg/m³,True
+1304377,225591,"Ladphrao District Office, Bangkok",13.803587,100.607535,pm25,PM2.5,µg/m³,True
+1304057,225593,Big C Supercenter Bang Na,13.667987,100.635313,pm25,PM2.5,µg/m³,True
+1304064,225595,Bang Bon 5 Market,13.639165,100.372958,pm25,PM2.5,µg/m³,True
+1304091,225596,"Sathon District Office, Bangkok",13.707763,100.526787,pm25,PM2.5,µg/m³,True
+1304370,225598,Bu Yai Bai Hall Station,13.917563,101.590529,pm25,PM2.5,µg/m³,True
+1304306,225599,Bangrak Lovely Plaza,13.726136,100.528055,pm25,PM2.5,µg/m³,True
+1304282,225600,Trat Provincial Central Stadium,12.234862,102.52372100000001,pm25,PM2.5,µg/m³,True
+1304112,225602,Municipal Waste Water Pumping Station,14.979536999999999,102.098335,pm25,PM2.5,µg/m³,True
+1304378,225604,Seacon Square,13.695561,100.647615,pm25,PM2.5,µg/m³,True
+1304302,225605,Municipal Health Center,7.884488,98.391283,pm25,PM2.5,µg/m³,True
+1304310,225606,Kanchanaburi Meteorological Station,14.022376,99.536195,pm25,PM2.5,µg/m³,True
+1304355,225607,"Environment Agency Section 14, Surat Thani",9.126017,99.325145,pm25,PM2.5,µg/m³,True
+1304122,225609,Nakhonsawan Irrigation Project,15.68623,100.110556,pm25,PM2.5,µg/m³,True
+1304211,225610,"Bueng Kum District Office, Bangkok",13.785212,100.669183,pm25,PM2.5,µg/m³,True
+1305053,225611,Health Promotion Hospital Maptaput,12.70865,101.1659833,pm25,PM2.5,µg/m³,True
+1304328,225612,Bansomdejchaopraya Rajabhat University,13.732846,100.487662,pm25,PM2.5,µg/m³,True
+1304281,225613,Lat Krabang Hospital,13.72205,100.784069,pm25,PM2.5,µg/m³,True
+1305020,225614,Tha phra Intersection,13.729431,100.474373,pm25,PM2.5,µg/m³,True
+1304331,225615,"Meteorological stations, Nakhon Phanom",17.412345,104.7786123,pm25,PM2.5,µg/m³,True
+1304343,225617,"Suan Luang District Office, Bangkok",13.731051,100.651705,pm25,PM2.5,µg/m³,True
+1304237,225619,"Don Mueng District Office, Bangkok",13.910986,100.594877,pm25,PM2.5,µg/m³,True
+1304135,225620,Na Phralan Police Station,14.685833,100.87199599999998,pm25,PM2.5,µg/m³,True
+1304323,225621,Thon Buri Market Sanam Luang 2,13.746257,100.355099,pm25,PM2.5,µg/m³,True
+1304203,225622,"Huai Khwang District Office, Bangkok",13.77682,100.579543,pm25,PM2.5,µg/m³,True
+1304360,225623,Environmental Office 8 ratchaburi,13.52344,99.814082,pm25,PM2.5,µg/m³,True
+1304435,225624,Odeon Circus,13.737136,100.512734,pm25,PM2.5,µg/m³,True
+1304232,225625,"City Hall, Satun",6.624747,100.06615900000001,pm25,PM2.5,µg/m³,True
+1304278,225626,"Non-Formal Education Centre, Mea Sot",16.734413,98.566961,pm25,PM2.5,µg/m³,True
+1305269,225628,"Government Complex, Rayong",12.7066,101.18055,pm25,PM2.5,µg/m³,True
+1304077,225629,Department of Disease Control,13.852778,100.529444,pm25,PM2.5,µg/m³,True
+1304063,225630,"Meteorology Center, Phrae",18.1283666,100.16243330000002,pm25,PM2.5,µg/m³,True
+1304293,225631,National Economic and Social Development Council Office,13.756281,100.514267,pm25,PM2.5,µg/m³,True
+1304130,225632,"Chomthong District Office, Bangkok",13.677757,100.483861,pm25,PM2.5,µg/m³,True
+1304192,225633,Siam University,13.718689,100.45391,pm25,PM2.5,µg/m³,True
+1304054,225634,"Rat Burana District Office,  Bangkok",13.6821364,100.5060513,pm25,PM2.5,µg/m³,True
+1304123,225635,"Wang Thonglang District Office, Bangkok",13.778981,100.622294,pm25,PM2.5,µg/m³,True
+1304300,225636,Khao Noi Fire Station,14.526343,100.926047,pm25,PM2.5,µg/m³,True
+1304404,225637,South Bangkok Power Plant,13.618,100.5562,pm25,PM2.5,µg/m³,True
+1304216,225638,Samyan Mitrtown,13.733136,100.52829,pm25,PM2.5,µg/m³,True
+1304162,225639,"City Hall, Narathiwat",6.426853,101.823388,pm25,PM2.5,µg/m³,True
+1304353,225640,Library under King Taksin Bridge,13.719705,100.508782,pm25,PM2.5,µg/m³,True
+1304357,225641,"Din Dang, Bangkok",13.7619223,100.558606,pm25,PM2.5,µg/m³,True
+1304146,225642,"Bang Phlat District Office, Bangkok",13.793965,100.504956,pm25,PM2.5,µg/m³,True
+1304380,225643,Bangkok University Rangsit Campus,14.03742,100.605216,pm25,PM2.5,µg/m³,True
+1304240,225644,Suphan Buri Provincial Central Stadium,14.476214,100.086095,pm25,PM2.5,µg/m³,True
+1304420,225645,National Housing Authority Bangplee,13.5705,100.7862867,pm25,PM2.5,µg/m³,True
+1304316,225646,Provincial Waterworks Authority Mae Moh,18.2826333,99.6598166,pm25,PM2.5,µg/m³,True
+1304340,225647,"Phra Nakhon District Office, Bangkok",13.76415,100.499077,pm25,PM2.5,µg/m³,True
+1304178,225648,"Natural Resources and Environment Office, Mae Hongson",19.30455,97.97165,pm25,PM2.5,µg/m³,True
+1304375,225649,"OTOP Center, Ubon Ratchathani",15.245413,104.846219,pm25,PM2.5,µg/m³,True
+1304152,225650,The Government Public Relations Department,13.783185,100.540489,pm25,PM2.5,µg/m³,True
+1304179,225651,"Saphan Sung District Office, Bangkok",13.768892,100.685743,pm25,PM2.5,µg/m³,True
+1304128,225653,Chokchai Police Station,13.7954248,100.5930298,pm25,PM2.5,µg/m³,True
+1304209,225654,"Environment Agency Section 13, Chonburi",13.35461667,100.9792167,pm25,PM2.5,µg/m³,True
+1304245,225655,"Meteorological Staions, Lamphun",18.567194,99.038639,pm25,PM2.5,µg/m³,True
+1304256,225656,"Bang Sue District Office, Bangkok",13.809596,100.537883,pm25,PM2.5,µg/m³,True
+1304088,225657,"child development centers, Betong",5.763873,101.067903,pm25,PM2.5,µg/m³,True
+1304438,225660,"Chaloem Phrakiat Rama 9 Park Min buri, Bangkok",13.813578,100.73208,pm25,PM2.5,µg/m³,True
+1304186,225661,"Nong Thin Public Park, Nong Khai",17.877479999999995,102.728925,pm25,PM2.5,µg/m³,True
+1304140,225663,Buriram City Hall,14.945452000000001,103.10589600000002,pm25,PM2.5,µg/m³,True
+1304315,225666,"Phayao Provincial, Phayao",19.200226,99.893048,pm25,PM2.5,µg/m³,True
+1304114,225667,Mahaisawan Intersection,13.70515,100.48465,pm25,PM2.5,µg/m³,True
+1304426,225668,"Bang Kapi District Office, Bangkok",13.766478,100.647785,pm25,PM2.5,µg/m³,True
+1304220,225669,"City Hall, Chiangmai",18.840732,98.96978,pm25,PM2.5,µg/m³,True
+1304229,225671,"Khlong Sam Wa District Office, Bangkok",13.859911,100.704002,pm25,PM2.5,µg/m³,True
+1304078,225672,Suan Sayam-Ram Intra Intersection,13.813844,100.686594,pm25,PM2.5,µg/m³,True
+1304204,225673,National Housing Authority Dindaeng,13.762516670000002,100.5502,pm25,PM2.5,µg/m³,True
+1304191,225674,"Municipality Office, Nan",18.7888833,100.7763166,pm25,PM2.5,µg/m³,True
+1304332,225675,Meteorological Station Lopburi,14.800032,100.62854800000001,pm25,PM2.5,µg/m³,True
+1304217,225676,Ayutthaya Witthayalai School,14.35222,100.565325,pm25,PM2.5,µg/m³,True
+1304185,225677,"Lak Si District Office, Bangkok",13.887395,100.579247,pm25,PM2.5,µg/m³,True
+1304073,225678,"Bang Khae District Office, Bangkok",13.696314,100.409049,pm25,PM2.5,µg/m³,True
+1304309,225679,"Dusit District Office, Bangkok",13.776664,100.520982,pm25,PM2.5,µg/m³,True
+1304248,225681,"Soi Sukhumwit 63 Roadside Wattana, Bangkok",13.722096,100.584559,pm25,PM2.5,µg/m³,True
+1304111,225682,King Mongkut's University of Technology Thonburi,13.651004,100.496673,pm25,PM2.5,µg/m³,True
+1304139,225683,"Nong Chok District Office, Bangkok",13.855362,100.86267,pm25,PM2.5,µg/m³,True
+1304399,225684,Army Apartment Sam Sen,13.783554,100.5344645,pm25,PM2.5,µg/m³,True
+1304349,225686,Highway NO.3902 km.13 +600,13.636514,100.414262,pm25,PM2.5,µg/m³,True
+1304305,225688,"Ratchathewi District Office, Bangkok",13.7590851,100.5345788,pm25,PM2.5,µg/m³,True
+1304065,225689,Phutthamonthon 1 - Borommaratchachonnani Intersection,13.780778,100.426727,pm25,PM2.5,µg/m³,True
+1304326,225691,"Ma Charean Roadside, Petcha Kasem 8, Nong Khaem",13.705582,100.343164,pm25,PM2.5,µg/m³,True
+1304247,225692,"Health Promotion Hospital Sob Pad, Lampang",18.2508166,99.76395,pm25,PM2.5,µg/m³,True
+1304386,225693,"Debaratana Vejjanukul Hospital, Mae Chaem",18.498333,98.379444,pm25,PM2.5,µg/m³,True
+1317087,228541,"60th Anniversary Queen Sirikit Public Park, Loei",17.48462,101.732734,pm25,PM2.5,µg/m³,True
+1317103,228542,"Nong Prajak Public Park, Udon Thani",17.414174,102.78092600000001,pm25,PM2.5,µg/m³,True
+1317108,228543,"72nd Anniversary King Bhumibol Public Park, Uttaradit",17.631351999999996,100.09896000000002,pm25,PM2.5,µg/m³,True
+1317093,228544,"Meteorological stations, Sakon Nakhon",17.15662,104.13321599999999,pm25,PM2.5,µg/m³,True
+1317584,228627,"Polytechnic College, Trang",7.570238000000001,99.58874300000001,pm25,PM2.5,µg/m³,True
+1559904,270250,Phetbura garden,16.418417,101.15655600000001,pm25,PM2.5,µg/m³,True
+1561932,270702,Bueng Planchai,16.057448,103.651056,pm25,PM2.5,µg/m³,True
+2000291,351927,Le Thai Community Park,17.006058999999997,99.81927,pm25,PM2.5,µg/m³,True
+2007834,353740,Chanthaburi Meteorological Station,12.6095704,102.1040804,pm25,PM2.5,µg/m³,True
+2007819,353741,"Phichit Provincial , Phichit",16.442554,100.322756,pm25,PM2.5,µg/m³,True
+2007836,353742,Mukdahan Provincial Stadium,16.54257,104.7192,pm25,PM2.5,µg/m³,True
+2007829,353743,Sirichit Thai Cultural Conservation Ground,16.475374,99.525425,pm25,PM2.5,µg/m³,True
+2009817,354124,Hua Hin Weather Station Prachuap Khiri Khan Meteorological Station,12.577835,99.953663,pm25,PM2.5,µg/m³,True
+2076218,368390,Thawee Wanarom Park,13.7435329,100.3526893,pm25,PM2.5,µg/m³,True
+2076229,368391,Suan Luang Rama IX,13.6881393,100.6579657,pm25,PM2.5,µg/m³,True
+2076223,368392,Ramintra Sports Park,13.8778763,100.6207085,pm25,PM2.5,µg/m³,True
+2076221,368393,Rommani Thungsikan Park,13.9288678,100.5684666,pm25,PM2.5,µg/m³,True
+2076227,368394,Lumpini park,13.732225,100.5448381,pm25,PM2.5,µg/m³,True
+2076215,368395,Thonburirom Park,13.6502295,100.4909771,pm25,PM2.5,µg/m³,True
+2076225,368396,Queen Sirikit Park,13.8055472,100.5488338,pm25,PM2.5,µg/m³,True
+2076216,368397,Rama VIII Park,13.7693437,100.4945337,pm25,PM2.5,µg/m³,True
+2076232,368399,Benjakitti Park,13.7328791,100.5600172,pm25,PM2.5,µg/m³,True
+2076217,368401,Nong Chok Park,13.855656,100.8585539,pm25,PM2.5,µg/m³,True
+2076231,368402,Serithai Park,13.7855673,100.6733359,pm25,PM2.5,µg/m³,True
+2076226,368403,Chatuchak Park,13.802546,100.5509191,pm25,PM2.5,µg/m³,True
+2076214,368404,"60th Anniversary of Queen Sirikit Park ,Kheha Romklao Road, Lat Krabang, Bangkok",13.7631141,100.7302101,pm25,PM2.5,µg/m³,True
+2076222,368405,Bang Khae Phirom Park,13.6863478,100.3844036,pm25,PM2.5,µg/m³,True
+2076224,368406,80th Anniversary Commemoration Park,13.7716446,100.4681128,pm25,PM2.5,µg/m³,True
+2076220,368407,Wacchirabenchatat Park,13.8118516,100.5535825,pm25,PM2.5,µg/m³,True
+2076228,368408,Phra Nakhon Park,13.7201042,100.7807077,pm25,PM2.5,µg/m³,True
+2076618,368485,Benchasiri Park,13.7304916,100.5684634,pm25,PM2.5,µg/m³,True
+2158912,385742,Chaloem Phra Kiat Water Park,14.606306,100.453589,pm25,PM2.5,µg/m³,True
+2166412,387511,Wiang Subdistrict Disaster Prevention and Mitigation Center,20.2575,100.4025,pm25,PM2.5,µg/m³,True
+2167058,387660,Mueang Na Subdistrict Municipality Office,19.593889,98.961667,pm25,PM2.5,µg/m³,True
+2172925,388962,Li District Office,17.802222,98.949722,pm25,PM2.5,µg/m³,True
+6530181,1235990,"Kasetsart university laboratory school 1, Chatuchak, Bangkok",13.850829210818615,100.56881779163187,pm25,PM2.5,µg/m³,True
+6530178,1235996,"Vieng Nua, Pai",19.374620435850545,98.44561078410078,pm25,PM2.5,µg/m³,True
+6530173,1235999,NARIT ASTROPARK (Parking),18.85345541310349,98.95760600870581,pm25,PM2.5,µg/m³,True
+6530208,1236013,"Soemngamwitthayakhom School 2, Some-Ngam, Lampang",18.279805533636747,99.48051196520771,pm25,PM2.5,µg/m³,True
+6530236,1236022,แม่กวง,18.8266136,99.0523185,pm25,PM2.5,µg/m³,True
+6530233,1236024,สันโป่ง,18.9375111,98.9566944,pm25,PM2.5,µg/m³,True
+6530253,1236034,"Watkhemapirataram school 1, Mueang, Nonthaburi",13.823306342907303,100.50341971861289,pm25,PM2.5,µg/m³,True
+6530251,1236035,"Pathumthep witthayakarn school 1, Mueang, Nong Khai",17.866408250878237,102.74806318240316,pm25,PM2.5,µg/m³,True
+6530276,1236040,"Kaenoisuksa School 1, Chiang Dao, Chiang Mai",19.394767432705724,98.92874614493202,pm25,PM2.5,µg/m³,True
+6530303,1236050,Prem Tinsulanonda International School 1,18.96255421231335,98.91562786546136,pm25,PM2.5,µg/m³,True
+6530291,1236053,"Suwannaramwittayakom school 1, Bangkok Noi, Bangkok",13.76312579330489,100.47612901861227,pm25,PM2.5,µg/m³,True
+6530321,1236063,"intERLab, Pathumthani, Thailand",14.077551603647665,100.61278750267229,pm25,PM2.5,µg/m³,True
+6574439,1290682,Ranong Municipal office,9.961849,98.639341,pm25,PM2.5,µg/m³,True
+6589543,1299596,Phangnga Provincial Government Center,8.424964,98.528719,pm25,PM2.5,µg/m³,True
+6716468,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,pm25,PM2.5,µg/m³,True
+7979046,1405439,"Chomthong School 1, Chomthong, Chiang Mai",18.435156957109033,98.67718182473789,pm25,PM2.5,µg/m³,True
+7076722,1641558,Prem Tinsulanonda International School 2,18.966512871928927,98.91508369562034,pm25,PM2.5,µg/m³,True
+7086282,1646752,ดาดฟ้า,18.932618966437307,98.96445032014383,pm25,PM2.5,µg/m³,True
+7093737,1650686,Mueang Chaiyaphum Municipality Stadium,15.81148,102.02281,pm25,PM2.5,µg/m³,True
+7093739,1650687,Phaya Thaen Public Park,15.783860999999998,104.154639,pm25,PM2.5,µg/m³,True
+7093743,1650688,SINGBURI SCHOOL,14.8933874,100.4130773,pm25,PM2.5,µg/m³,True
+7338554,1785688,Amnat Charoen Municipality,15.875800000000002,104.6223,pm25,PM2.5,µg/m³,True
+7338537,1785690,KAENG DON KLANG PARK,16.4436,103.51299999999999,pm25,PM2.5,µg/m³,True
+7338558,1785691,Nakhon Nayok Municipality Public Health Service Center,14.204219999999998,101.21509,pm25,PM2.5,µg/m³,True
+7338540,1785692,Nong Bueng Kan Park,18.362008,103.65977000000001,pm25,PM2.5,µg/m³,True
+7338551,1785694,Surin Meteorological Center,14.8762222,103.4965833,pm25,PM2.5,µg/m³,True
+7431257,1861095,Wiang Subdistrict Disaster Prevention and Mitigation Center,18.804894,98.900698,pm25,PM2.5,µg/m³,True
+8692076,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,pm25,PM2.5,µg/m³,True
+7431742,1861445,"Fangchanupathum School 1, Fang, Chiang Mai",19.863943477644817,99.17937755730453,pm25,PM2.5,µg/m³,True
+7434913,1864570,"Provincial Electricity Authority, Hot District Branch",18.172495,98.61069,pm25,PM2.5,µg/m³,True
+7443668,1873401,Sisaket Meteorological Center,15.087087,104.326787,pm25,PM2.5,µg/m³,True
+7466395,1894642,Savvi Condominium Phahol-Ari,13.77865,100.54655,pm25,PM2.5,µg/m³,True
+7468522,1896763,Pai Airport,19.369637,98.43596,pm25,PM2.5,µg/m³,True
+7576283,1993935,Nong Bua Lamphu Provincial Administrative Organization,17.193824,102.4585009,pm25,PM2.5,µg/m³,True
+7725494,2124016,Wiang Nuea Beverly Hills Goat Farm,19.385584,98.459714,pm25,PM2.5,µg/m³,True
+7736413,2132593,Phetchaburi Municipality,13.11249031,99.9461325,pm25,PM2.5,µg/m³,True
+7741884,2136949,Pai: Wednesday Market,19.351845,98.4411552,pm25,PM2.5,µg/m³,True
+7749647,2142493,Wiang Nuea Beverly Hills Hua Chang Dam,19.383934,98.464782,pm25,PM2.5,µg/m³,True
+7749859,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm25,PM2.5,µg/m³,True
+7978021,2142801,Wiang Nuea: Wat Phra Phutthabat,19.3910772,98.4534912,pm25,PM2.5,µg/m³,True
+7754671,2146217,Pai: Seng Tong Market,19.3573394,98.4381079,pm25,PM2.5,µg/m³,True
+7978228,2147304,Tin That,19.3172193,98.439397,pm25,PM2.5,µg/m³,True
+7756030,2147304,Tin That,19.3172193,98.439397,pm25,PM2.5,µg/m³,True
+7761087,2151718,Wiang Nuea Moat,19.3747778,98.4453889,pm25,PM2.5,µg/m³,True
+7763352,2154067,Kung Kaeng: Pai Munchkins Club / PLearn Pai Bilingual Learning Center,19.342108,98.435391,pm25,PM2.5,µg/m³,True
+7765489,2155602,Mae Hi: Bueng Pai Farm,19.344337,98.446422,pm25,PM2.5,µg/m³,True
+7768319,2158149,Pai: Dr. Neung Clinic near PTT gas station,19.355492,98.436671,pm25,PM2.5,µg/m³,True
+7779239,2165656,Mae Yen: Ing Doi Guesthouse,19.355916,98.448666,pm25,PM2.5,µg/m³,True
+7788909,2174592,Chiang moi,18.78987,98.99583,pm25,PM2.5,µg/m³,True
+7790011,2181641,ทองหล่อ 8,13.7316,100.5834,pm25,PM2.5,µg/m³,True
+7796486,2297552,Tha Pai Hot Springs,19.307811,98.473538,pm25,PM2.5,µg/m³,True
+7796897,2315448,Muang Soi Health Center,19.395894,98.404624,pm25,PM2.5,µg/m³,True
+7797649,2327978,Mae Hi: Pittalew Art Gallery,19.344769,98.453281,pm25,PM2.5,µg/m³,True
+7798219,2340282,Paina Paita Home (near Coffee In Love),19.336754,98.43217,pm25,PM2.5,µg/m³,True
+7802105,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm25,PM2.5,µg/m³,True
+7979345,2375197,Mae Khong Border Patrol,19.385612,98.437128,pm25,PM2.5,µg/m³,True
+7812174,2384279,Mae Na Toeng School,19.393767,98.42108,pm25,PM2.5,µg/m³,True
+7812177,2384280,Wiang Nuea Moo 8 Mayor,19.379253,98.445529,pm25,PM2.5,µg/m³,True
+7979506,2384585,Mae Khong Health Center,19.385735,98.439518,pm25,PM2.5,µg/m³,True
+7812301,2384585,Mae Khong Health Center,19.385735,98.439518,pm25,PM2.5,µg/m³,True
+7824196,2393909,Pai: NT/TOT office near Pai Hospital,19.3621389,98.4375556,pm25,PM2.5,µg/m³,True
+7834588,2402491," Wat Khlong Toey Nai School, Bangkok",13.71037,100.56115,pm25,PM2.5,µg/m³,True
+7868945,2429963,Mae Ping Health Center,19.28607,98.468214,pm25,PM2.5,µg/m³,True
+7880296,2439091,Wiang Nuea: Mon Far Pai Cottages,19.369755,98.449955,pm25,PM2.5,µg/m³,True
+7881259,2439859,Wat Mo Paeng,19.379659,98.396488,pm25,PM2.5,µg/m³,True
+7901662,2457250,Muang Rae Police Box,19.241398,98.44963,pm25,PM2.5,µg/m³,True
+7905641,2461311,The Mud House by CMG,18.70707013718418,98.91531793782238,pm25,PM2.5,µg/m³,True
+7920113,2474515,Thung Yao South (near Two Huts),19.317546,98.448532,pm25,PM2.5,µg/m³,True
+7963855,2510432,Pa Yang School,19.395591,98.387011,pm25,PM2.5,µg/m³,True
+8429609,2575375,สันโป่ง,18.941970789965023,98.94292144786002,pm25,PM2.5,µg/m³,True
+8694745,2692433,Soi Rimthang Rotfai 3,13.723917563386962,100.4896320971784,pm25,PM2.5,µg/m³,True
+8694741,2692436,Soi Naradhiwas Rajanagarindra 17/1,13.714227217771464,100.53463637224243,pm25,PM2.5,µg/m³,True
+8694734,2692437,Nana Nue Pier,13.74828616518107,100.55400303589226,pm25,PM2.5,µg/m³,True
+8695097,2692642,Suriya Thep Alley,13.749383457371344,100.47691024942468,pm25,PM2.5,µg/m³,True
+8695100,2692643,Tang Trong Chit Alley,13.768026699364972,100.46533225829832,pm25,PM2.5,µg/m³,True
+8695095,2692644,Kiak Kai Intersection,13.79695026631216,100.5222724774432,pm25,PM2.5,µg/m³,True
+8695103,2692645,Vibhavadi Rangsit 11 Alley Lane 10,13.824551234939227,100.55028307691722,pm25,PM2.5,µg/m³,True
+8797306,2739142,MSK Talat,16.1033,103.1733,pm25,PM2.5,µg/m³,True
+8958977,2811479,โรงเรียนบ้านหนองโบสถ์ ,14.631278247689572,102.71985109647431,pm25,PM2.5,µg/m³,True
+9223356,2811482,โรงเรียนบ้านซำแฮด,14.85172457209533,102.91012168884586,pm25,PM2.5,µg/m³,True
+8959852,2811595,โรงเรียนบ้านสันดาบ,13.538714910765675,100.34699792942607,pm25,PM2.5,µg/m³,True
+9758240,2813904,โรงเรียนวัดจันเสน,15.117804417115428,100.45916405575342,pm25,PM2.5,µg/m³,True
+8973908,2813975,โรงเรียนบ้านเกาะยวน,6.87268456246548,99.80799344894625,pm25,PM2.5,µg/m³,True
+9029943,2821337,โรงเรียนผ่านศึกสงเคราะห์ 2,20.1738211256972,100.06373951389979,pm25,PM2.5,µg/m³,True
+9223397,2821701,โรงเรียนราชประชานุเคราะห์ 45,14.128972484746537,99.69294076763131,pm25,PM2.5,µg/m³,True
+9075411,2827389,"Saraphi, Chiang Mai",18.69092576903741,99.04716043182036,pm25,PM2.5,µg/m³,True
+9075441,2827395,โรงเรียนแวงพิทยาคม,17.42769650946683,103.61873634019608,pm25,PM2.5,µg/m³,True
+9075458,2827396,โรงเรียนเสริมงามวิทยาคม,18.050391606682883,99.23346803905622,pm25,PM2.5,µg/m³,True
+9112194,2832266,โรงเรียนบีกริม,13.638638923364107,102.39096382050207,pm25,PM2.5,µg/m³,True
+9114724,2832600,โรงเรียนเสริมขวาวิทยา,18.129044618992815,99.20212951372334,pm25,PM2.5,µg/m³,True
+9197053,2843713,โรงเรียนโสตศึกษา สุรินทร์,14.708486039648943,103.42312321153788,pm25,PM2.5,µg/m³,True
+9197038,2843720,โรงเรียนราชประชานุเคราะห์ 56,18.55614310402829,100.71911569413429,pm25,PM2.5,µg/m³,True
+9563746,2843723,โรงเรียนชุมชนวัดเขาไม้แก้ว,12.949917877088192,101.03639622869056,pm25,PM2.5,µg/m³,True
+9197442,2843771,โรงเรียนบ้านน้อยห้วยรินวิทยา,18.02707441554263,98.66349112279283,pm25,PM2.5,µg/m³,True
+9223407,2847191,โรงเรียนบ้านกาศประชานุเคราะห์,18.082763142301825,100.17276032284325,pm25,PM2.5,µg/m³,True
+9223430,2847196,โรงเรียนวัดกระเฉท,12.75573100747808,101.22385802114438,pm25,PM2.5,µg/m³,True
+9223500,2847198,โรงเรียนบ้านหนองป่าก่อ,20.172104137137712,100.11495065829588,pm25,PM2.5,µg/m³,True
+9235367,2848810,International School Bangkok - Nonthaburi ,13.8929,100.5258,pm25,PM2.5,µg/m³,True
+9577429,2894459,โรงเรียนลพบุรีปัญญานุกูล,14.783014131133461,100.64741702329812,pm25,PM2.5,µg/m³,True
+9686527,2909413,Soi Bumrungsin ,13.4054598,100.9875579,pm25,PM2.5,µg/m³,True
+9793729,2926254,โรงเรียนบ้านวังลุง,18.177309310650944,98.61097589156435,pm25,PM2.5,µg/m³,True
+9804570,2927633,โรงเรียนราชประชานุเคราะห์ 35,8.776161659005904,98.26620212523758,pm25,PM2.5,µg/m³,True
+9804569,2927999,โรงเรียนราชประชานุเคราะห์ 46,15.184977141061985,100.12478444536801,pm25,PM2.5,µg/m³,True
+10283302,3019320,Rangsit - Nakhon Nayok 25,13.990582062342105,100.63521933513957,pm25,PM2.5,µg/m³,True
+10494201,3047300,"Sports Stadium, Chumphon Province",10.495142389105824,99.18935409512319,pm25,PM2.5,µg/m³,True
+10494485,3047340,"Maerim, Chiangmai",18.932580910609936,98.94895059814411,pm25,PM2.5,µg/m³,True
+10820628,3090636,Uno Solutions,13.8498819,100.638635,pm25,PM2.5,µg/m³,True
+10865435,3097120,Circle Living Prototype,13.750578,100.556228,pm25,PM2.5,µg/m³,True
+10958195,3133267,NASA GSFC Rutgers Calib. N17,13.8192,100.041,pm25,PM2.5,µg/m³,True
+11128971,3203249,Supalai Lake Ville Phuket,7.968184,98.378202,pm25,PM2.5,µg/m³,True
+11468827,3291325,Mae Sariang District Office,18.158912,97.93271,pm25,PM2.5,µg/m³,True
+11761946,3332045,Soi Ramintra 62,13.8306134,100.6690372,pm25,PM2.5,µg/m³,True
+11863289,3345345,Rayong Provincial Stadium,12.678917,101.234664,pm25,PM2.5,µg/m³,True
+11880411,3347581,Pramuan Suk Health Park,16.177283,103.29982399999999,pm25,PM2.5,µg/m³,True
+12178212,3400922,Wang Pring Teen Na บ้านวังปริง-ตีนนา ,6.80172419898538,100.49337985674264,pm25,PM2.5,µg/m³,True
+12178260,3400935,MI Home,13.698573693307418,100.5959569057577,pm25,PM2.5,µg/m³,True
+12178264,3400936,Thung Hua Sinn Group,13.69892706888951,100.5967325993592,pm25,PM2.5,µg/m³,True
+12178268,3400937,Khlong 3 - Lat Sawai,13.944866,100.6670272,pm25,PM2.5,µg/m³,True
+12178284,3400941,Neighbour Home,13.9135033,100.6843258,pm25,PM2.5,µg/m³,True
+12178332,3400955,Ban Lat Sombun,17.0747487,103.9818061,pm25,PM2.5,µg/m³,True
+12178336,3400956,The Lofts Asoke - sukhumvit 21,13.74679776025865,100.56215036834317,pm25,PM2.5,µg/m³,True
+12178408,3400979,"House 45, Arden Rama 3",13.67941,100.54297,pm25,PM2.5,µg/m³,True
+12178031,3401031,Royce Private,13.7408785546112,100.56617492969099,pm25,PM2.5,µg/m³,True
+12187660,3402586,TPN FlexPak,13.5865189344302,100.95071089222978,pm25,PM2.5,µg/m³,True
+12187645,3402593,TPN Packaging,13.587370852277184,100.94784483015584,pm25,PM2.5,µg/m³,True
+12334305,3527752,"Sanam Sai, Pong Ta Long, Pak Chong",14.559764291719427,101.50069771390922,pm25,PM2.5,µg/m³,True
+12433595,3652441,"Soi Sukhumvit 31, High floor",13.73411,100.565955,pm25,PM2.5,µg/m³,True
+12757729,4028033,Opposite Thammasat Chiang Rak 1 Gate - ชุมชนคุ้งผ้าพับ ธรรมศาสตร์ เชียงราก 1,14.064706097742768,100.60502410138216,pm25,PM2.5,µg/m³,True

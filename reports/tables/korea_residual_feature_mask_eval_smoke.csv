@@ -1,0 +1,5 @@
+checkpoint_key,variant,description,use_pm10_unused,use_meteo,use_discrete,use_s5p,val_mae,val_rmse,val_mape,val_n,test_mae,test_rmse,test_mape,test_n,val_delta_vs_M1,test_delta_vs_M1
+with_s5p,R0_spatial_idw,No-train current-hour Spatial IDW reference.,False,False,False,False,5.657242774963379,7.724982261657715,0.25800609588623047,280,4.855426788330078,6.626250743865967,0.14807158953522984,292,-0.0017766952514648438,0.0145111083984375
+with_s5p,M0_as_trained,"Checkpoint behavior as trained, including pm10_unused placeholder slot.",True,True,True,True,5.659019470214844,7.71023416519165,0.2540308816092355,280,4.840915679931641,6.633275508880615,0.14650036537483946,292,0.0,0.0
+with_s5p,M1_full_no_pm10,Full meaningful feature set; pm10_unused neutralized.,False,True,True,True,5.659019470214844,7.71023416519165,0.2540308816092355,280,4.840915679931641,6.633275508880615,0.14650036537483946,292,0.0,0.0
+with_s5p,M2_mask_s5p,Remove S5P from full meaningful feature set.,False,True,True,False,5.6567277908325195,7.707931995391846,0.25485741751534596,280,4.839715003967285,6.630740642547607,0.14703667000548482,292,-0.0022916793823242188,-0.0012006759643554688

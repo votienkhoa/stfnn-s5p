@@ -1,0 +1,22 @@
+2026-06-02 20:09:39 - training_logger - INFO - Device num: 1
+2026-06-02 20:09:39 - training_logger - INFO - Device: cuda
+2026-06-02 20:09:44 - training_logger - INFO - Starting the training process...
+2026-06-02 20:09:44 - training_logger - INFO - Epoch 0.
+2026-06-02 21:12:16 - training_logger - INFO - Save Model Parameters...
+2026-06-02 21:12:16 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.348708 0.348383  0.349033 2662.736153
+Val loss
+     mae       mape     rmse
+3.580785 195.371638 7.297729
+2026-06-02 21:12:16 - training_logger - INFO - Epoch 1.
+2026-06-02 22:14:18 - training_logger - INFO - Save Model Parameters...
+2026-06-02 22:14:18 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.195403 0.195074  0.195732 1793.890593
+Val loss
+     mae      mape     rmse
+3.554888 176.68364 7.264351
+2026-06-02 22:14:18 - training_logger - INFO - Epoch 2.

@@ -1,0 +1,3 @@
+model,family,split,epochs,graph_k,hidden_dim,MAE,RMSE,MAPE_pct,n_queries,notes
+GraphMAE-style,autoencoder,test,1,8,64,14.836983541479983,17.749533815218957,49.41026753169146,4623,Self-contained masked graph autoencoder; not exact official GraphMAE reproduction.
+GraphMAE-style,autoencoder,val,1,8,64,11.992562948234962,14.778666009209207,154.81919804247423,4274,Self-contained masked graph autoencoder; not exact official GraphMAE reproduction.

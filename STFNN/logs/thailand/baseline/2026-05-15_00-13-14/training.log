@@ -1,0 +1,48 @@
+2026-05-15 00:13:14 - training_logger - INFO - 
+       arg_name            value       source  state
+      acc_steps                1 default.json   USED
+     batch_size               16 default.json   USED
+    config_file            model default.json   USED
+    data_folder ..\data\stfnn_th     terminal   USED
+       dim_feed               64   model.json   USED
+     drop_limit              0.5 default.json   USED
+      dym_graph             True   model.json   USED
+         epochs                2     terminal   USED
+        hid_dim               64   model.json   USED
+     hid_layers                2   model.json   USED
+          k_top                6   model.json   USED
+          label             pm25   model.json   USED
+             lr            0.001 default.json   USED
+     mask_ratio             0.25 default.json   USED
+       max_step                4   model.json   USED
+        mm_size                0   model.json   USED
+          nhead                1   model.json   USED
+     non_linear             gelu   model.json   USED
+    num_workers                1     terminal   USED
+prefetch_factor                2   model.json   USED
+    ring_layers                3   model.json   USED
+    s_embed_dim                2   model.json FORCED
+      skip_step                4 default.json   USED
+       st_embed           simple   model.json   USED
+ step_embed_dim                6   model.json   USED
+    t_embed_dim                8   model.json   USED
+ time_embed_dim                8   model.json   USED
+        w_decay          0.00001 default.json   USED
+  weight_layers                3   model.json   USED
+     which_data            large   model.json   USED
+         window                6 default.json   USED
+  wth_embed_dim               16   model.json   USED
+2026-05-15 00:13:14 - training_logger - INFO - Device num: 1
+2026-05-15 00:13:14 - training_logger - INFO - Device: cuda
+2026-05-15 00:13:16 - training_logger - INFO - Starting the training process...
+2026-05-15 00:13:16 - training_logger - INFO - Epoch 0.
+2026-05-15 00:15:18 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask         curl
+0.193786 0.193648  0.194199 16212.914411
+2026-05-15 00:15:18 - training_logger - INFO - Epoch 1.
+2026-05-15 00:17:22 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask         curl
+0.152339 0.151094  0.156075 12267.078728
+2026-05-15 00:17:22 - training_logger - INFO - Training process completed.

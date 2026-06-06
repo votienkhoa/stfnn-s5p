@@ -1,0 +1,7 @@
+model,family,split,MAE,RMSE,MAPE_pct,n_queries,checkpoint,source,notes
+Persistence (last hour),heuristic,test,3.13971397068895,4.72467276632496,26.080656816705023,412074.0,,computed in notebook,autoregressive strong baseline
+STFNN baseline,STFNN,test,3.825822,5.425793,56.236723,,D:\Code\lastArc\STFNN\logs\korea\baseline\2026-06-02_16-14-06\model_parameter.pth,D:\Code\lastArc\STFNN\logs\korea\baseline\2026-06-02_16-14-06\training.log,original STFNN objective; Korea monthly round-robin
+Spatial IDW (k=6),heuristic,test,4.159779275252433,5.846942179554359,41.35399089779769,412074.0,,computed in notebook,
+"ST-IDW (window=6, skip=4)",heuristic,test,5.1497693807427005,7.231955884181997,55.24161781654298,412074.0,,computed in notebook,
+Station mean,heuristic,test,8.401431976205284,11.58217711833777,96.99801685783717,412074.0,,computed in notebook,
+Global mean,heuristic,test,8.622115487295961,11.840368444827646,103.28393105521218,412074.0,,computed in notebook,

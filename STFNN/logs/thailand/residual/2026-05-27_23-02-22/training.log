@@ -1,0 +1,30 @@
+2026-05-27 23:02:22 - training_logger - INFO - Device num: 1
+2026-05-27 23:02:22 - training_logger - INFO - Device: cuda
+2026-05-27 23:02:24 - training_logger - INFO - Starting RESIDUAL-TARGET training: epochs=15, lr=0.001 → lr_min=1e-05 (cosine)
+2026-05-27 23:02:24 - training_logger - INFO - Epoch 0. lr=1.00e-03
+2026-05-27 23:05:30 - training_logger - INFO - Save Model Parameters... (best val_mae=7.8898)
+2026-05-27 23:05:30 - training_logger - INFO - 
+Train loss
+    main     mask  non_mask        curl
+0.269128 0.270676   0.26758 6006.793424
+Val loss
+     mae       mape      rmse
+7.889801 277.704796 31.705911
+2026-05-27 23:05:30 - training_logger - INFO - Epoch 1. lr=9.89e-04
+2026-05-27 23:15:47 - training_logger - INFO - Save Model Parameters... (best val_mae=7.8806)
+2026-05-27 23:15:48 - training_logger - INFO - 
+Train loss
+   main     mask  non_mask        curl
+0.25152 0.251927  0.251113 4436.809341
+Val loss
+     mae       mape      rmse
+7.880561 277.036353 31.690856
+2026-05-27 23:15:48 - training_logger - INFO - Epoch 2. lr=9.57e-04
+2026-05-27 23:24:13 - training_logger - INFO - 
+Train loss
+   main     mask  non_mask        curl
+0.25169 0.250854  0.252527 3970.637945
+Val loss
+     mae       mape      rmse
+7.907356 282.818578 31.761788
+2026-05-27 23:24:13 - training_logger - INFO - Epoch 3. lr=9.05e-04
