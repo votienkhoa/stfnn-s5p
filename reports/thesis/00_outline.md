@@ -1,272 +1,233 @@
-# Sườn Báo Cáo Đồ Án
+# Sườn báo cáo đồ án
 
 > Source of truth cho cấu trúc báo cáo. DOCX chỉ nên được tạo ở giai đoạn format cuối.
+> Cấu trúc 3 chương + Mở đầu + Kết luận theo template ĐH Bách khoa Đà Nẵng.
+
+## TÓM TẮT
+
+> File `00a_tom_tat.md` — Tên đề tài, sinh viên, GVHD và 4 đoạn tóm tắt (bối cảnh, phương pháp, kết quả, đóng góp).
+
+## LỜI NÓI ĐẦU
+
+> File `00b_loi_noi_dau.md` — Bối cảnh ngắn, lý do chọn đề tài, cảm ơn GVHD và xin góp ý.
+
+## DANH MỤC TỪ VIẾT TẮT
+
+> File `00d_danh_muc_viet_tat.md` — Bảng 3 cột (viết tắt, tiếng Anh, tiếng Việt), sắp xếp alphabet.
 
 ## MỞ ĐẦU
 
-1. Đặt vấn đề
-2. Mục tiêu đề tài
-3. Phạm vi đề tài
-4. Đóng góp chính
-5. Cấu trúc báo cáo
+> File `00c_mo_dau.md`.
 
-## CHƯƠNG 1. CƠ SỞ LÝ THUYẾT
+1. Tổng quan đề tài
+2. Mục đích thực hiện đề tài
+3. Mục tiêu đề tài
+4. Đối tượng và phạm vi đề tài
+5. Phương pháp nghiên cứu
+6. Cấu trúc đồ án tốt nghiệp
 
-### 1.1. Bài toán suy luận/nội suy chất lượng không khí
+## CHƯƠNG 1: CƠ SỞ LÝ THUYẾT VÀ CÁC NGHIÊN CỨU LIÊN QUAN
 
-#### 1.1.1. PM2.5 và ý nghĩa môi trường
+> File `01_chuong_1_co_so_ly_thuyet.md`.
 
-#### 1.1.2. Hệ thống quan trắc mặt đất và vấn đề dữ liệu thưa
+### Các phương pháp nền
 
-#### 1.1.3. Bài toán spatial PM2.5 inference
+#### Spatial IDW
 
-### 1.2. Các phương pháp nền
+#### Spatio-Temporal IDW
 
-#### 1.2.1. Spatial IDW
+#### KNN và Random Forest cho bài toán nội suy
 
-#### 1.2.2. Spatio-temporal IDW
+#### Hạn chế của các phương pháp truyền thống
 
-#### 1.2.3. KNN và Random Forest cho bài toán nội suy
+### Học sâu cho dữ liệu không-thời gian
 
-#### 1.2.4. Hạn chế của các phương pháp truyền thống
+#### Dữ liệu trạm dưới dạng đồ thị
 
-### 1.3. Học sâu cho dữ liệu không-thời gian
+#### Graph Neural Networks và attention
 
-#### 1.3.1. Dữ liệu trạm dưới dạng đồ thị
+#### Masked modeling và GraphMAE-style baseline
 
-#### 1.3.2. Graph Neural Networks và attention
+### Spatio-Temporal Field Neural Network
 
-#### 1.3.3. Masked modeling và GraphMAE-style baseline
+#### Mục tiêu và biểu diễn STFNN
 
-### 1.4. Spatio-Temporal Field Neural Network
+##### STFNN trong khung Implicit Neural Representation
 
-#### 1.4.1. Mục tiêu và biểu diễn trường không-thời gian
+##### Hai góc nhìn: STF (global) và STG (local)
 
-#### 1.4.2. Masked reconstruction và neighbor aggregation
+##### Hai thách thức và lý do học gradient
 
-##### 1.4.2.1. Query node và neighbor node
+##### Biểu diễn trường và path integral
 
-##### 1.4.2.2. Mask reconstruction
+#### Pyramidal Inference: framework hợp nhất STF và STG
 
-##### 1.4.2.3. Spatial aggregation
+##### Mask reconstruction
 
-#### 1.4.3. Kiến trúc STFNN
+##### Rủi ro mode collapse
 
-##### 1.4.3.1. FeatFusion
+#### Kiến trúc STFNN
 
-##### 1.4.3.2. RingEstimation
+##### Spatio-Temporal Encoding
 
-##### 1.4.3.3. STAttention
+##### Readout
 
-##### 1.4.3.4. PyramidalInference
+##### RingEstimation
 
-##### 1.4.3.5. STNeVF wrapper
+##### Neighbor Aggregation
 
-#### 1.4.4. Hàm mục tiêu, curl regularization và mode collapse
+#### Hàm mục tiêu và chẩn đoán curl
 
-##### 1.4.4.1. Reconstruction loss
+##### Reconstruction loss
 
-##### 1.4.4.2. Curl regularization
+##### Curl như chẩn đoán gradient-like
 
-##### 1.4.4.3. Ý nghĩa thực nghiệm của curl
+### Sentinel-5P TROPOMI
 
-##### 1.4.4.4. Rủi ro mode collapse
+#### Tổng quan Sentinel-5P
 
-### 1.5. Sentinel-5P TROPOMI
+#### Các sản phẩm sử dụng: CO, NO2, aerosol index, SO2
 
-#### 1.5.1. Tổng quan Sentinel-5P
+#### Cách sử dụng dữ liệu daily làm nền khí quyển
 
-#### 1.5.2. Các sản phẩm sử dụng: CO, NO2, SO2, aerosol index
+#### Hạn chế: missing, mây, column-vs-surface, độ lệch thời gian
 
-#### 1.5.3. Cách sử dụng dữ liệu daily làm atmospheric background
+### Chỉ số đánh giá
 
-#### 1.5.4. Hạn chế: missing, mây, column-vs-surface, độ lệch thời gian
+#### MAE
 
-### 1.6. Chỉ số đánh giá
+#### RMSE
 
-#### 1.6.1. MAE
+#### MAPE và hạn chế với PM2.5 thấp
 
-#### 1.6.2. RMSE
+#### Phân tích sai số theo cặp và bootstrap
 
-#### 1.6.3. MAPE và hạn chế với PM2.5 thấp
+### Kết luận chương
 
-#### 1.6.4. Phân tích sai số theo cặp và bootstrap nếu dùng
+## CHƯƠNG 2: PHƯƠNG PHÁP ĐỀ XUẤT
 
-### 1.7. Kết luận chương
+> File `02_chuong_2_phuong_phap_de_xuat.md`.
 
-## CHƯƠNG 2. PHƯƠNG PHÁP ĐỀ XUẤT
+### Tổng quan hệ thống
 
-### 2.1. Tổng quan hệ thống
+### Thu thập và xây dựng dữ liệu
 
-#### 2.1.1. Mục tiêu bài toán
+#### Nguồn dữ liệu (OpenAQ, Open-Meteo, GEE)
 
-#### 2.1.2. Sơ đồ pipeline tổng thể
+#### Xây dựng tensor `(T, N, C)`
 
-#### 2.1.3. Thiết lập input/output
+#### Xử lý missing, chuẩn hóa và kiểm tra leakage
 
-### 2.2. Thu thập và xây dựng dữ liệu
+### Tái lập và điều chỉnh STFNN
 
-#### 2.2.1. Dữ liệu PM2.5 từ OpenAQ
+#### Định dạng đầu vào và điều chỉnh schema
 
-#### 2.2.2. Dữ liệu khí tượng từ Open-Meteo
+#### Monthly round-robin split
 
-#### 2.2.3. Dữ liệu Sentinel-5P từ Google Earth Engine
+#### Cấu hình huấn luyện
 
-#### 2.2.4. Xây dựng tensor dữ liệu dạng `(T, N, C)`
+### Tích hợp Sentinel-5P
 
-#### 2.2.5. Xử lý missing, chuẩn hóa và kiểm tra leakage
+#### S5P point-feature và broadcast theo ngày
 
-### 2.3. Tái lập và điều chỉnh STFNN
+#### Quantize-Embed S5P và hạn chế
 
-#### 2.3.1. Input format của source STFNN gốc
+### Biến thể Residual STFNN
 
-#### 2.3.2. Điều chỉnh schema cho dữ liệu Korea/Thailand
+#### Động cơ và Spatial IDW anchor
 
-#### 2.3.3. Monthly round-robin split
+#### Công thức residual target và hạn chế
 
-#### 2.3.4. Cấu hình huấn luyện
+### Hệ baseline so sánh
 
-### 2.4. Tích hợp Sentinel-5P
+#### Baseline tham chiếu (Global mean, Station mean, Persistence)
 
-#### 2.4.1. S5P dưới dạng point feature theo trạm
+#### Baseline không gian (Spatial IDW, ST-IDW)
 
-#### 2.4.2. Daily feature broadcast cho dữ liệu hourly
+#### Baseline học máy và học sâu (KNN, Random Forest, GraphMAE-style)
 
-#### 2.4.3. Quantize-Embed S5P
+### Khung chẩn đoán mô hình
 
-#### 2.4.4. Các hạn chế kỳ vọng của cách tích hợp này
+#### Feature masking và component ablation
 
-### 2.5. Biến thể Residual STFNN
+#### Attention visualization và probe model
 
-#### 2.5.1. Động cơ
+#### Phân tích đóng góp của S5P
 
-#### 2.5.2. Spatial IDW anchor
+### Giao thức đánh giá
 
-#### 2.5.3. Công thức residual target
+#### Split và tham số đánh giá
 
-#### 2.5.4. Kỳ vọng: ép mô hình học correction thay vì học lại toàn bộ nội suy
+#### Metric và nguyên tắc so sánh
 
-### 2.6. Hệ baseline so sánh
+### Kết luận chương
 
-#### 2.6.1. Global mean, station mean
+## CHƯƠNG 3: TRIỂN KHAI VÀ ĐÁNH GIÁ
 
-#### 2.6.2. Spatial IDW và ST-IDW
+> File `03_chuong_3_trien_khai_danh_gia.md`.
 
-#### 2.6.3. Persistence như autoregressive reference
+### Môi trường triển khai
 
-#### 2.6.4. KNN, Random Forest
+### Thống kê dữ liệu
 
-#### 2.6.5. GraphMAE-style masked autoencoder
+#### Dataset Korea và Thailand
 
-### 2.7. Khung chẩn đoán mô hình
+#### So sánh hai dataset và phân bố trạm
 
-#### 2.7.1. Feature masking
+#### Mức độ thiếu của Sentinel-5P
 
-#### 2.7.2. Component ablation
+### Kết quả chính trên Korea
 
-#### 2.7.3. Attention visualization
+#### Bảng so sánh baseline
 
-#### 2.7.4. Phân tích đóng góp của S5P
+#### STFNN baseline và Residual STFNN
 
-### 2.8. Giao thức đánh giá
+#### So sánh với các baseline bổ sung
 
-#### 2.8.1. Train/validation/test split
+### Phân tích đóng góp của Sentinel-5P
 
-#### 2.8.2. Mask ratio, k_top, window, skip_step
+#### Paired checkpoint và feature masking
 
-#### 2.8.3. Các metric chính
+#### Kết luận và nguyên nhân
 
-#### 2.8.4. Nguyên tắc so sánh công bằng
+### Chẩn đoán STFNN
 
-### 2.9. Kết luận chương
+#### Mode collapse và vai trò attention
 
-## CHƯƠNG 3. TRIỂN KHAI VÀ ĐÁNH GIÁ
+#### Component ablation và attention visualization
 
-### 3.1. Môi trường triển khai
+### So sánh chéo với Thailand
 
-#### 3.1.1. Cấu trúc project
+#### Setup và kết quả STFNN trên Thailand
 
-#### 3.1.2. Phần cứng và thư viện
+#### Đóng góp S5P và so sánh hai dataset
 
-#### 3.1.3. Notebook, checkpoint và experiment registry
+### Thảo luận
 
-### 3.2. Thống kê dữ liệu
+#### STFNN, S5P và residual formulation
 
-#### 3.2.1. Korea dataset
+#### Hạn chế của đồ án
 
-#### 3.2.2. Thailand dataset
+### Đề xuất demo hệ thống (hướng mở rộng)
 
-#### 3.2.3. Missing rate, coverage và phân phối PM2.5
-
-#### 3.2.4. Trực quan hóa vị trí trạm
-
-#### 3.2.5. Thống kê S5P missing
-
-### 3.3. Kết quả chính trên Korea
-
-#### 3.3.1. Bảng so sánh baseline
-
-#### 3.3.2. STFNN baseline
-
-#### 3.3.3. Residual STFNN
-
-#### 3.3.4. So sánh với KNN, RF, GraphMAE-style
-
-#### 3.3.5. Nhận xét về Persistence baseline
-
-### 3.4. Phân tích đóng góp của Sentinel-5P
-
-#### 3.4.1. With S5P vs without S5P
-
-#### 3.4.2. Feature masking
-
-#### 3.4.3. Kết quả S5P không cải thiện đáng kể
-
-#### 3.4.4. Giải thích nguyên nhân có thể
-
-### 3.5. Chẩn đoán STFNN
-
-#### 3.5.1. Mode collapse của feature path
-
-#### 3.5.2. Vai trò của attention path
-
-#### 3.5.3. Component ablation
-
-#### 3.5.4. Attention visualization
-
-### 3.6. So sánh chéo với Thailand
-
-#### 3.6.1. Tóm tắt setup Thailand
-
-#### 3.6.2. STFNN vs Spatial IDW trên Thailand
-
-#### 3.6.3. S5P contribution trên Thailand
-
-#### 3.6.4. Điểm giống và khác giữa Korea và Thailand
-
-### 3.7. Thảo luận
-
-#### 3.7.1. STFNN hữu ích trong điều kiện nào
-
-#### 3.7.2. Vì sao S5P point-feature chưa hiệu quả
-
-#### 3.7.3. Ý nghĩa của residual formulation
-
-#### 3.7.4. Hạn chế của đồ án
-
-### 3.8. Demo hệ thống nếu có
-
-#### 3.8.1. Mục tiêu demo
-
-#### 3.8.2. Luồng suy luận tại một điểm chọn
-
-#### 3.8.3. Trực quan hóa neighbor, IDW, STFNN correction
-
-### 3.9. Kết luận chương
+### Kết luận chương
 
 ## KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+
+> File `04_ket_luan.md`.
 
 1. Kết luận chính
 2. Đóng góp đạt được
 3. Hạn chế
 4. Hướng phát triển
+
+## TÀI LIỆU THAM KHẢO
+
+> File `99_references.md` — danh sách citation IEEE-style.
+
+## PHỤ LỤC (nếu cần)
+
+- A. Bảng đầy đủ kết quả mọi run
+- B. Cấu hình hyperparameter chi tiết
+- C. Mã giả các module STFNN
+- D. Thông tin tái lập paper gốc
