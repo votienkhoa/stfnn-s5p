@@ -1,0 +1,25 @@
+{
+  "region": "korea",
+  "time_start_utc": "2025-01-01T00:00:00+00:00",
+  "time_end_utc": "2026-01-01T00:00:00+00:00",
+  "num_hours": 8760,
+  "num_stations": 612,
+  "slot_map": {
+    "0": "pm25",
+    "1": "pm10_unused",
+    "2": "s5p_co",
+    "3": "s5p_no2",
+    "4": "s5p_aai",
+    "5": "s5p_so2",
+    "6": "rain",
+    "7": "temp",
+    "8": "press",
+    "9": "hum",
+    "10": "ws",
+    "11": "wind_dir",
+    "12": "weather",
+    "13": "hour",
+    "14": "weekday",
+    "15": "holiday"
+  }
+}

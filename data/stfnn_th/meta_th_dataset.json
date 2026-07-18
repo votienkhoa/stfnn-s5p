@@ -1,0 +1,31 @@
+{
+  "source_merged_csv": "d:\\Code\\lastArc\\data\\final_with_s5p.csv",
+  "time_start_utc": "2025-04-30 00:00:00+00:00",
+  "time_end_utc": "2026-04-30 23:00:00+00:00",
+  "num_hours": 8784,
+  "num_stations": 245,
+  "air_shape": [
+    8784,
+    245,
+    16
+  ],
+  "feature_index": {
+    "0_pm25_label": "value",
+    "1_pm10": "missing_placeholder_nan",
+    "2_no2": "s5p_no2_column_number_density",
+    "3_co": "s5p_co_column_number_density",
+    "4_o3_or_aer_ai": "s5p_absorbing_aerosol_index",
+    "5_so2": "s5p_so2_column_number_density",
+    "6_rain": "precipitation",
+    "7_temp": "temperature_2m",
+    "8_press": "surface_pressure",
+    "9_relativehumidity": "relativehumidity_2m",
+    "10_windspeed": "windspeed_10m",
+    "11_wind_dir_discrete": "winddirection_10m_binned_24",
+    "12_weather_discrete": "constant_0",
+    "13_hour_discrete": "from_timestamp_utc",
+    "14_weekday_discrete": "from_timestamp_utc_monday0",
+    "15_is_holiday_discrete": "weekend_proxy_sat_sun"
+  },
+  "station_id_order_file": "station_ids.csv"
+}
